@@ -1,12 +1,12 @@
 {
   "meta": {
-    "title": "Jägala juga – Asukoht, parkimine ja külastusinfo",
-    "description": "Jägala juga Jägala-Joas (Harju maakond): tasuta parkimine, Tallinnast tuleku juhised, parimad aastaajad, talvine jäävaade ja praktilised külastusnõuanded.",
+    "title": "Jägala juga – parkimine, trepp ja talvine jää",
+    "description": "Jägala joa juures on tasuta parkla ja vaatetrepp. Kuidas valida suvel kuiv teerada, millal talvel tagasi pöörata ja mida enne lapsevankriga tulekut uurida?",
     "ogImageAlt": "Jägala juga – vaade Jägala-Joas, Eestis"
   },
   "ta": {
     "name": "Jägala juga",
-    "description": "Külastusjuhend Jägala joale Jägala-Joas (Jõelähtme vald, Harju maakond): asukoht, parkimine, ligipääsetavus, parimad aastaajad ja ohutusnõuanded."
+    "description": "Jägala juga asub Jägala-Joa külas Jõelähtme vallas. Umbes 8 meetri kõrgune ja üle 50 meetri lai juga on Eesti kõige laiem looduslik juga."
   },
   "common": {
     "ariaToggleTheme": "Lülita teemat",
@@ -33,10 +33,10 @@
   "hero": {
     "titleFull": "Jägala juga – Eesti kõige laiem looduslik juga",
     "title": "Jägala juga",
-    "subtitle": "Tasuta parkla · Tallinnast u 30 min kaugusel · avatud 24 t · talvine jäämoodustis",
+    "subtitle": "Tasuta parkla · Vaatetrepp · Suvine ja talvine külastus",
     "rating": "{value}/5",
     "reviewCount": "{count} Google'i arvustust",
-    "type": "Looduslik juga · Geoloogiline vaatamisväärsus · Kaitstav maastik",
+    "type": "Kaitstav looduse üksikobjekt · Jägala jõgi",
     "openMaps": "Vaata asukohta"
   },
   "breadcrumb": {
@@ -46,127 +46,80 @@
   "intro": {
     "aboutTitle": "Jägala juga kohta",
     "title": "Avasta Jägala juga",
-    "equivalenceStatement": "Tere tulemast **Jägala joale** (rahvusvahelises reisikirjanduses sageli **Jagala Waterfall**, inglise keeles **Jägala Waterfall**). Juga asub **Jägala-Joa** külas **Jõelähtme vallas**, **Harju maakonnas**, **Eestis**, ning on üks tuntumaid loodusmärke Tallinna–Narva maantee (E20) ääres Balti klindi vööndis.",
-    "description": "Jägala juga (eesti keeles Jägala juga) on **Eesti laiem veevihu**, umbes 8 meetrit kõrge ja üle 50 meetri lai, kus Jägala jõgi langeb Balti klindi serva. See asub Jägala-Joa küla lähedal, u 30 km Tallinnast idas, ja on külastajatele avatud aastaringselt, ööpäevaringselt. Allpool on praktilised ja allikapõhised üksikasjad tegeliku reisi planeerimiseks; sügavamad teejuhised liikumise, aastaaegade, fotograafia ja lähedalasuvate vaatamisväärsuste kohta on lingitud sellelt lehelt.",
+    "equivalenceStatement": "Jägala juga asub Jägala-Joa külas Jõelähtme vallas. Umbes 8 meetri kõrgune ja üle 50 meetri lai juga on Eesti kõige laiem looduslik juga.",
+    "description": "Joa juures on tasuta parkla, infotahvel ja vaatetrepp. Kui plaanid kohtuda infokohviku juures, vali põhjakallas ja otsi aadressi Põhjakalda tee 7.",
     "visitGuide": {
       "title": "Külastusnõuanded",
       "items": [
-        {
-          "icon": "🚗",
-          "text": "**Autoga:** u 25–30 km / 30–40 min Tallinnast ida poole E20 mööda; objekti juures on tasuta parkla."
-        },
-        {
-          "icon": "🚌",
-          "text": "**Bussiga:** Planeeri reis Peatus.ee lehel oma tegeliku kuupäeva ja lähtekoha järgi. Kontrolli väljumis- ja saabumispeatust, ümberistumisi, viimast jalgsilõiku ning tagasisõitu; kindlat bussiliini, otseühendust ega jalutuskäigu pikkust ei saa siin kinnitada."
-        },
-        {
-          "icon": "🆓",
-          "text": "**Sissepääs ja lahtiolekuaeg:** tasuta, avatud 24 t, aastaringselt — piletikassat ei ole."
-        },
-        {
-          "icon": "🌊",
-          "text": "**Vool:** kõige tugevam kevadel pärast lume sulamist; külma korral võib tekkida paks jääkardin."
-        },
-        {
-          "icon": "📸",
-          "text": "**Parim valgus:** pehme hommiku- ja õhtupäike; juga on pööratud u lõuna poole."
-        }
+        "Veepritsmed võivad kivi ja astmed märjaks teha ka päikesega. Kui tee läigib või jalats libiseb, jää kuivale pinnale ja kasuta pildistamiseks suumi.",
+        "Pööra enne esimest libedat astet tagasi. Ära lasku trepi kõrval nõlvast ega astu jõejääle. Vali tagasiteeks juba tuttav kindla pinnaga rada.",
+        "Ööpäevane avatus ei taga valgustust ega lumetõrjet. Planeeri ka tagasitee valgesse ja pööra tagasi, kui astmeservi enam ei näe."
       ]
     },
     "alsoKnownAs": {
-      "title": "Objekti kokkuvõte",
+      "title": "Enne rajale minekut",
       "items": [
-        "Eesti kõige laiem looduslik juga: langus u 8 m, kevadise suurveega laius enam kui 50 m",
-        "Kesk-Ordoviitsiumi lubjakivi paljand (u 470 miljonit aastat) koos vee uuristatud süvikutega",
-        "Keskmine vooluhulk u 10–14 m³/s; kevadine tipp kuni 35–60 m³/s (Keskkonnaagentuur)",
-        "U 107 ha suurune kaitstav maastik, mida haldavad koos RMK ja Jõelähtme vald"
+        "Terviklikku ringrada pole kinnitatud. Jäta meelde, kust parklast tulid, ja pöördu sama teed tagasi. Kui rada on suletud, ära otsi jõe äärest otseteed.",
+        "Astmeteta teekond pole kinnitatud. Küsi Jõelähtme vallalt enne sõitu, milliselt kaldalt pääseb vaatekohani ning milline on tee kalle ja kate."
       ]
     },
-    "nearbyTitle": "Jägala juga ümbruses asuvad mälestusmärgid ja kaitstud piirkonnad",
-    "nearbyText": "Külastades **Jägala juga** saab ühe päevaga ühendada ka lähiümbruse: **Lahemaa rahvuspark** (u 25–35 min sõitu kirdesse) ja **Jägala kloostri varemed** (tsistertslaste klooster 14. sajandist, u 3 km allavoolu)."
+    "nearbyTitle": "Kas minna ka jõesuudmesse?",
+    "nearbyText": "Jõgi suubub umbes 4 km pärast Soome lahte. See on vahemaa mööda jõge. Kui soovid näha ka suuet, kontrolli eraldi ligipääsu ja tagasiteed."
   },
   "knowledge": {
-    "title": "Jägala juga sügavarkhhiiv: geoloogia · hüdroloogia · ökoloogia · ajalugu",
+    "title": "Jõgi ja paekallas",
     "locationTitle": "Asukoht ja kuidas jõuda Jagala Waterfall Jägala-Joas (Harju maakond)",
-    "landmarksTitle": "Lähedal asuvad kaitstud objektid: Lahema rahvuspark · Jägala kloostri varemed · Balti Klint",
+    "landmarksTitle": "Kas minna ka jõesuudmesse?",
     "historyTitle": "Jägala juga ajalugu · kaitse staatus · kohalik rahvaluule dokumendid",
     "sections": [
       {
-        "heading": "Geoloogia — Balti klint",
-        "content": "Juga asub **Balti klindi** serval — pikal lubjakivisüvendil, mis kulgeb Soome lahe lõunakaldal. Siin ületab Jägala jõgi klindi serva: kõva **ordoviitsiumi lubjakivi** moodustab katte ja pehmem kivi all on ära uhtunud, jättes u 8-meetrise languse. See selgitab, miks juga on lai, mitte kõrge, ja miks jõgi on languse alla lühikese kuristiku uhtunud."
+        "id": "0",
+        "title": "Kanjon",
+        "content": "EELISe andmetel on juga taandudes jätnud maha umbes 280 meetri pikkuse kanjoni. Vaata allavoolu, et näha, kuidas jõe kaldad jätkuvad joast kaugemale."
       },
       {
-        "heading": "Hüdroloogia — aastaringselt muutuv jõgi",
-        "content": "Jägala on tõeline jõgi, mitte mägioja, seega muutub selle vool aasta jooksul. **Vool on kevadel kõige tugevam** pärast lume sulamist ja pärast tugevaid vihmasid; hilissuvel on see tavaliselt nõrgem ja kõva talvekülmade korral veelgi väiksem. Me ei avalda ühte kindlat vooluhulka, sest mõõtmised muutuvad igapäev — kui voog on oluline, vaata enne reisi Eesti Keskkonnaagentuuri portaalist ilmastikku ja veeolukorda."
-      },
-      {
-        "heading": "Loodus ja jõekalda elustik",
-        "content": "Kuristik ja selle metsased kaldad on kaitsealuse maastiku osa. Koridoris elab tüüpiline Eesti jõekalda elustik — linnud, väikesed imetajad ja jõeäärne taimestik — ning ümbrus on segamets (kuusk ja lehtpuud). Vaatle loomi kaugelt ja püsi märgitud radadel, et elupaika mitte häirida."
-      },
-      {
-        "heading": "Aastaajad ja fenoloogia",
-        "content": "Juga näeb eri aastaaegadel erinev välja: võimas pruun uputus kevadel; pikad, helged päevad ja madalam vesi suvel; kuristikku raamivad kollakad ja punased lehed sügisel; külma korral kujunev talvine jääkardin. Lumi saabub Eestis tavaliselt novembri lõpust detsembrini ja püsib märtsini, kuigi täpne aeg aastati varieerub."
-      },
-      {
-        "heading": "Lähedalasuvad märkpäälised",
-        "content": "Veidi allavoolu asus kunagi **Jägala klooster**, 14. sajandi tsistertslaste asutus, mis likvideeriti pärast Liivi sõda ja reformatsiooni. **Jägala jõe rippsild** jõe suudmes on eraldi, tuntud vaatamisväärsus u 4 km kaugusel ja on kirjeldatud oma jaotises lähedalasuvate vaatamisväärsuste teejuhistes. Jõelähtme piirkonnas on ka pärandi- ja loodusalasid, mis tasub juga külastusega ühendada."
+        "id": "1",
+        "title": "Alamjooks",
+        "content": "Joa ja mere vahel on lõhe ja forelli elupaigad. Vaata jõge kaldalt ning jäta kaldataimed puutumata."
       }
     ]
   },
   "historyLegends": {
-    "title": "Ajalugu ja kohalik rahvaluule (Jägala juga · Jägala Waterfall)",
-    "subtitle": "※ Rahvaluuleosa on kompileeritud Eesti Rahvasteaduse Seltsi väljaluurearkivist. Esitatakse kui rahvaluulematerjal, ilma teadliku väitega sündmuste ajaloolise tõepärasuse kohta.",
+    "title": "Kaitse ajalugu ja kaarditähised",
+    "subtitle": "",
     "history": {
-      "title": "A. Dokumenteeritud ajalugu",
+      "title": "1959 ja 2005",
       "paragraphs": [
-        "14. sajandi esimeses pooles asutasid Saksa Ordu territooriumil tegutsenud sisseridlikud vennad Jägala kloostri Jägala jõe alljõele, umbes 3 km kaugusele tänavase juga allapoole. Kloostri Liber frumenti (teravilja register) murdmetest selgub, et ehitasid kaks alakäidusega vesikest jõe loodusliku languse taustale – esimene kord, mil Jägala jõgi läheb ajalukku kui hüdrauliline energiaallikas, mitte pelgalt maastikuna.",
-        "Pärast 16. sajandi Liivoni sõda ja reformatsiooni häireteid laiali saadeti klooster, vesikesed lagunesid pööriseks ning Jägala juga naasis puhta loodusmaastiku staatusele. 1781. aastal pööras baltisaksa piirkondlik kronograaf August Wilhelm Hupel oma teoses Topographisches Wörterbuch von Liv- und Ehstland umbes kaks lehekülge juga langusele, hüdroloogiale ja ümbritsevale taimestikule – see on säilinud täiuslik varahäidra kirjeldus.",
-        "19. sajand oli see aeg, mil Jägala juga avanes laiemale üldsusele. 1823. korraldati Tallinna–Narva posti tee ümber, et see läheks umbes 800 m juga põhjaküljest mööda, muutes ta peateel tunnustatud «looduspeatuseks». Von Baer kirjutas oma 1838. aasta teadusliku memo; 1870ndatest aastatest alates andsid esimesed Eesti päritoluga postkaardiväljastajad välja «Jägala juga» seeria, mille kogukorrastus oli 1914. aastaks üle 120 000 eksemplari.",
-        "1991. aastal Eesti taasiseseisvumise järel määrati Jägala juga ja ümbritsev 107 ha metsa kaitstavaks loodusmaastikuks (kaitstav loodusmaastik), mida haldavad koos Riigi Metsakeskus (RMK) ja Jõelähtme vald. See haldamisraamistik on jätkunud tänapäevani."
+        "1959. aastal võeti kaitse alla juga. Jägala jõe hoiuala moodustati 2005. aastal. Seepärast leiab registrist joa ja jõelõigu kohta eri kirjed."
       ]
     },
     "folklore": {
-      "title": "B. Kohalik rahvaluule (rahvasteaduslikud dokumendid)",
+      "title": "Mida kaardilt otsida?",
       "items": [
         {
-          "id": "vesihaldjas",
-          "title": "Juga peremees (vesihaldjas)",
-          "source": "Allikas: Eesti Rahvasteaduse Seltsi väljaluure number JH-1927/041, kirjutanud Juhan Sütiste, küla Jägala-Joa, 1927.",
-          "text": "1927. aastal kogutud suulise päranduse järgi asusid alsoomad iidseid elanikke juga kaugel paisuveekausi elama «vesihaldjas» – kelle ümber oli hõbedaselt valge veevana riided ta, kes reguleerisid kevadise paisu ja sügise madalvoolu järjestust. Motivi kohaselt pidi kevadise paisu esimesel hommikul heitama üks värvimata villalõng paisuveekausi keskele, kui tahtis, et vool ei läheks sel aastal kinni külapõllu üle. Rahvasteaduse klassifikatsioonis kuulub see kaitstud kohaliku hoidja ohverdamismotiivi, mis on levinud põhja-Balti soome-ugri rahvaste suulises päranduses laiemalt."
+          "id": "0",
+          "title": "Mida tähendab kaardil EE0010150?",
+          "source": "Keskkonnaamet",
+          "text": "See on Natura 2000 võrgustiku Jägala loodusala tunnus. Hoiuala hõlmab seda loodusala. Kaitseala piir ei tähista matkarada ega näita, kus pääseb kaldale."
         },
         {
-          "id": "bridal-wish",
-          "title": "Mõrsjapoiste soov veekattes",
-          "source": "Allikas: ERMS Eesti Rahvaluuleandmebaasi sissekanne 42318, vana teabekogujate intervjuu, Jõelähtme vald, 1961.",
-          "text": "See motiiv on registreeritud võrdlemisi hilja (1961). Teabekoguja andis üle seda, mida ta oli ema vanemalt korduvalt kuulnud: kui peavad kaasaegsed abielupaar seismas silmadega joa lähedal ja ütlevad ühtlasi vaikides täpselt sama soovi just selle hetkel, kui päike läbib udu ja tekitab vikerkaare, siis – nii ütleb pärandus – «see soov kuulub jõe mälupile kolme aasta jooksul kaela». Rahvasteadlased hindavad seda tavaliselt kui hiliskeskajat rahvuslikku leiutist: «maastiku lävi + juhuslik haruldane sündmus = soovide tegemise aken», mitte keskaegse traditsiooni järgijat."
-        },
-        {
-          "id": "millers-gold",
-          "title": "Kloostri vesivahi kuld",
-          "source": "Allikas: avaldamata külakäsiraamat Jägala-Joa Küla Memoaarid, ~1935, Tartu Ülikooli Eesti keele instituudi erikogud.",
-          "text": "See legenda on seotud 16. sajandi kloostri laiali saamisega. Viimane vesivahi, nii ütleb legenda, heitis jõulukäru ette ööl, kui sõdurid olid juba paigas kolm väikest tünni kloostri kogutud kuldmünti paisuveekausile. Järgmiste kolmesajandi jooksul on mitteametlikes kronikates mainitud mitu madalvoolu «kullikatselu» partiid, aga ükski päris kaevamine pole kunagi arhiividesse jäänud. Tüpoloogiliselt jagatakse «kloostri peidetud aare veekogus» musterit vähemalt 30 sarnase legendiga kogu suuremas Balti piirkonnas."
+          "id": "1",
+          "title": "Kus on infokohvik?",
+          "source": "Visit Harju",
+          "text": "Kui kohtute põhjakaldal, otsi kaardilt Jägala joa infokohvikut aadressil Põhjakalda tee 7. See on kohviku aadress. Lepi enne sõitu kokku, kummale kaldale lähete, ja jaga sama kaardipunkti."
         }
       ]
     },
-    "sections": [
-      {
-        "heading": "Dokumenteeritud ajalugu",
-        "content": "Jägala alamjõge on sajandeid asustatud ja mööda seda rännatud. **Tsistertslaste klooster asutati siin 14. sajandil** Saksa ordu all ja likvideeriti pärast Liivi sõda ja reformatsiooni 16. sajandil; selle varemed asuvad mõne kilomeetri allavoolu ja on kantud Eesti rahvuslikku pärandiregistrisse. Hiljem möödus Tallinna–Narva maantee lähedalt ja juga sai reisijatele tuntuks. Saksa keelt kõnelev estofiil **August Wilhelm Hupel** kirjeldas Jägala juga oma \"Topographisches Wörterbuchis\" (1781) ja loodusuurija **Karl Ernst von Baer** mainis seda 1838. aasta memoraandumis. 19. sajandist alates ilmus juga varajastel postkaartidel ja fotodel, levitades selle kuju ka väljaspool Eestit."
-      },
-      {
-        "heading": "Rahvapärimus",
-        "content": "Nagu paljude Põhja-Euroopa jugade puhul, on Jägala ümber kogunenud kohalikke veevaimude legende. Avaldame ainult materjali, mida saame kontrollida; üksikute legendide arhiiviviited on veel kontrollimisel ja lisame need siia, kui need on kinnitatud. Kui sul on kontrollitav allikas, palun saada see jaluse kontaktilingi kaudu."
-      }
-    ]
+    "sections": []
   },
   "amenities": {
-    "title": "Mugavuste tüübi viide (neutraalne klassifikatsioon – pole üksikuid ettevõtteid soovitatud)",
+    "title": "Teenused joa juures",
     "subtitle": "※ See jaotis toob välja vaid mugavuste kategooriad ja üldised otsingusõnad. Me ei kiida heita ühtegi konkreetset kaubanduslikku asutatut. Täitlikkuse kontrollige ametlikest turismiportaalide või kaartide platvormide reaalajalisest teabest.",
     "items": [
       {
         "icon": "🅿️",
         "title": "Tasuta parkla",
-        "text": "Visit Harju ametlik leht loetleb tasuta parkimise (allika ülevaatus 09.11.2026). Täpne korraldus, vabad kohad ja ajutised muudatused kontrolli Jõelähtme Vallavalitsuselt ning kohapealsetelt märkidelt. Ära pargi juurdepääsu ega päästeteed kinni."
+        "text": "Otsi kaardilt Jägala juga Jägala-Joa külas. Visit Harju andmetel on parkimine tasuta. Järgi kohapeal parkla viitasid ja vaata enne rajale minekut infotahvlit."
       },
       {
         "icon": "🚻",
@@ -190,33 +143,33 @@
     "officialName": "Ametlik nimi",
     "officialNameValue": "Jägala juga (ingliskeelne: Jägala Waterfall)",
     "type": "Vaatamisväärsuse tüüp",
-    "typeValue": "Ökoturismiobjekt",
+    "typeValue": "Kaitstav looduse üksikobjekt · Jägala jõgi",
     "country": "Riik",
     "countryValue": "Eesti (Eesti Vabariik)",
     "county": "Maakond / Vald",
     "countyValue": "Harju maakond · Jõelähtme vald",
     "googleRating": "Google hinnang",
     "phone": "Küsimused",
-    "address": "Aadress (parkla juurdepääs)",
-    "addressValue": "Kubja tee, Jägala-Joa, 74212 Harju maakond, Eesti"
+    "address": "Asukoht",
+    "addressValue": "Joa puhkeala, Jägala-Joa, Jõelähtme vald, Harjumaa"
   },
   "hours": {
     "title": "Avatud ajad ja parim külastusaeg",
-    "park": "Kaitstud loodusmaastik",
-    "parkTime": "Avatud kogu aasta 24/7 – pileti või pääsepiiranguta",
+    "park": "Jägala juga",
+    "parkTime": "Avatud aasta ringi ööpäev läbi. Järgi kohapealseid piiranguid.",
     "bestTime": "Parimad režiimid aastaaegade kaupa",
     "bestTimeSpring": "Kevad (u aprill–mai) toob **kõige suurema vee** aastas, kui lume sulamisvesi jõge paisutab — juga on kõige võimsam, kuigi vesi on külm, pruun ja kiire.",
-    "bestTimeSummer": "Suvi pakub **pikemaid päevi** ja kõige lihtsamaid, soojemaid tingimusi, madalamat, selgemat vett ja rohelist ümbrust. Nädalavahetused on külastajaterohkeim aeg.",
+    "bestTimeSummer": "Veepritsmed võivad kivi ja astmed märjaks teha ka päikesega. Kui tee läigib või jalats libiseb, jää kuivale pinnale ja kasuta pildistamiseks suumi.",
     "bestTimeAutumn": "Sügises raamivad kuristikku lehtede värvid ja valgus on pehme fotograafia jaoks, samal ajal kui rahvast jääb suve tipu järel vähem.",
-    "bestTimeWinter": "Külmakindlates oludes tekib **jäätunud jääkardin** — haruldane vaatepilt — kuid päevavalgust on vähe ja pinnad on jäised. Püsi märgitud radadel ja astu jääle mitte kunagi.",
-    "tip": "Püüa külastada esimesi kahte tundi pärast päikesetõusu või viimasi kahte tundi enne loojangut – soe külgvalgus ja nähtav udu loovad parimad fotod."
+    "bestTimeWinter": "Püsiva pakasega võivad tekkida pikad jääpurikad. Kindlat kuupäeva ei ole. Vaata jääd eemalt ja ära mine rippuva jää alla ka siis, kui selle taga paistab käik.",
+    "tip": "Ööpäevane avatus ei taga valgustust ega lumetõrjet. Planeeri ka tagasitee valgesse ja pööra tagasi, kui astmeservi enam ei näe."
   },
   "tickets": {
     "title": "Sisenemine · parkimine · juhitud matkad",
-    "park": "Kaitstud maastik (avalik ala)",
+    "park": "Jägala juga",
     "parkPrice": "Tasuta sisenemine – pole vaja piletit ega lubadust",
-    "parking": "Parkimine (tüübist sõltuvalt)",
-    "parkingPrice": "Peamine parkla on üldiselt tasuta; mõnikord külaväljade korraldatud tänavakohad võivad nõuda väikest tasu – kontrollige sildid koha peal",
+    "parking": "Parkimine",
+    "parkingPrice": "Visit Harju andmetel tasuta. Järgi parkla märke.",
     "guided": "Korraldatud juhitud matkad (eesti / inglise / vene keeles)",
     "guidedPrice": "Broneeritavad ametlike piirkonna turismiettevõtete kaudu; hinnad sõltuvad rühma suurusest ja keelest – kohapeal pole piletiakki."
   },
@@ -234,7 +187,7 @@
     "drivingDesc": "Planeeri autosõit kaardil ja järgi kohalikke liiklusmärke. Visit Harju ametlik leht loetleb tasuta parkimise (allika ülevaatus 09.11.2026). Täpne korraldus, vabad kohad ja ajutised muudatused kontrolli Jõelähtme Vallavalitsuselt ning kohapealsetelt märkidelt. Ära pargi juurdepääsu ega päästeteed kinni. Telkimise, ööbimise ja lõkke tegemise tingimused kontrolli Keskkonnaametist ning maaomanikult; järgi kohapealseid märke. Siin ei kinnitata üldist keeldu ega anta luba nende tegevuste jaoks."
   },
   "route": {
-    "title": "Soovitatud teejuht (2–3 tundi kohapeal)",
+    "title": "Jalutuskäik parklast joani ja tagasi",
     "overview": "Planeeri rahulik vaatlusretk, mille pikkus sõltub ilmast ja avatud radadest. Vali avatud, kindla ja kuiva pinnasega vaatamiskoht kaldal ning hoia veest ja astangu servast eemale. Vaateplatvormide, laudteede ja radade praegust seisukorda küsi Jõelähtme Vallavalitsuselt; nende olemasolu või ohutust ei saa selle kirja põhjal kinnitada.",
     "steps": [
       "Planeeri kohale- ja tagasisõit; ühistranspordiga kontrolli Peatus.ee ajakava.",
@@ -353,37 +306,45 @@
   },
   "mapSection": {
     "title": "Asukoha kaart ja juurdepääs – Jagala Waterfall (Jägala-Joa)",
-    "subtitle": "Kubja tee, Jägala-Joa, 74212 Harju maakond, Eesti · 59.4498° N, 25.1762° E",
+    "subtitle": "Joa asukoht · Jägala-Joa · 59.4498° N, 25.1788° E",
     "openMaps": "Ava reaalajas kaart Google Mapsis",
     "officialTourismText": "Viimase ametliku info, looduskaitse eeskirjade ja piirkonna turismikalendri jaoks külastage palun",
     "officialTourismLink": "Visit Estonia · Eesti ametlik turismiportaal"
   },
   "faq": {
-    "title": "Korduma kippuvad küsimused (KKK · 6)",
+    "title": "Korduma kippuvad küsimused",
     "items": [
       {
         "question": "Kui kõrge ja lai on Jägala juga?",
-        "answer": "See on u **8 meetrit kõrge ja üle 50 meetri lai**, mis teeb sellest Eesti laema veevihu. Laius tuleb sellest, et jõgi jookseb piki Balti klindi lubjakiviserva."
+        "answer": "Jägala juga asub Jägala-Joa külas Jõelähtme vallas. Umbes 8 meetri kõrgune ja üle 50 meetri lai juga on Eesti kõige laiem looduslik juga."
       },
       {
         "question": "Kas on sissepääsutasu või pilet?",
-        "answer": "Ei. Sissepääs on **tasuta ja objekt avatud ööpäevaringselt, aastaringselt**. Piletekassat ei ole. Juga sisaldavad äriüritused on eraldi hinnaga."
+        "answer": "Joa vaatamine on tasuta. Tasulise ekskursiooni hind sõltub korraldajast."
       },
       {
-        "question": "Kas juga kunagi jäätub?",
-        "answer": "Jah — külmaperioodi jätkumisel võib tekkida paks **jääkardin**, tavaliselt talve kõhukülmades. See on ilmast sõltuv nähtus, mitte garanteeritud kuupäev, seega kontrolli hiljutisi külastajate teateid enne erireisi."
+        "question": "Kuhu auto jätta?",
+        "answer": "Otsi kaardilt Jägala juga Jägala-Joa külas. Visit Harju andmetel on parkimine tasuta. Järgi kohapeal parkla viitasid ja vaata enne rajale minekut infotahvlit."
       },
       {
-        "question": "Kas objekt on ligipääsetav ratastooli või lastevankriga?",
-        "answer": "Ratastooli või lapsevankri jaoks sobiva tee olemasolu tuleb eraldi kohapeal kontrollida. Küsi Jõelähtme Vallavalitsuselt tee katte, kallete, astmete, laiuse ja praeguse seisukorra kohta. Eesti Puuetega Inimeste Koda pakub üldist nõu, mitte selle marsruudi ligipääsetavuse kinnitust."
+        "question": "Kas joa juurde viib trepp?",
+        "answer": "Joa vaatamiseks on rajatud trepp. Enne laskumist vaata, kas astmed on kuivad ja kas saad sama teed tagasi üles. Kui kahtled, jää ülal servast eemale."
       },
       {
-        "question": "Kas juggas saab ujuda?",
-        "answer": "Ohutussoovitus: ära uju ega kahla joa juures, hoia lapsed ja lemmikloomad veest ning astangu servast eemal. Märjad kivid, vool ja jää võivad olla ohtlikud. See ei ole väide ametliku ujumiskeelu kohta; kehtivad piirangud kontrolli Keskkonnaametist ja järgi kohapealseid märke."
+        "question": "Kas lapsevankriga saab treppi vältida?",
+        "answer": "Astmeteta teekond pole kinnitatud. Küsi Jõelähtme vallalt enne sõitu, milliselt kaldalt pääseb vaatekohani ning milline on tee kalle ja kate."
       },
       {
-        "question": "Kas koeri on lubatud?",
-        "answer": "Piirkond on üldiselt avatud rihma pandud koertele, kuid see asub kaitsealal — hoia lemmikloomad kontrolli all, püsi märgitud radadel ja korista nende järelt. Täpsed reeglid võivad muutuda, seega jälgi kohapealseid märke."
+        "question": "Kas kuiva ilmaga on rada kuiv?",
+        "answer": "Veepritsmed võivad kivi ja astmed märjaks teha ka päikesega. Kui tee läigib või jalats libiseb, jää kuivale pinnale ja kasuta pildistamiseks suumi."
+      },
+      {
+        "question": "Millal näeb jääkardinat?",
+        "answer": "Püsiva pakasega võivad tekkida pikad jääpurikad. Kindlat kuupäeva ei ole. Vaata jääd eemalt ja ära mine rippuva jää alla ka siis, kui selle taga paistab käik."
+      },
+      {
+        "question": "Kas madala veega võib jõe kaudu teisele kaldale minna?",
+        "answer": "Ära mine läbi jõe. Madal vesi võib varjata libedat paasi. Teisele kaldale minekuks otsi kaardilt avalik tee ja kontrolli enne tagasiteed."
       }
     ]
   },
@@ -467,9 +428,9 @@
     "saved": "Eelistused salvestatud. Täname!"
   },
   "officialManagement": {
-    "title": "Jägala juga kohta (haldamine ja kaitse staatus)",
-    "text": "Jägala juga on üks Eesti tähtsamaid geoloogilisi ja hüdroloogilisi objekte. 107 hektarine kaitstud loodusmaastik (kaitstav loodusmaastik) haldavad koos **Eesti Keskkonnaministeerium**, **Riigi Metsakeskus (RMK)** ja **Jõelähtme vald**.\n\nKui Eesti kõige suurema vooluga loodusliku jugana töötleb Jägala samaaegselt prioriteetselt maastik ja rahvusvaheliselt loodusturismisihtkohana, Balti piirkonna geoteaduse väljaklassina ning Jägala jõe ökoloogilise koridori põhilena elupaigana. Kõik haldamisraamistik integreerib külastajate juurdepääsu pikaajalise ökosüsteemikaitse kohustustega.",
-    "description": "Jägala juga ja selle ümbrus asuvad **kaitsealuse maastiku** all Eesti looduskaitse reeglite järgi. Sissepääs on tasuta ja maa on haldamisel eesmärgiga kaitsta kuristikku, jõge ja ümbritsevat metsa, hoides objekti samas avalikkusele avatuna. Reeglite ja ametliku info jaoks vaata Eesti Keskkonnaministeeriumi / RMK ja Jõelähtme valla lehti."
+    "title": "Joa ja jõe kaitse",
+    "text": "EELIS märgib kaitse alguseks 1959. aasta. Jägala juga on kaitstav looduse üksikobjekt (KLO4000058).\n\nJägala jõe hoiuala (KLO2000001) hõlmab muu hulgas jõelõiku joast suudmeni. Seal kaitstakse jõeelupaika ning lõhe, jõesilmu ja võldase elupaiku.\n\nSee on Natura 2000 võrgustiku Jägala loodusala tunnus. Hoiuala hõlmab seda loodusala. Kaitseala piir ei tähista matkarada ega näita, kus pääseb kaldale.",
+    "description": "EELIS märgib kaitse alguseks 1959. aasta. Jägala juga on kaitstav looduse üksikobjekt (KLO4000058)."
   },
   "recommendations": {
     "title": "Edasine lugemine ja allikad",
@@ -483,10 +444,6 @@
       {
         "name": "Lahema rahvuspark (RMK ametlik)",
         "url": "https://www.rmk.ee"
-      },
-      {
-        "name": "Jägala kloostri varemed – Eesti Muinsusregister (muis.ee)",
-        "url": "https://muis.ee"
       },
       {
         "name": "Paldiski poolsaare ja Balti Klint – Visit Estonia",
@@ -623,168 +580,168 @@
     "verifiedNote": "Ohutuse ja praktilise külastusinfo toimetuslik ülevaatus: 09.11.2026. Täpsustussoovitused ja allikaviited esitas Liis Kurm (Visit Harju / Harju Ettevõtlus- ja Arenduskeskus, Harju-, Rapla-, Läänemaa DMO) 03.11.2026 e-kirjas. See on kirjalike materjalide ülevaatus, mitte kohapealne kontroll ega kogu juhendi heakskiit. Radade, teenuste ja ühenduste hetkeseis tuleb eraldi kinnitada."
   },
   "parking": {
-    "title": "Parkimine Jägala joal – tasuta parkla ja nõuanded",
-    "intro": "Visit Harju ametlik leht loetleb tasuta parkimise (allika ülevaatus 09.11.2026). Täpne korraldus, vabad kohad ja ajutised muudatused kontrolli Jõelähtme Vallavalitsuselt ning kohapealsetelt märkidelt. Ära pargi juurdepääsu ega päästeteed kinni.",
+    "title": "Jägala joa parkla ja tee joani",
+    "intro": "Otsi kaardilt Jägala juga Jägala-Joa külas. Visit Harju andmetel on parkimine tasuta. Järgi kohapeal parkla viitasid ja vaata enne rajale minekut infotahvlit.",
     "sections": [
       {
-        "heading": "Kuhu parkida",
-        "content": "Visit Harju ametlik leht loetleb tasuta parkimise (allika ülevaatus 09.11.2026). Täpne korraldus, vabad kohad ja ajutised muudatused kontrolli Jõelähtme Vallavalitsuselt ning kohapealsetelt märkidelt. Ära pargi juurdepääsu ega päästeteed kinni."
+        "heading": "Parklast rajale",
+        "content": "Kui kohtute põhjakaldal, otsi kaardilt Jägala joa infokohvikut aadressil Põhjakalda tee 7. See on kohviku aadress. Lepi enne sõitu kokku, kummale kaldale lähete, ja jaga sama kaardipunkti. Alusta infotahvli juurest. Vali avatud rada ja jäta meelde tagasitee. Trepi juures otsusta uue pilguga, kas laskuda."
       },
       {
-        "heading": "Sissepääsu leidmine jala",
-        "content": "Kontrolli avatud juurdepääsuteed ja selle seisukorda enne jalutuskäiku. Märg või jäine pinnas võib olla libe; ära eelda kindlat kõnniaega või astmeteta rada."
+        "heading": "Kui kohti ei ole",
+        "content": "Kui reisijaid on mitu, leppige kokku koht, kus saab ohutult oodata. Jäta päästetee vabaks ka siis, kui keegi jääb autosse."
       },
       {
-        "heading": "Elektriauto laadimine",
-        "content": "Objekti juures laadijaid kinnitatud ei ole. Lähimad laadimispunktid on linnades ja maantee äärsetes teeninduspunktides E20 koridoris — kontrolli elava kaardiga praeguseid asukohti enne väljasõitu."
-      },
-      {
-        "heading": "Öine ja kemping",
-        "content": "Telkimise, ööbimise ja lõkke tegemise tingimused kontrolli Keskkonnaametist ning maaomanikult; järgi kohapealseid märke. Siin ei kinnitata üldist keeldu ega anta luba nende tegevuste jaoks."
+        "heading": "Lapsevankri või ratastooliga",
+        "content": "Parkimiskoht ei ütle veel midagi tee kalde kohta. Küsi eraldi, kus saab auto kõrval ratastooli avada ja kas sealt pääseb ilma astmeteta vaatekohale."
       }
     ],
     "faq": {
-      "title": "Parkimine – KKK",
+      "title": "Korduma kippuvad küsimused",
       "items": [
         {
           "question": "Kas parkimine Jägala joal on tasuta?",
-          "answer": "Visit Harju ametlik leht loetleb tasuta parkimise (allika ülevaatus 09.11.2026). Täpne korraldus, vabad kohad ja ajutised muudatused kontrolli Jõelähtme Vallavalitsuselt ning kohapealsetelt märkidelt. Ära pargi juurdepääsu ega päästeteed kinni."
+          "answer": "Visit Harju andmetel tasuta. Järgi parkla märke."
         },
         {
-          "question": "Kui suur on parkla?",
-          "answer": "Kohtade arvu ega vaba koha olemasolu ei ole kinnitatud. Küsi praegust korraldust Jõelähtme Vallavalitsuselt, eriti suurema sõiduki või rühmaga tulles."
+          "question": "Mida teha, kui parkla on täis?",
+          "answer": "Ära sulge sissesõitu ega pargi rajale. Kui muud lubatud kohta ei ole, tule hiljem tagasi."
+        },
+        {
+          "question": "Kas joa juurde viib trepp?",
+          "answer": "Joa vaatamiseks on rajatud trepp. Enne laskumist vaata, kas astmed on kuivad ja kas saad sama teed tagasi üles. Kui kahtled, jää ülal servast eemale."
+        },
+        {
+          "question": "Kas lapsevankriga saab treppi vältida?",
+          "answer": "Astmeteta teekond pole kinnitatud. Küsi Jõelähtme vallalt enne sõitu, milliselt kaldalt pääseb vaatekohani ning milline on tee kalle ja kate."
         },
         {
           "question": "Kas ma saan parkida ööpäevaks?",
           "answer": "Telkimise, ööbimise ja lõkke tegemise tingimused kontrolli Keskkonnaametist ning maaomanikult; järgi kohapealseid märke. Siin ei kinnitata üldist keeldu ega anta luba nende tegevuste jaoks."
         },
         {
-          "question": "Kas lähedal on EV laadimist?",
+          "question": "Kust leida laadimispunkti?",
           "answer": "Jah – DC kiirlaadijad (CCS / CHAdeMO) on tavaliselt **8–15 km** kaugusel, linnaäärsete hüperkaubanduse parklaten ja suuremate maantee teeninduspunktide juures."
-        },
-        {
-          "question": "Kas parkla on kättesaadav lastetõstjatele või ratastoolidele?",
-          "answer": "Ratastooli või lapsevankri jaoks sobiva tee olemasolu tuleb eraldi kohapeal kontrollida. Küsi Jõelähtme Vallavalitsuselt tee katte, kallete, astmete, laiuse ja praeguse seisukorra kohta. Eesti Puuetega Inimeste Koda pakub üldist nõu, mitte selle marsruudi ligipääsetavuse kinnitust."
         }
       ]
     },
     "relatedTitle": "Seotud teejuhised",
     "related": [
-      "/from-tallinn",
-      "/by-bus",
-      "/facilities",
-      "/tickets-opening-hours"
+      "/hiking-trails",
+      "/accessibility",
+      "/winter",
+      "/by-bus"
     ],
     "sourcesTitle": "Allikad ja kontrollimine",
     "sources": [
       {
-        "name": "Visit Harju",
-        "url": "https://visitharju.ee"
-      },
-      {
-        "name": "Jõelähtme Vallavalitsus – kohalik juurdepääs ja taristu",
-        "url": "https://www.joelahtme.ee/kontakt"
-      },
-      {
-        "name": "Keskkonnaamet – looduskaitse ja piirangud",
-        "url": "https://keskkonnaamet.ee/keskkonnaamet-uudised-kontakt/uldkontaktid-meie-kontorid"
-      },
-      {
-        "name": "Peatus.ee – kuupäevapõhine ühistranspordi planeerija",
-        "url": "https://peatus.ee/"
-      },
-      {
-        "name": "Eesti Puuetega Inimeste Koda – üldine ligipääsetavusnõu",
-        "url": "https://epikoda.ee/"
-      },
-      {
-        "name": "Visit Harju – Jägala Waterfall: kuivtualett, tasuta parkimine ja infotahvlid",
+        "name": "Visit Harju · Jägala juga",
         "url": "https://visitharju.ee/en/jagala-waterfall/"
       },
       {
-        "name": "Jõelähtme Vallavalitsuse infokiri, 04.11.2026 – lõunakalda kohviautomaat",
-        "url": "https://www.joelahtme.ee/uudised/joelahtme-vallavalitsuse-infokiri-0810-03112026"
+        "name": "Visit Estonia · Jägala juga",
+        "url": "https://visitestonia.com/en/jagala-waterfall"
+      },
+      {
+        "name": "EELIS · KLO4000058",
+        "url": "https://infoleht.eelis.ee/ala/1179"
+      },
+      {
+        "name": "Keskkonnaamet · Jägala jõe hoiuala (PDF)",
+        "url": "https://www.keskkonnaamet.ee/sites/default/files/documents/2026-11/J%C3%A4gala%20j%C3%B5e%20hoiuala%20kaitsekorralduskava.pdf"
+      },
+      {
+        "name": "Visit Harju · Jägala joa infokohvik",
+        "url": "https://visitharju.ee/jagala-joa-infokohvik/"
+      },
+      {
+        "name": "Jõelähtme vald · 2026",
+        "url": "https://joelahtme.ee/uudised/joelahtme-vallavalitsuse-infokiri-0606-01092026"
       }
     ],
-    "verifiedNote": "Ohutuse ja praktilise külastusinfo toimetuslik ülevaatus: 09.11.2026. Täpsustussoovitused ja allikaviited esitas Liis Kurm (Visit Harju / Harju Ettevõtlus- ja Arenduskeskus, Harju-, Rapla-, Läänemaa DMO) 03.11.2026 e-kirjas. See on kirjalike materjalide ülevaatus, mitte kohapealne kontroll ega kogu juhendi heakskiit. Radade, teenuste ja ühenduste hetkeseis tuleb eraldi kinnitada."
+    "verifiedNote": "Kontrolli kohapeal viitasid ja raja seisukorda."
   },
   "winter": {
-    "title": "Jägala juga talvel – jääkate juhend",
-    "intro": "Talvel muutub Jägala juga üheks Põhja-Euroopa kättesaadavamaks looduslikuks jääspektaakliks: pärast 5–7 järjestikku alla nulli jäävat päeva moodustub künnise ees 20–40 cm paksune läbipaistev jääkate. Siin on kirjeldatud, kuidas planeerida ohutu talvine külastus.",
+    "title": "Jägala juga talvel – jääkardin ja libe trepp",
+    "intro": "Talvel vaata Jägala joa jääpurikaid eemalt. Kui trepp on jäätunud, jäta laskumine ära ja varu valget aega tagasiteeks.",
     "sections": [
       {
         "heading": "Jääkardin",
-        "content": "Külmakindlas perioodis jäätub langev vesi **valgeks jääkardinaks**, mis on riputatud lubjakivi serva, sageli jäägaleriinide ja külmutatud piisuga ümber kuristiku. See on üks Eesti enim fotografeeritud talvist vaatepilti. Kuna see sõltub ilmast, ei ole sellel kindlat kuupäeva aastas — see tekib alles pärast seda, kui külm on kestnud piisavalt kaua."
+        "content": "Külmaga võib vesi jäätuda nii joaserval kui ka selle ees. Kahe jääseina vahele võib jääda tunnelit meenutav tühimik. Vaata seda eemalt, sest pea kohal rippuv jää võib murduda."
       },
       {
-        "heading": "Millal see tavaliselt juhtub",
-        "content": "Külm ilm saabub Eestis tavaliselt novembri lõpust detsembrini ja võib püsida veebruarini või märtsini. Jääkardin on kõige tõenäolisem talve kõhukülmades, kuid pehme periood võib selle kiiresti sulatada. Käsitle prognoose juhisena, mitte garanteerituna."
+        "heading": "Jäised astmed",
+        "content": "Vaata enne laskumist ka trepi varjulist osa. Kui seal läigib jää, ei pruugi sa hiljem samast kohast üles saada. Ära looda, et päike jää enne tagasiteed sulatab."
       },
       {
-        "heading": "Päevavalgus ja tingimused",
-        "content": "Talvine päevavalgus Tallinna ümbruses on lühike — u **kuus tundi pööripäeva lähedal** — seega planeeri saabumine piisavalt valgega. Lumi ja jää muudavad iga pinnuse libisevaks; kanna haarduvat jalatsit ja liigu radadel aeglaselt."
-      },
-      {
-        "heading": "Ohutus talvel",
-        "content": "Püsi märgitud radadel ja vaateplatsidel. **Ära kõnni kunagi jäätunud jõel ega jääkardinal** — jää võib olla õhuke või ebastabiilne ja ülalt võivad kukkuda jää ja jäägaleriinid. Juga ise ei ole loodusliku serva ääres piiratud, seega hoia lapsed ja lemmikloomad lähedal."
+        "heading": "Tagasi enne pimedat",
+        "content": "Ööpäevane avatus ei taga valgustust ega lumetõrjet. Planeeri ka tagasitee valgesse ja pööra tagasi, kui astmeservi enam ei näe."
       }
     ],
     "faq": {
-      "title": "Talvine külastus – KKK",
+      "title": "Korduma kippuvad küsimused",
       "items": [
         {
-          "question": "Millal ma saan näha jääkatet?",
-          "answer": "Tavaliselt **detsembri lõpust veebruari lõpuni**, pärast 5–7 järjestikku alla nulli jäävat päeva. Selle moodustumine ja püsimine sõltuvad ilmast."
+          "question": "Millal näeb jääkardinat?",
+          "answer": "Püsiva pakasega võivad tekkida pikad jääpurikad. Kindlat kuupäeva ei ole. Vaata jääd eemalt ja ära mine rippuva jää alla ka siis, kui selle taga paistab käik."
         },
         {
-          "question": "Kas jääkate on ohutu lähenemiseks?",
-          "answer": "Jää kuivale ja kindlale kaldale ning hoia jääkardinast eemale. Ära astu jäätunud jõele; jää paksus ja vee liikumine võivad olla ettearvamatud. Vaatekohtade seisukord kontrolli enne külastust."
+          "question": "Mida talvel kaasa võtta?",
+          "answer": "Vali hea haardega talvesaapad ja soojad kindad. Pane telefon sooja taskusse, et aku kestaks ka tagasiteel."
         },
         {
-          "question": "Mis on parim aeg päevast selle pildistamiseks?",
-          "answer": "Lühike **kuldse tunniku** aeg päikesetõusu või loojangu ümber, kui külgvalgus muudab jää siniseks. Uuri koosseist ette."
+          "question": "Mida teha, kui trepp on jääs?",
+          "answer": "Pööra enne esimest libedat astet tagasi. Ära lasku trepi kõrval nõlvast ega astu jõejääle. Vali tagasiteeks juba tuttav kindla pinnaga rada."
         },
         {
-          "question": "Kas ma vajan erilist riietust või varustust?",
-          "answer": "Soojenatud, tuulekindlad riided ja korralikud jalatsid on hädavajalikud; hoia kaameraakusid soojas. Erilist jäävarustust ei vaja, kui jääte radadele."
+          "question": "Kas pimedas saab treppi kasutada?",
+          "answer": "Ööpäevane avatus ei taga valgustust ega lumetõrjet. Planeeri ka tagasitee valgesse ja pööra tagasi, kui astmeservi enam ei näe."
         },
         {
-          "question": "Kas ma saan üldse talvel külastada?",
-          "answer": "Jah – kaitstud maastik on **avatud 24/7 aastaringselt**, sealhulgas talvisel ajal."
+          "question": "Kuidas koos lastega juga vaadata?",
+          "answer": "Vali kuiv koht servast eemal. Hoia laps enda kõrval ja peatu enne pildistamist, et keegi ei peaks tagurpidi astuma."
+        },
+        {
+          "question": "Kuhu auto jätta?",
+          "answer": "Otsi kaardilt Jägala juga Jägala-Joa külas. Visit Harju andmetel on parkimine tasuta. Järgi kohapeal parkla viitasid ja vaata enne rajale minekut infotahvlit."
         }
       ]
     },
     "relatedTitle": "Seotud teejuhised",
     "related": [
       "/safety",
-      "/best-time-to-visit",
-      "/water-levels",
-      "/photography"
+      "/hiking-trails",
+      "/parking",
+      "/water-levels"
     ],
     "sourcesTitle": "Allikad ja kontrollimine",
     "sources": [
       {
-        "name": "Visit Estonia",
-        "url": "https://visitestonia.com/et/jagala-joa"
+        "name": "Visit Harju · Jägala juga",
+        "url": "https://visitharju.ee/en/jagala-waterfall/"
       },
       {
-        "name": "Jõelähtme Vallavalitsus – kohalik juurdepääs ja taristu",
-        "url": "https://www.joelahtme.ee/kontakt"
+        "name": "Visit Estonia · Jägala juga",
+        "url": "https://visitestonia.com/en/jagala-waterfall"
       },
       {
-        "name": "Keskkonnaamet – looduskaitse ja piirangud",
-        "url": "https://keskkonnaamet.ee/keskkonnaamet-uudised-kontakt/uldkontaktid-meie-kontorid"
+        "name": "EELIS · KLO4000058",
+        "url": "https://infoleht.eelis.ee/ala/1179"
       },
       {
-        "name": "Peatus.ee – kuupäevapõhine ühistranspordi planeerija",
-        "url": "https://peatus.ee/"
+        "name": "Keskkonnaamet · Jägala jõe hoiuala (PDF)",
+        "url": "https://www.keskkonnaamet.ee/sites/default/files/documents/2026-11/J%C3%A4gala%20j%C3%B5e%20hoiuala%20kaitsekorralduskava.pdf"
       },
       {
-        "name": "Eesti Puuetega Inimeste Koda – üldine ligipääsetavusnõu",
-        "url": "https://epikoda.ee/"
+        "name": "Visit Harju · Jägala joa infokohvik",
+        "url": "https://visitharju.ee/jagala-joa-infokohvik/"
+      },
+      {
+        "name": "Jõelähtme vald · 2026",
+        "url": "https://joelahtme.ee/uudised/joelahtme-vallavalitsuse-infokiri-0606-01092026"
       }
     ],
-    "verifiedNote": "Ohutuse ja praktilise külastusinfo toimetuslik ülevaatus: 09.11.2026. Täpsustussoovitused ja allikaviited esitas Liis Kurm (Visit Harju / Harju Ettevõtlus- ja Arenduskeskus, Harju-, Rapla-, Läänemaa DMO) 03.11.2026 e-kirjas. See on kirjalike materjalide ülevaatus, mitte kohapealne kontroll ega kogu juhendi heakskiit. Radade, teenuste ja ühenduste hetkeseis tuleb eraldi kinnitada."
+    "verifiedNote": "Kontrolli kohapeal viitasid ja raja seisukorda."
   },
   "photos": {
     "title": "Jägala juga fotod — neli aastaaega",
@@ -1164,47 +1121,47 @@
     "verifiedNote": "Ohutuse ja praktilise külastusinfo toimetuslik ülevaatus: 09.11.2026. Täpsustussoovitused ja allikaviited esitas Liis Kurm (Visit Harju / Harju Ettevõtlus- ja Arenduskeskus, Harju-, Rapla-, Läänemaa DMO) 03.11.2026 e-kirjas. See on kirjalike materjalide ülevaatus, mitte kohapealne kontroll ega kogu juhendi heakskiit. Radade, teenuste ja ühenduste hetkeseis tuleb eraldi kinnitada."
   },
   "safety": {
-    "title": "Jägala juga ohutusjuhend",
-    "intro": "Jägala juga on looduslik jõemaastik. Märg kivi, vool, järsk serv ning talvine jää nõuavad ettevaatust; ära eelda, et piirded või päästeteenus tagavad ohutuse. Ohutussoovitus: ära uju ega kahla joa juures, hoia lapsed ja lemmikloomad veest ning astangu servast eemal. Märjad kivid, vool ja jää võivad olla ohtlikud. See ei ole väide ametliku ujumiskeelu kohta; kehtivad piirangud kontrolli Keskkonnaametist ja järgi kohapealseid märke.",
+    "title": "Jägala joa ohutus suvel ja talvel",
+    "intro": "Jägala joa juures hoia eemale järsakust, märjast paest ja rippuvast jääst. Hädaolukorras helista 112.",
     "sections": [
       {
-        "heading": "Libisevad kivid ja servad",
-        "content": "Lubjakivi ja märjad kivid on **äärmiselt libedad**, eriti pärast vihma või kui piis on settinud. Kanna haarduvaid jalatseid, püsi märgitud radadel ja vaateplatsidel, ära ronige piire üle ega seisa valveeta jõeservas. Langus ja basssein on ohtlikud."
+        "heading": "Vesi ja paekivi",
+        "content": "Vali tagasitee juba enne vee lähedale minekut. Kui veepritsmed ulatuvad üle raja, pööra tagasi sealt, kus saad veel kindlalt seista."
       },
       {
-        "heading": "Vesi ja voolud",
-        "content": "Ohutussoovitus: ära uju ega kahla joa juures, hoia lapsed ja lemmikloomad veest ning astangu servast eemal. Märjad kivid, vool ja jää võivad olla ohtlikud. See ei ole väide ametliku ujumiskeelu kohta; kehtivad piirangud kontrolli Keskkonnaametist ja järgi kohapealseid märke."
+        "heading": "Talvine jää",
+        "content": "Püsiva pakasega võivad tekkida pikad jääpurikad. Kindlat kuupäeva ei ole. Vaata jääd eemalt ja ära mine rippuva jää alla ka siis, kui selle taga paistab käik."
       },
       {
-        "heading": "Talvine jää ja kukkuv jää",
-        "content": "Külmakindlas perioodis jäätub juga jääkardinaks, kuid **ära kõnni kunagi jäätunud jõel ega jääkardinal**. Jää ja jäägaleriinid võivad ülalt hoiatuseta alla kukkuda. Püsi märgitud radadel ja hoia jääservast kaugemal."
-      },
-      {
-        "heading": "Suvepäike, puugid ja maastik",
-        "content": "Suvel on avatud alad päikese eest paljastatud — too vesi ja päikese kaitse. Puugid elavad rohus ja taimestikus, seega kontrolli ennast pärast põõsastest radadel. Radade pinnas on looduslik ja võib olla ebaühtlane."
-      },
-      {
-        "heading": "Hädaolukord",
-        "content": "Hädaolukorras helista **112** ja kirjelda oma täpset asukohta. Salvesta teekond ning anna kaaslasele oma plaan teada; ära eelda, et telefon või side toimib igas olukorras."
+        "heading": "Abi kutsumine",
+        "content": "Ütle häirekeskusele, et oled Jägala joa juures Jõelähtme vallas. Kirjelda oma asukohta infotahvli, parkla või trepi suhtes ning nimeta kallas, kui tead seda."
       }
     ],
     "faq": {
-      "title": "Ohutuse KKK",
+      "title": "Korduma kippuvad küsimused",
       "items": [
         {
-          "question": "Kas juggas saab ujuda?",
-          "answer": "Ohutussoovitus: ära uju ega kahla joa juures, hoia lapsed ja lemmikloomad veest ning astangu servast eemal. Märjad kivid, vool ja jää võivad olla ohtlikud. See ei ole väide ametliku ujumiskeelu kohta; kehtivad piirangud kontrolli Keskkonnaametist ja järgi kohapealseid märke."
+          "question": "Kas kuiva ilmaga on rada kuiv?",
+          "answer": "Veepritsmed võivad kivi ja astmed märjaks teha ka päikesega. Kui tee läigib või jalats libiseb, jää kuivale pinnale ja kasuta pildistamiseks suumi."
         },
         {
-          "question": "Kas talvel on ohutu külastada?",
-          "answer": "Jah ettevaatusega: püsi märgitud radadel, ära astu jääle ja vaata kukkuvat jääd. Päevavalgust on vähe."
+          "question": "Mida teha, kui trepp on jääs?",
+          "answer": "Pööra enne esimest libedat astet tagasi. Ära lasku trepi kõrval nõlvast ega astu jõejääle. Vali tagasiteeks juba tuttav kindla pinnaga rada."
         },
         {
-          "question": "Kas on piire või väravaid?",
-          "answer": "Piirete olemasolu ja seisukord eri kohtades ei ole kinnitatud. Hoia ise veest ning servast eemale ja jälgi lapsi ning lemmikloomi pidevalt."
+          "question": "Kas madala veega võib jõe kaudu teisele kaldale minna?",
+          "answer": "Ära mine läbi jõe. Madal vesi võib varjata libedat paasi. Teisele kaldale minekuks otsi kaardilt avalik tee ja kontrolli enne tagasiteed."
         },
         {
-          "question": "Mis on häda number?",
+          "question": "Kuidas koos lastega juga vaadata?",
+          "answer": "Vali kuiv koht servast eemal. Hoia laps enda kõrval ja peatu enne pildistamist, et keegi ei peaks tagurpidi astuma."
+        },
+        {
+          "question": "Kas pimedas saab treppi kasutada?",
+          "answer": "Ööpäevane avatus ei taga valgustust ega lumetõrjet. Planeeri ka tagasitee valgesse ja pööra tagasi, kui astmeservi enam ei näe."
+        },
+        {
+          "question": "Mis on hädaabinumber?",
           "answer": "112 Eestis politsei, kiirabi ja pääste jaoks."
         }
       ]
@@ -1212,38 +1169,38 @@
     "relatedTitle": "Seotud teejuhised",
     "related": [
       "/winter",
-      "/facilities",
-      "/tickets-opening-hours",
-      "/best-time-to-visit"
+      "/summer",
+      "/hiking-trails",
+      "/swimming"
     ],
     "sourcesTitle": "Allikad ja kontrollimine",
     "sources": [
       {
-        "name": "Visit Estonia — Jägala juga",
-        "url": "https://visitestonia.com/et/jagala-joa"
+        "name": "Visit Harju · Jägala juga",
+        "url": "https://visitharju.ee/en/jagala-waterfall/"
       },
       {
-        "name": "Eesti Päästeamet (112)",
-        "url": "https://www.112.ee"
+        "name": "Visit Estonia · Jägala juga",
+        "url": "https://visitestonia.com/en/jagala-waterfall"
       },
       {
-        "name": "Jõelähtme Vallavalitsus – kohalik juurdepääs ja taristu",
-        "url": "https://www.joelahtme.ee/kontakt"
+        "name": "EELIS · KLO4000058",
+        "url": "https://infoleht.eelis.ee/ala/1179"
       },
       {
-        "name": "Keskkonnaamet – looduskaitse ja piirangud",
-        "url": "https://keskkonnaamet.ee/keskkonnaamet-uudised-kontakt/uldkontaktid-meie-kontorid"
+        "name": "Keskkonnaamet · Jägala jõe hoiuala (PDF)",
+        "url": "https://www.keskkonnaamet.ee/sites/default/files/documents/2026-11/J%C3%A4gala%20j%C3%B5e%20hoiuala%20kaitsekorralduskava.pdf"
       },
       {
-        "name": "Peatus.ee – kuupäevapõhine ühistranspordi planeerija",
-        "url": "https://peatus.ee/"
+        "name": "Visit Harju · Jägala joa infokohvik",
+        "url": "https://visitharju.ee/jagala-joa-infokohvik/"
       },
       {
-        "name": "Eesti Puuetega Inimeste Koda – üldine ligipääsetavusnõu",
-        "url": "https://epikoda.ee/"
+        "name": "Jõelähtme vald · 2026",
+        "url": "https://joelahtme.ee/uudised/joelahtme-vallavalitsuse-infokiri-0606-01092026"
       }
     ],
-    "verifiedNote": "Ohutuse ja praktilise külastusinfo toimetuslik ülevaatus: 09.11.2026. Täpsustussoovitused ja allikaviited esitas Liis Kurm (Visit Harju / Harju Ettevõtlus- ja Arenduskeskus, Harju-, Rapla-, Läänemaa DMO) 03.11.2026 e-kirjas. See on kirjalike materjalide ülevaatus, mitte kohapealne kontroll ega kogu juhendi heakskiit. Radade, teenuste ja ühenduste hetkeseis tuleb eraldi kinnitada."
+    "verifiedNote": "Kontrolli kohapeal viitasid ja raja seisukorda."
   },
   "bestTimeToVisit": {
     "title": "Parim aeg Jägala juga külastamiseks",
@@ -1467,40 +1424,44 @@
     "verifiedNote": "Ohutuse ja praktilise külastusinfo toimetuslik ülevaatus: 09.11.2026. Täpsustussoovitused ja allikaviited esitas Liis Kurm (Visit Harju / Harju Ettevõtlus- ja Arenduskeskus, Harju-, Rapla-, Läänemaa DMO) 03.11.2026 e-kirjas. See on kirjalike materjalide ülevaatus, mitte kohapealne kontroll ega kogu juhendi heakskiit. Radade, teenuste ja ühenduste hetkeseis tuleb eraldi kinnitada."
   },
   "jagalaRiver": {
-    "title": "Jägala jõgi",
-    "intro": "**Jägala jõgi (Jägala jõgi)** on üks Harju maakonna suuremaid jõgesid, mis voolab oma ülendatest allikatest Soome lahte. Juga on dramaatiline hetk, kus jõgi kohtub Balti klindiga Jägala-Joa lähedal — ja jõe lugu jätkub merele, u 4 km kaugusel selle suudmes.",
+    "title": "Jägala jõgi – joast Soome laheni",
+    "intro": "Jõgi suubub umbes 4 km pärast Soome lahte. See on vahemaa mööda jõge. Kui soovid näha ka suuet, kontrolli eraldi ligipääsu ja tagasiteed.",
     "sections": [
       {
-        "heading": "Jõgi lühidalt",
-        "content": "Jägala äravoolab olulise osa Põhja-Eestist ja jõuab Lahe äärde **Ihasalu / jõe suudmes** Tallinnast idas. See on tõeline, kala sisaldav jõgi, mitte mägioja, mistõttu selle vool muutub aastaaegadega nii selgelt (vaata meie Vee tase teejuhist)."
+        "heading": "Jõeorg",
+        "content": "EELISe andmetel on juga taandudes jätnud maha umbes 280 meetri pikkuse kanjoni. Vaata allavoolu, et näha, kuidas jõe kaldad jätkuvad joast kaugemale."
       },
       {
-        "heading": "Juga asukoht jõel",
-        "content": "Juga asub **alamjões**, kus jõgi ületab Balti klindi lubjakiviserva. Kõva kattekivi ja pehmem kivi all lõi u 8 m languse ja laia kardina. Allavoolu uhtub jõgi lühikese kuristiku enne rannikule lahenemist."
+        "heading": "Kalade elupaigad",
+        "content": "Joa ja mere vahel on lõhe ja forelli elupaigad. Vaata jõge kaldalt ning jäta kaldataimed puutumata."
       },
       {
-        "heading": "Suudmes ja rippsild",
-        "content": "Jõe suudmes ületab Jägala tuntud **rippsild**, eraldi vaatepunkt u **4 km kaugusel jugast** ametlike turismiandmete järgi. See on eraldi koht, mitte märgitud 4 km rada juggast — kui tahad mõlemat, kohtle seda oma peatuna. Jõe suudet ja silda kirjeldatakse Visit Estonias."
-      },
-      {
-        "heading": "Loodus koridoris",
-        "content": "Jõekoridor hoiab segametsa, niite ja jõeäärset elupaika, toetades tüüpilist Eesti elustikku, sealhulgas lindusid ja väikeseid imetajaid. Kalastus ja muu kasutus on reguleeritud, seega kontrolli praeguseid reegleid enne tegevust. Vaatle loodust kaugelt ja püsi märgitud radadel."
+        "heading": "Hoiuala",
+        "content": "Hoiuala ulatub Jägala joast suudmeni ja hõlmab ka Jõelähtme jõe alamjooksu kuni Lundi paisuni. Kaardil näidatud jõelõike vaadates pane tähele, kumma jõega on tegu."
       }
     ],
     "faq": {
-      "title": "Jägala jõe KKK",
+      "title": "Korduma kippuvad küsimused",
       "items": [
         {
-          "question": "Kuhu Jägala jõgi voolab?",
-          "answer": "Läbi Harju maakonna Soome lahte, jõudes merre Ihasalu lähedal, Tallinnast idas."
+          "question": "Mis ajast on juga kaitse all?",
+          "answer": "EELIS märgib kaitse alguseks 1959. aasta. Jägala juga on kaitstav looduse üksikobjekt (KLO4000058)."
         },
         {
-          "question": "Kui kaugel on suudmes jugast?",
-          "answer": "Ametlikud turismiandmed loetlevad suudme rippsilla u 4 km kaugusel jugast — eraldi koht, mitte märgitud 4 km rada."
+          "question": "Mida kaitseb Jägala jõe hoiuala?",
+          "answer": "Jägala jõe hoiuala (KLO2000001) hõlmab muu hulgas jõelõiku joast suudmeni. Seal kaitstakse jõeelupaika ning lõhe, jõesilmu ja võldase elupaiku."
         },
         {
-          "question": "Miks vool nii palju muutub?",
-          "answer": "See on tõeline jõgi, mida toidavad lume sulavesi ja vihm, seega tipp kevadel ja tormide järel, langus hilissuvel."
+          "question": "Mida tähendab kaardil EE0010150?",
+          "answer": "See on Natura 2000 võrgustiku Jägala loodusala tunnus. Hoiuala hõlmab seda loodusala. Kaitseala piir ei tähista matkarada ega näita, kus pääseb kaldale."
+        },
+        {
+          "question": "Kas rada teeb ringi?",
+          "answer": "Terviklikku ringrada pole kinnitatud. Jäta meelde, kust parklast tulid, ja pöördu sama teed tagasi. Kui rada on suletud, ära otsi jõe äärest otseteed."
+        },
+        {
+          "question": "Kas madala veega võib jõe kaudu teisele kaldale minna?",
+          "answer": "Ära mine läbi jõe. Madal vesi võib varjata libedat paasi. Teisele kaldale minekuks otsi kaardilt avalik tee ja kontrolli enne tagasiteed."
         },
         {
           "question": "Kas saab kalastada või ujuda?",
@@ -1510,38 +1471,39 @@
     },
     "relatedTitle": "Seotud teejuhised",
     "related": [
-      "/photos",
-      "/waterfalls-near-tallinn",
-      "/jagala-vs-keila"
+      "/hiking-trails",
+      "/geology",
+      "/water-levels",
+      "/safety"
     ],
     "sourcesTitle": "Allikad ja kontrollimine",
     "sources": [
       {
-        "name": "Visit Estonia — Jägala jõgi ja rippsild",
-        "url": "https://visitestonia.com/et/jagala-jogi-ja-rippsild"
+        "name": "Visit Harju · Jägala juga",
+        "url": "https://visitharju.ee/en/jagala-waterfall/"
       },
       {
-        "name": "Visit Estonia — Jägala juga",
-        "url": "https://visitestonia.com/et/jagala-joa"
+        "name": "Visit Estonia · Jägala juga",
+        "url": "https://visitestonia.com/en/jagala-waterfall"
       },
       {
-        "name": "Jõelähtme Vallavalitsus – kohalik juurdepääs ja taristu",
-        "url": "https://www.joelahtme.ee/kontakt"
+        "name": "EELIS · KLO4000058",
+        "url": "https://infoleht.eelis.ee/ala/1179"
       },
       {
-        "name": "Keskkonnaamet – looduskaitse ja piirangud",
-        "url": "https://keskkonnaamet.ee/keskkonnaamet-uudised-kontakt/uldkontaktid-meie-kontorid"
+        "name": "Keskkonnaamet · Jägala jõe hoiuala (PDF)",
+        "url": "https://www.keskkonnaamet.ee/sites/default/files/documents/2026-11/J%C3%A4gala%20j%C3%B5e%20hoiuala%20kaitsekorralduskava.pdf"
       },
       {
-        "name": "Peatus.ee – kuupäevapõhine ühistranspordi planeerija",
-        "url": "https://peatus.ee/"
+        "name": "Visit Harju · Jägala joa infokohvik",
+        "url": "https://visitharju.ee/jagala-joa-infokohvik/"
       },
       {
-        "name": "Eesti Puuetega Inimeste Koda – üldine ligipääsetavusnõu",
-        "url": "https://epikoda.ee/"
+        "name": "Jõelähtme vald · 2026",
+        "url": "https://joelahtme.ee/uudised/joelahtme-vallavalitsuse-infokiri-0606-01092026"
       }
     ],
-    "verifiedNote": "Ohutuse ja praktilise külastusinfo toimetuslik ülevaatus: 09.11.2026. Täpsustussoovitused ja allikaviited esitas Liis Kurm (Visit Harju / Harju Ettevõtlus- ja Arenduskeskus, Harju-, Rapla-, Läänemaa DMO) 03.11.2026 e-kirjas. See on kirjalike materjalide ülevaatus, mitte kohapealne kontroll ega kogu juhendi heakskiit. Radade, teenuste ja ühenduste hetkeseis tuleb eraldi kinnitada."
+    "verifiedNote": "Kontrolli kohapeal viitasid ja raja seisukorda."
   },
   "halfDayTrip": {
     "title": "Jägala juga poolpäevane reis Tallinnast",
@@ -1940,82 +1902,86 @@
     "verifiedNote": "Ohutuse ja praktilise külastusinfo toimetuslik ülevaatus: 09.11.2026. Täpsustussoovitused ja allikaviited esitas Liis Kurm (Visit Harju / Harju Ettevõtlus- ja Arenduskeskus, Harju-, Rapla-, Läänemaa DMO) 03.11.2026 e-kirjas. See on kirjalike materjalide ülevaatus, mitte kohapealne kontroll ega kogu juhendi heakskiit. Radade, teenuste ja ühenduste hetkeseis tuleb eraldi kinnitada."
   },
   "summer": {
-    "title": "Jägala joa külastamine suvel",
-    "intro": "Suvi (juunist augustini) toob pika päevavalguse, rohelised kuristikud ja soojemad, perele sobivamad tingimused Jägala joal. See on rahvarohkeim hooaeg, seega varajane saabumine väldib rahutust ja keskpäeva kuumust.",
+    "title": "Jägala juga suvel – veepritsmed ja jalutuskäik",
+    "intro": "Suvel tasub enne trepist laskumist vaadata, kuhu tuul veepritsmed kannab. Ka kuumal päeval võivad astmed olla märjad.",
     "sections": [
       {
-        "heading": "Mida oodata",
-        "content": "Suvel raamib juga roheline taimestik ja päevad on pikad. Vali puhkamiseks avatud kuiv koht; radade ja vaatekohtade seisukord sõltub ilmast ning vajab kohapeal hindamist."
+        "heading": "Enne laskumist",
+        "content": "Peatu enne treppi ja lase vastutulijatel mööduda. Tee pilt seal, kus saad kahe jalaga kindlalt seista ega pea möödujate eest kõrvale astuma."
       },
       {
-        "heading": "Rahva vältimine",
-        "content": "Nädalavahetused ja päikeselised pühad toovad kõige rohkem külastajaid. Enne kella 10 saabumine või nädalapäevane külastus hoiab kogemuse rahulikuna ja tasuta parkla täitub päeva jooksul."
+        "heading": "Jõe ääres",
+        "content": "Joa ja mere vahel on lõhe ja forelli elupaigad. Vaata jõge kaldalt ning jäta kaldataimed puutumata."
       },
       {
-        "heading": "Ohutus",
-        "content": "Ka suvel on vesi külm ja vool tugev – joal ujumist ei soovitata. Hoidke lapsed ja koerad eemal piireta servadest langemi lähedal."
+        "heading": "Lastega",
+        "content": "Enne laskumist leppige kokku peatuskoht. Kui täiskasvanu peab lapse käest lahti laskma, et võtta välja kaamera, tehke pilt hiljem kaldast eemal."
       }
     ],
     "faq": {
-      "title": "Suvekülastus – KKK",
+      "title": "Korduma kippuvad küsimused",
       "items": [
         {
-          "question": "Kas suvi on parim aeg külastada?",
-          "answer": "Mugavuse ja perereiside jaoks jah. Üksinduse või jäämoodustuste jaoks sobivad talv või kevad paremini."
+          "question": "Kuhu auto jätta?",
+          "answer": "Otsi kaardilt Jägala juga Jägala-Joa külas. Visit Harju andmetel on parkimine tasuta. Järgi kohapeal parkla viitasid ja vaata enne rajale minekut infotahvlit."
         },
         {
-          "question": "Kui rahvarohke see on?",
-          "answer": "Tipptalve nädalavahetused on aasta rahvarohkeimad; rahulikuks külastuseks saabu varakult või nädalapäeval."
+          "question": "Mida teha, kui parkla on täis?",
+          "answer": "Ära sulge sissesõitu ega pargi rajale. Kui muud lubatud kohta ei ole, tule hiljem tagasi."
+        },
+        {
+          "question": "Kas kuiva ilmaga on rada kuiv?",
+          "answer": "Veepritsmed võivad kivi ja astmed märjaks teha ka päikesega. Kui tee läigib või jalats libiseb, jää kuivale pinnale ja kasuta pildistamiseks suumi."
         },
         {
           "question": "Kas suvel võib ujuda?",
           "answer": "Joal otse ujumist ei soovitata tugeva voolu ja külma vee tõttu; ohutumate alternatiivide jaoks vaata meie ujumisjuhendit."
         },
         {
-          "question": "Kas seal on sääski või putukaid?",
-          "answer": "Tuultevahelduses soojal ilmaga ilmuvad putukad jõe lähedal; tavaline kaitsevahend piisab lühikeseks külastuseks."
+          "question": "Kuidas koos lastega juga vaadata?",
+          "answer": "Vali kuiv koht servast eemal. Hoia laps enda kõrval ja peatu enne pildistamist, et keegi ei peaks tagurpidi astuma."
+        },
+        {
+          "question": "Kui kaua kulub jalutuskäiguks?",
+          "answer": "Arvesta lisaks minekule ka puhkepausi ja trepist üles tulekuga. Kui pead jõudma bussile, sea tagasipöördumise aeg enne laskumist."
         }
       ]
     },
     "relatedTitle": "Seotud teejuhised",
     "related": [
-      "/best-time-to-visit",
+      "/parking",
+      "/hiking-trails",
       "/with-kids",
-      "/picnicking",
-      "/swimming"
+      "/safety"
     ],
     "sourcesTitle": "Allikad ja kontrollimine",
     "sources": [
       {
-        "name": "Visit Estonia",
-        "url": "https://visitestonia.com/et/jagala-joa"
+        "name": "Visit Harju · Jägala juga",
+        "url": "https://visitharju.ee/en/jagala-waterfall/"
       },
       {
-        "name": "Visit Harju",
-        "url": "https://visitharju.ee"
+        "name": "Visit Estonia · Jägala juga",
+        "url": "https://visitestonia.com/en/jagala-waterfall"
       },
       {
-        "name": "Peatus — Eesti marsruutide planeerija",
-        "url": "https://peatus.ee/?locale=et"
+        "name": "EELIS · KLO4000058",
+        "url": "https://infoleht.eelis.ee/ala/1179"
       },
       {
-        "name": "Jõelähtme Vallavalitsus – kohalik juurdepääs ja taristu",
-        "url": "https://www.joelahtme.ee/kontakt"
+        "name": "Keskkonnaamet · Jägala jõe hoiuala (PDF)",
+        "url": "https://www.keskkonnaamet.ee/sites/default/files/documents/2026-11/J%C3%A4gala%20j%C3%B5e%20hoiuala%20kaitsekorralduskava.pdf"
       },
       {
-        "name": "Keskkonnaamet – looduskaitse ja piirangud",
-        "url": "https://keskkonnaamet.ee/keskkonnaamet-uudised-kontakt/uldkontaktid-meie-kontorid"
+        "name": "Visit Harju · Jägala joa infokohvik",
+        "url": "https://visitharju.ee/jagala-joa-infokohvik/"
       },
       {
-        "name": "Peatus.ee – kuupäevapõhine ühistranspordi planeerija",
-        "url": "https://peatus.ee/"
-      },
-      {
-        "name": "Eesti Puuetega Inimeste Koda – üldine ligipääsetavusnõu",
-        "url": "https://epikoda.ee/"
+        "name": "Jõelähtme vald · 2026",
+        "url": "https://joelahtme.ee/uudised/joelahtme-vallavalitsuse-infokiri-0606-01092026"
       }
     ],
-    "verifiedNote": "Ohutuse ja praktilise külastusinfo toimetuslik ülevaatus: 09.11.2026. Täpsustussoovitused ja allikaviited esitas Liis Kurm (Visit Harju / Harju Ettevõtlus- ja Arenduskeskus, Harju-, Rapla-, Läänemaa DMO) 03.11.2026 e-kirjas. See on kirjalike materjalide ülevaatus, mitte kohapealne kontroll ega kogu juhendi heakskiit. Radade, teenuste ja ühenduste hetkeseis tuleb eraldi kinnitada."
+    "verifiedNote": "Kontrolli kohapeal viitasid ja raja seisukorda."
   },
   "autumn": {
     "title": "Jägala joa külastamine sügisel",
@@ -2922,82 +2888,86 @@
     "verifiedNote": "Ohutuse ja praktilise külastusinfo toimetuslik ülevaatus: 09.11.2026. Täpsustussoovitused ja allikaviited esitas Liis Kurm (Visit Harju / Harju Ettevõtlus- ja Arenduskeskus, Harju-, Rapla-, Läänemaa DMO) 03.11.2026 e-kirjas. See on kirjalike materjalide ülevaatus, mitte kohapealne kontroll ega kogu juhendi heakskiit. Radade, teenuste ja ühenduste hetkeseis tuleb eraldi kinnitada."
   },
   "hikingTrails": {
-    "title": "Matkarajad Jägala joal",
-    "intro": "Planeeri jalutuskäik vastavalt avatud radadele ja ilmastikule. Jõelähtme Vallavalitsuselt saab küsida juurdepääsu ning radade praeguse seisukorra kohta.",
+    "title": "Jägala joa jalutuskäik parklast trepini",
+    "intro": "Alusta infotahvli juurest. Vali avatud rada ja jäta meelde tagasitee. Trepi juures otsusta uue pilguga, kas laskuda.",
     "sections": [
       {
-        "heading": "Põhiline vaatepunkt matk",
-        "content": "Vali avatud, kindla ja kuiva pinnasega vaatamiskoht kaldal ning hoia veest ja astangu servast eemale. Vaateplatvormide, laudteede ja radade praegust seisukorda küsi Jõelähtme Vallavalitsuselt; nende olemasolu või ohutust ei saa selle kirja põhjal kinnitada."
+        "heading": "Parkla ja infotahvel",
+        "content": "Otsi kaardilt Jägala juga Jägala-Joa külas. Visit Harju andmetel on parkimine tasuta. Järgi kohapeal parkla viitasid ja vaata enne rajale minekut infotahvlit."
       },
       {
-        "heading": "Pikemad metsarajad",
-        "content": "Vaatepunkti taga järgivad looduslikud rajad jõge ja metsa. Need on märgistamata või kergelt märgistatud, ebaühtlased ja pärast ilma porised – korralikud jalanõud ja kaart aitavad. Hoia radadel, et kaitsta reservaati."
+        "heading": "Trepi juures",
+        "content": "Joa vaatamiseks on rajatud trepp. Enne laskumist vaata, kas astmed on kuivad ja kas saad sama teed tagasi üles. Kui kahtled, jää ülal servast eemale."
       },
       {
-        "heading": "Matkade ühendamine",
-        "content": "Võid ühendada Jägala matka lähedaste loodusradaadega (nagu Lahemaal) täis päevaks. Marsruudi jaoks vaata meie ühisretke juhendeid."
+        "heading": "Tagasitee",
+        "content": "Kui soovid jätkata mööda jõge, kontrolli esmalt kaardilt raja lõppu. Joa ja mere vahele jääv ligikaudu neli kilomeetrit kirjeldab jõelõiku ega anna jalgsimatka pikkust."
       }
     ],
     "faq": {
-      "title": "Rajad – KKK",
+      "title": "Korduma kippuvad küsimused",
       "items": [
         {
-          "question": "Kui pikk on jalutuskäik parklast?",
-          "answer": "Pikkus sõltub parkimiskohast ning avatud marsruudist. Kontrolli teekonda ja pinnase seisukorda, eriti kui liigud lapsevankri või abivahendiga."
+          "question": "Kui kaua kulub jalutuskäiguks?",
+          "answer": "Arvesta lisaks minekule ka puhkepausi ja trepist üles tulekuga. Kui pead jõudma bussile, sea tagasipöördumise aeg enne laskumist."
         },
         {
-          "question": "Kas rajad on märgistatud?",
-          "answer": "Rajamärgistuse ja ajutiste sulgemiste praegune seis ei ole siin kinnitatud. Kontrolli kohalikku infot ning järgi kohapealseid märke."
+          "question": "Kas kuiva ilmaga on rada kuiv?",
+          "answer": "Veepritsmed võivad kivi ja astmed märjaks teha ka päikesega. Kui tee läigib või jalats libiseb, jää kuivale pinnale ja kasuta pildistamiseks suumi."
         },
         {
-          "question": "Kui rasked need on?",
-          "answer": "Raskus sõltub valitud rajast, pinnasest ja ilmast. Ära eelda tasast või astmeteta teed; märg ja jäine pinnas võib olla libe."
+          "question": "Mida teha, kui trepp on jääs?",
+          "answer": "Pööra enne esimest libedat astet tagasi. Ära lasku trepi kõrval nõlvast ega astu jõejääle. Vali tagasiteeks juba tuttav kindla pinnaga rada."
         },
         {
-          "question": "Kas saan teistele vaatamisväärsustele jalutada?",
-          "answer": "Jah – jõgi ja mets ühenduvad laiemate radadega; planeeri ette ja kontrolli ligipääsu."
+          "question": "Kas lapsevankriga saab treppi vältida?",
+          "answer": "Astmeteta teekond pole kinnitatud. Küsi Jõelähtme vallalt enne sõitu, milliselt kaldalt pääseb vaatekohani ning milline on tee kalle ja kate."
+        },
+        {
+          "question": "Kas madala veega võib jõe kaudu teisele kaldale minna?",
+          "answer": "Ära mine läbi jõe. Madal vesi võib varjata libedat paasi. Teisele kaldale minekuks otsi kaardilt avalik tee ja kontrolli enne tagasiteed."
+        },
+        {
+          "question": "Kas pimedas saab treppi kasutada?",
+          "answer": "Ööpäevane avatus ei taga valgustust ega lumetõrjet. Planeeri ka tagasitee valgesse ja pööra tagasi, kui astmeservi enam ei näe."
         }
       ]
     },
     "relatedTitle": "Seotud teejuhised",
     "related": [
-      "/with-viru-bog",
-      "/with-dogs",
-      "/jagala-river",
-      "/best-time-to-visit"
+      "/parking",
+      "/summer",
+      "/winter",
+      "/safety"
     ],
     "sourcesTitle": "Allikad ja kontrollimine",
     "sources": [
       {
-        "name": "Visit Estonia",
-        "url": "https://visitestonia.com/et/jagala-joa"
+        "name": "Visit Harju · Jägala juga",
+        "url": "https://visitharju.ee/en/jagala-waterfall/"
       },
       {
-        "name": "Visit Harju",
-        "url": "https://visitharju.ee"
+        "name": "Visit Estonia · Jägala juga",
+        "url": "https://visitestonia.com/en/jagala-waterfall"
       },
       {
-        "name": "Peatus — Eesti marsruutide planeerija",
-        "url": "https://peatus.ee/?locale=et"
+        "name": "EELIS · KLO4000058",
+        "url": "https://infoleht.eelis.ee/ala/1179"
       },
       {
-        "name": "Jõelähtme Vallavalitsus – kohalik juurdepääs ja taristu",
-        "url": "https://www.joelahtme.ee/kontakt"
+        "name": "Keskkonnaamet · Jägala jõe hoiuala (PDF)",
+        "url": "https://www.keskkonnaamet.ee/sites/default/files/documents/2026-11/J%C3%A4gala%20j%C3%B5e%20hoiuala%20kaitsekorralduskava.pdf"
       },
       {
-        "name": "Keskkonnaamet – looduskaitse ja piirangud",
-        "url": "https://keskkonnaamet.ee/keskkonnaamet-uudised-kontakt/uldkontaktid-meie-kontorid"
+        "name": "Visit Harju · Jägala joa infokohvik",
+        "url": "https://visitharju.ee/jagala-joa-infokohvik/"
       },
       {
-        "name": "Peatus.ee – kuupäevapõhine ühistranspordi planeerija",
-        "url": "https://peatus.ee/"
-      },
-      {
-        "name": "Eesti Puuetega Inimeste Koda – üldine ligipääsetavusnõu",
-        "url": "https://epikoda.ee/"
+        "name": "Jõelähtme vald · 2026",
+        "url": "https://joelahtme.ee/uudised/joelahtme-vallavalitsuse-infokiri-0606-01092026"
       }
     ],
-    "verifiedNote": "Ohutuse ja praktilise külastusinfo toimetuslik ülevaatus: 09.11.2026. Täpsustussoovitused ja allikaviited esitas Liis Kurm (Visit Harju / Harju Ettevõtlus- ja Arenduskeskus, Harju-, Rapla-, Läänemaa DMO) 03.11.2026 e-kirjas. See on kirjalike materjalide ülevaatus, mitte kohapealne kontroll ega kogu juhendi heakskiit. Radade, teenuste ja ühenduste hetkeseis tuleb eraldi kinnitada."
+    "verifiedNote": "Kontrolli kohapeal viitasid ja raja seisukorda."
   },
   "cycling": {
     "title": "Jalgrattaga Jägala joale",

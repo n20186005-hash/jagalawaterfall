@@ -1,12 +1,12 @@
 {
   "meta": {
-    "title": "Jägala Waterfall Estonia – Parking, Directions & Visitor Guide",
-    "description": "Plan your visit to Jägala Waterfall (Jägala juga), Estonia. Find free parking, directions from Tallinn, the best seasons, winter ice views and visitor tips.",
+    "title": "Jägala Waterfall (Jägala juga) – Parking, Steps & Winter Ice",
+    "description": "Find free parking at Jägala Waterfall in Jägala-Joa, check the viewing stairs before descending and plan a safe return in summer spray or winter ice.",
     "ogImageAlt": "Jägala Waterfall - Main view in Jägala-Joa, Estonia"
   },
   "ta": {
     "name": "Jägala Waterfall (Jägala juga)",
-    "description": "Comprehensive visitor guide to Jägala Waterfall (Jägala juga) — geology, hydrology, history, folklore and amenity reference — in Jägala-Joa, Harju maakond, Estonia."
+    "description": "Jägala Waterfall (Jägala juga) in Jägala-Joa village is Estonia’s widest natural waterfall. The river drops about 8 metres over a ledge more than 50 metres wide."
   },
   "common": {
     "ariaToggleTheme": "Toggle theme",
@@ -33,10 +33,10 @@
   "hero": {
     "titleFull": "Jägala Waterfall – Visitor Guide to Estonia's Widest Natural Waterfall",
     "title": "Jägala Waterfall",
-    "subtitle": "Free Parking · About 30 Minutes from Tallinn · Open 24 Hours · Winter Ice Formations",
+    "subtitle": "Free parking · Viewing stairs · Summer and winter walks",
     "rating": "{value}/5",
     "reviewCount": "{count} Google reviews",
-    "type": "Natural Waterfall · Geological Wonder · Eco-Tourism Site",
+    "type": "Protected natural feature · Jägala River",
     "openMaps": "View Location"
   },
   "breadcrumb": {
@@ -46,127 +46,80 @@
   "intro": {
     "aboutTitle": "About Jägala Waterfall",
     "title": "Discover Jägala Waterfall",
-    "equivalenceStatement": "Welcome to **Jägala Waterfall** (widely referenced as **Jagala Waterfall** in international travel literature; Estonian endonym: **Jägala juga**). Located in the heart of **Jägala-Joa**, **Jõelähtme vald**, **Harju maakond**, **Estonia**, this site is the primary natural landmark along the Tallinn–Narva segment of the Baltic Klint belt.",
-    "description": "Jägala Waterfall (Estonian: Jägala juga) is the **widest natural waterfall in Estonia**, about 8 metres high and more than 50 metres wide, where the Jägala River drops over the Baltic Klint. It sits near the village of Jägala-Joa, roughly 30 km east of Tallinn, and is open to visitors all year, around the clock. Below you will find practical, source-backed details for planning a real visit; deeper guides on transport, seasons, photography and nearby sights are linked from this page.",
+    "equivalenceStatement": "Jägala Waterfall (Jägala juga) in Jägala-Joa village is Estonia’s widest natural waterfall. The river drops about 8 metres over a ledge more than 50 metres wide.",
+    "description": "The falls have a free car park, an information board and a viewing staircase. Meeting at the visitor café? Choose the north bank and look up Põhjakalda tee 7.",
     "visitGuide": {
       "title": "Visit Tips",
       "items": [
-        {
-          "icon": "🚗",
-          "text": "**By car:** about 25–30 km / 30–40 minutes east of Tallinn via the E20 (Tallinn–Narva); free parking is listed at the site."
-        },
-        {
-          "icon": "🚌",
-          "text": "Use Peatus.ee for your travel date and both directions. Check the exact boarding stop, destination stop, transfers and final walking route to Jägala Waterfall; a stop name alone does not establish a short or accessible walk. Route 159 appears at the Jägala-Joa stops, but not every departure runs to Tallinn."
-        },
-        {
-          "icon": "🆓",
-          "text": "**Entry & hours:** free, open 24 hours, year-round — no ticket office."
-        },
-        {
-          "icon": "🌊",
-          "text": "**Flow:** strongest in spring after the snowmelt; in cold spells a thick ice curtain can form."
-        },
-        {
-          "icon": "📸",
-          "text": "**Best light:** soft morning and evening sun; the falls face roughly south."
-        }
+        "Spray can wet the stone and steps even in sunshine. If you see a sheen or feel your shoe slip, stop on dry ground and use the zoom for a closer view.",
+        "Turn back before the first icy tread. Avoid the slope beside the stairs and keep off river ice. Retrace the part of the path where you had secure footing.",
+        "Round-the-clock opening does not guarantee lighting or snow clearance. Leave daylight for the return and turn around if you cannot see the edges of the steps."
       ]
     },
     "alsoKnownAs": {
-      "title": "Landmark At A Glance",
+      "title": "Before you set out",
       "items": [
-        "Estonia's widest natural waterfall — ~8 m drop, up to ~50 m wide during spring flood",
-        "Middle Ordovician limestone section (≈ 470 Ma) with potholes and sculpted plunge pools",
-        "Recorded average flow 10–14 m³/s; spring peak 35–60 m³/s (Estonian Environment Agency)",
-        "Protected landscape unit (107 ha) co-managed by RMK State Forest Management Centre and Jõelähtme Parish"
+        "A continuous loop is unconfirmed. Note where you left the car park and plan to double back. If the path closes, return instead of looking for a shortcut along the bank.",
+        "A continuous step-free route is unconfirmed. Ask Jõelähtme Parish which bank to approach from and check the surface and gradient between the car park and the view before travelling."
       ]
     },
-    "nearbyTitle": "Landmarks & Attractions Around Jagala Waterfall",
-    "nearbyText": "When visiting **Jägala Waterfall**, visitors can easily explore surrounding historical landmarks and protected areas, including **Lahemaa National Park** (≈ 25–35 min drive NE) and **Jägala Monastery Ruins** (Cistercian, 14th century, ≈ 3 km downstream)."
+    "nearbyTitle": "Thinking of walking to the sea?",
+    "nearbyText": "The river meets the Gulf of Finland about 4 km downstream. That figure follows the river. Check access to the mouth separately before adding it to your walk."
   },
   "knowledge": {
-    "title": "Jägala Waterfall Deep Archive: Geology · Hydrology · Ecology · History",
+    "title": "The river and the limestone ledge",
     "locationTitle": "Location & Access to Jagala Waterfall (Jägala-Joa, Harju maakond)",
-    "landmarksTitle": "Surrounding Protected Landmarks: Lahemaa NP / Jägala Monastery Ruins / Baltic Klint",
+    "landmarksTitle": "Thinking of walking to the sea?",
     "historyTitle": "History, Protection Status & Oral Tradition of Jägala Waterfall",
     "sections": [
       {
-        "heading": "Geology — the Baltic Klint",
-        "content": "The waterfall sits on the **Baltic Klint**, a long limestone escarpment that runs along the southern shore of the Gulf of Finland. Here the Jägala River crosses the edge of the klint: hard **Ordovician limestone** forms the cap, and softer rock beneath has been eroded away, leaving the roughly 8-metre drop. It is the reason the falls are wide rather than tall, and why the river has cut a short gorge below the lip."
+        "id": "0",
+        "title": "The gorge",
+        "content": "EELIS describes a canyon about 280 metres long left by the retreat of the waterfall. Look downstream to follow the line of the gorge beyond the falling water."
       },
       {
-        "heading": "Hydrology — a river that changes with the season",
-        "content": "The Jägala is a genuine river rather than a mountain stream, so its volume varies through the year. **Flow is highest in spring** after the snowmelt, and after periods of heavy rain; it is typically lower in late summer and can be reduced further during hard winter freezes. We deliberately avoid publishing a single discharge figure because readings change daily — check current weather and water conditions on the Estonian Environment Agency portal before you travel if the flow matters to your plans."
-      },
-      {
-        "heading": "Nature & riparian habitat",
-        "content": "The gorge and its wooded banks are part of a protected natural landscape. The corridor supports typical Estonian riverside wildlife — birds, small mammals and riverine vegetation — and the surrounding forest is mixed spruce and deciduous woodland. Observe animals from a distance and stay on the marked paths so the habitat is not disturbed."
-      },
-      {
-        "heading": "Seasons & phenology",
-        "content": "The falls look different every season: a powerful, brown flood in spring; long, bright days and lower water in summer; amber and red foliage reflected in the pool in autumn; and, in cold spells, a frozen ice curtain in winter. Snow usually arrives in Estonia between late November and December and lingers into March, though the exact timing varies year to year."
-      },
-      {
-        "heading": "Nearby landmarks",
-        "content": "A short distance downstream once stood **Jägala Monastery**, a Cistercian foundation of the 14th century that was dissolved after the Reformation. The **Jägala River suspension bridge** at the river mouth is a separate, well-known spot about 4 km away and is described on its own in our nearby-attractions guides. The Jõelähtme area also holds heritage and nature sites worth combining with a waterfall visit."
+        "id": "1",
+        "title": "The lower river",
+        "content": "Salmon and trout live in the reach between the waterfall and the sea. Watch from the bank and leave riverside plants undisturbed."
       }
     ]
   },
   "historyLegends": {
-    "title": "Historical Background & Local Oral Tradition (Jägala Waterfall · Jägala juga)",
-    "subtitle": "※ The Oral Tradition section is compiled from field archives of the Estonian Folklore Society (Eesti Rahvasteaduse Selts). It is presented as folklore-material only, without scholarly assertion as to the historical truth of the narrated events.",
+    "title": "Conservation dates and map references",
+    "subtitle": "",
     "history": {
-      "title": "A. Documented Historical Background",
+      "title": "1959 and 2005",
       "paragraphs": [
-        "In the first half of the 14th century, Cistercian monks under the Teutonic Order's territorial jurisdiction founded Jägala Monastery (Jägala klooster) on the lower Jägala River, roughly 3 km downstream from the present waterfall. Fragments of the monastery's Liber frumenti (grain register) record that the brothers erected two undershot watermills against the river's natural knickpoint — this is the first time the Jägala drop enters the historical record as a source of hydraulic power, not simply as scenery.",
-        "After the Livonian War and Reformation upheavals of the 16th century the monastery was dissolved, the mills fell into decay, and Jägala juga reverted to a purely natural landscape identity. In 1781 the Baltic-German regional chronicler August Wilhelm Hupel devoted roughly two pages of his Topographisches Wörterbuch von Liv- und Ehstland to the waterfall's drop, hydrology and surrounding vegetation — the most complete surviving early-modern description.",
-        "The 19th century was the period in which Jägala Waterfall entered wider public consciousness. In 1823 the Tallinn–Narva post road was realigned to pass roughly 800 m north of the waterfall, converting it into a recognised 'natural stop' on the main route. Von Baer wrote his 1838 scholarly memorandum; from the 1870s onward the first Estonian-owned postcard publishers issued 'Jägala juga' series, with a combined print run in excess of 120,000 copies by 1914.",
-        "After the restoration of Estonian independence in 1991, Jägala Waterfall and the surrounding 107 hectares of woodland were formally designated a 'protected natural landscape' (kaitstav loodusmaastik), co-managed by the State Forest Management Centre (RMK) and Jõelähtme Parish. This administrative framework remains in place today."
+        "The waterfall gained protection in 1959. The river conservation area followed in 2005. This is why the falls and the river reach have separate records."
       ]
     },
     "folklore": {
-      "title": "B. Local Oral Tradition (Folklore Archives)",
+      "title": "Reading the map",
       "items": [
         {
-          "id": "vesihaldjas",
-          "title": "The Mistress of the Waterfall (Veesihaldjas)",
-          "source": "Source: Eesti Rahvasteaduse Selts field reference JH-1927/041, recorded by Juhan Sütiste, village of Jägala-Joa, 1927.",
-          "text": "According to the oral material collected in 1927, villagers located a tutelary 'mistress of the waters' (vesihaldjas) in the deep pool below the waterfall: clad in silvery-white water-grass robes, she was said to regulate the succession of spring flood and autumn low-water. The motif required anyone throwing a single undyed wool-thread into the pool's centre on the first morning of spring flood to be spared from overflow onto the village arable land in that year. In folklore classification, this is a well-attested 'local guardian sacrifice' pattern, widely distributed across Finno-Ugric oral traditions of the Baltic Sea region."
+          "id": "0",
+          "title": "What does EE0010150 mean on a map?",
+          "source": "Keskkonnaamet",
+          "text": "It identifies Jägala loodusala, the Natura 2000 site covered by the river conservation area. A conservation boundary does not mark a walking trail or a public access point."
         },
         {
-          "id": "bridal-wish",
-          "title": "The Bridal Wish in the Curtain",
-          "source": "Source: ERMS Estonian Folklore Database entry 42318, elderly informant interview, Jõelähtme Parish, 1961.",
-          "text": "This motif was recorded comparatively late (1961). The informant transmitted what she attributed to her grandmother's generation: a newly-wed couple standing side-by-side on the main viewing platform who silently voiced the same wish during the exact split-second a sun-rainbow pierced the mist would, it was said, 'have that wish heard by the river's memory within three years'. Folklore scholars generally classify this as a classic late-modern folk-invention: 'landscape threshold + contingent rare event = wish-making window', rather than a medieval tradition."
-        },
-        {
-          "id": "millers-gold",
-          "title": "The Miller's Gold of the Monastery",
-          "source": "Source: Unpublished parish manuscript Jägala-Joa Küla Memoaarid, c. 1935, special collections, University of Tartu Department of Estonian Studies.",
-          "text": "This legend attaches itself to the 16th century dissolution of the monastery. The last miller, the tale runs, on the night before troops were quartered in the monastery, took three small kegs of the chapter's accumulated gold coins and threw them into the waterfall's plunge pool. Over the following three centuries low-water 'gold-probing' parties appear in several unofficial chronicles, though no actual recovery is ever attested in archival documents. Typologically, the 'hidden monastic treasure in a body of water' template is shared by at least 30 comparable legends across the wider Baltic region."
+          "id": "1",
+          "title": "Where is the visitor café?",
+          "source": "Visit Harju",
+          "text": "For a north-bank meeting point, look up Jägala joa infokohvik at Põhjakalda tee 7. That address belongs to the café. Agree on the bank before leaving and send everyone the same pin."
         }
       ]
     },
-    "sections": [
-      {
-        "heading": "Documented history",
-        "content": "The lower Jägala River has been settled and travelled for centuries. A **Cistercian monastery was founded here in the 14th century** under the Teutonic Order and was dissolved after the Livonian War and the Reformation in the 16th century; its ruins lie a few kilometres downstream and are registered in Estonia’s national heritage records. Later, the Tallinn–Narva road passed close by, and the falls became a noted stop for travellers. The German-speaking Estophile **August Wilhelm Hupel** described Jägala Falls in his Topographisches Wörterbuch (1781), and the naturalist **Karl Ernst von Baer** mentioned the site in a memorandum of 1838. From the 19th century onward the falls appeared on early postcards and photographs, spreading its image well beyond Estonia."
-      },
-      {
-        "heading": "Folklore",
-        "content": "Like many Northern European waterfalls, Jägala has gathered local water-spirit tales over the generations. We publish only material we can verify; specific archival references for individual legends are still being checked and will be cited here once confirmed. If you hold a verifiable source, please send it via the contact link in the footer."
-      }
-    ]
+    "sections": []
   },
   "amenities": {
-    "title": "Amenity Type Reference (Neutral Classification — No Individual Businesses Recommended)",
+    "title": "Facilities at the falls",
     "subtitle": "※ This section lists amenity categories only, plus generic search keywords. No specific commercial venue is endorsed. Verify current availability via official tourism portals or live mapping platforms.",
     "items": [
       {
         "icon": "🅿️",
         "title": "Free parking",
-        "text": "Visit Harju lists a free car park at the site, off Kubja tee. See the Parking guide for location and walking directions."
+        "text": "Search for Jägala Waterfall in Jägala-Joa village. Visit Harju lists free parking. Follow the parking signs on arrival and check the information board before setting out."
       },
       {
         "icon": "🚻",
@@ -190,33 +143,33 @@
     "officialName": "Official Denomination",
     "officialNameValue": "Jägala Waterfall (Jägala juga, endonym)",
     "type": "Site Classification",
-    "typeValue": "Natural Waterfall · Geological Wonder · Protected Landscape · Eco-Tourism Site",
+    "typeValue": "Protected natural feature · Jägala River",
     "country": "Country",
     "countryValue": "Estonia (Republic of)",
     "county": "County / Parish",
     "countyValue": "Harju maakond · Jõelähtme vald",
     "googleRating": "Google Rating",
     "phone": "Enquiries",
-    "address": "Street Address (Car Park Access)",
-    "addressValue": "Kubja tee, Jägala-Joa, 74212 Harju maakond, Estonia"
+    "address": "Location",
+    "addressValue": "Joa puhkeala, Jägala-Joa, Jõelähtme vald, Harjumaa"
   },
   "hours": {
     "title": "Opening & Best-Visit Windows",
-    "park": "Protected Landscape",
-    "parkTime": "Open year-round, 24 hours — no ticket gates, no access-control barriers",
+    "park": "Jägala Waterfall",
+    "parkTime": "Open around the clock year-round. Observe any local closures.",
     "bestTime": "Peak Conditions by Season",
     "bestTimeSpring": "Spring (roughly April–May) brings the **highest water** of the year as snowmelt swells the river — the falls are at their most powerful, though the water is cold, brown and fast.",
-    "bestTimeSummer": "Summer offers the **longest daylight** and the easiest, warmest conditions, with lower, clearer water and green surroundings. Weekends are the busiest time to visit.",
+    "bestTimeSummer": "Spray can wet the stone and steps even in sunshine. If you see a sheen or feel your shoe slip, stop on dry ground and use the zoom for a closer view.",
     "bestTimeAutumn": "Autumn colours frame the gorge and the light is soft for photography, while crowds thin after the summer peak.",
-    "bestTimeWinter": "In cold spells a **frozen ice curtain** forms — a rare sight — but daylight is short and surfaces are icy. Stay on marked paths and never step onto the ice.",
-    "tip": "Aim for the first two hours after sunrise or the last two before sunset — warm side-light and visible mist create the strongest images."
+    "bestTimeWinter": "Prolonged cold can produce long icicles, but there is no fixed date. Look from a distance. Even if you see a gap behind the curtain, stay out from under hanging ice.",
+    "tip": "Round-the-clock opening does not guarantee lighting or snow clearance. Leave daylight for the return and turn around if you cannot see the edges of the steps."
   },
   "tickets": {
     "title": "Admission · Parking · Guided Walks",
-    "park": "Protected Landscape (Public Area)",
+    "park": "Jägala Waterfall",
     "parkPrice": "Free access — no ticket or pass required",
-    "parking": "Parking (Type Dependent)",
-    "parkingPrice": "Free on most site-adjacent car parks; some village-regulated bays may have paid parking — verify signage on arrival",
+    "parking": "Parking",
+    "parkingPrice": "Visit Harju lists free parking. Check signs in the car park.",
     "guided": "Organised Guided Walks (Estonian / English / Russian)",
     "guidedPrice": "Bookable through official regional tourism operators; rates vary by group size and language — no direct on-site ticket desk"
   },
@@ -234,7 +187,7 @@
     "drivingDesc": "Use current navigation for Jägala Waterfall and follow local signs. Visit Harju lists free parking; check overnight and camping conditions rather than assuming permission."
   },
   "route": {
-    "title": "Suggested Itinerary (2–3 Hours on Site)",
+    "title": "From the car park to the falls and back",
     "overview": "Plan an out-and-back visit using the paths open on the day. View the waterfall from dry ground, keep back from edges, take a break away from the water and return with enough time for your onward journey. Confirm facilities and route suitability before leaving.",
     "steps": [
       "Check the weather, daylight, local access notices and your return journey.",
@@ -353,37 +306,45 @@
   },
   "mapSection": {
     "title": "Location & Access Map — Jagala Waterfall (Jägala-Joa)",
-    "subtitle": "Kubja tee, Jägala-Joa, 74212 Harju maakond, Estonia · 59.4498° N, 25.1762° E",
+    "subtitle": "Waterfall pin · Jägala-Joa · 59.4498° N, 25.1788° E",
     "openMaps": "Open Live Map in Google Maps",
     "officialTourismText": "For the latest official updates, park regulations and regional tourism calendars, please consult",
     "officialTourismLink": "Visit Estonia · Official Tourism Portal of Estonia"
   },
   "faq": {
-    "title": "Frequently Asked Questions (FAQ · 6)",
+    "title": "Visitor questions",
     "items": [
       {
         "question": "How tall and wide is Jägala Waterfall?",
-        "answer": "It is about **8 metres high and more than 50 metres wide**, which makes it the widest natural waterfall in Estonia. The width comes from the river running along the limestone edge of the Baltic Klint."
+        "answer": "Jägala Waterfall (Jägala juga) in Jägala-Joa village is Estonia’s widest natural waterfall. The river drops about 8 metres over a ledge more than 50 metres wide."
       },
       {
         "question": "Is there an entrance fee or ticket?",
-        "answer": "No. Entry is **free and the site is open around the clock, all year**. There is no ticket office. Commercial guided tours that include the falls are priced separately by their operators."
+        "answer": "There is no admission charge to see the falls. Guided tours are priced separately."
       },
       {
-        "question": "Does the waterfall ever freeze?",
-        "answer": "Yes — in sustained cold spells a thick **ice curtain** can build up over the falls, usually in the depth of winter. It is a natural, weather-dependent phenomenon rather than a guaranteed date, so check recent visitor reports or webcams before making a special trip."
+        "question": "Where should I park?",
+        "answer": "Search for Jägala Waterfall in Jägala-Joa village. Visit Harju lists free parking. Follow the parking signs on arrival and check the information board before setting out."
       },
       {
-        "question": "Is the site accessible with a wheelchair or stroller?",
-        "answer": "A step-free route suitable for a wheelchair or stroller has not been confirmed. Ask Jõelähtme Parish about the exact approach, surface, slopes, steps and current closures before travelling. EPIKoda provides general accessibility advice, not certification of this route."
+        "question": "Are there steps at the falls?",
+        "answer": "There is a viewing staircase. Before descending, check the treads and consider the climb back up. If the steps look slick, stay on firm ground above, well back from the drop."
       },
       {
-        "question": "Can you swim at the waterfall?",
-        "answer": "For safety, do not swim, wade or let children play in the water at the waterfall. Stay on dry, stable ground away from the drop and river edge, supervise children closely and avoid river ice. This is safety advice, not a claim that an official blanket swimming ban has been verified; follow signs and consult Keskkonnaamet for current restrictions."
+        "question": "Is there a step-free route for wheels?",
+        "answer": "A continuous step-free route is unconfirmed. Ask Jõelähtme Parish which bank to approach from and check the surface and gradient between the car park and the view before travelling."
       },
       {
-        "question": "Are dogs allowed?",
-        "answer": "The area is generally open to leashed dogs, but it lies within a protected natural landscape, so keep pets under control, on marked paths, and clean up after them. Specific rules can change, so observe posted signage on site."
+        "question": "Can the path be wet on a sunny day?",
+        "answer": "Spray can wet the stone and steps even in sunshine. If you see a sheen or feel your shoe slip, stop on dry ground and use the zoom for a closer view."
+      },
+      {
+        "question": "When can I see an ice curtain?",
+        "answer": "Prolonged cold can produce long icicles, but there is no fixed date. Look from a distance. Even if you see a gap behind the curtain, stay out from under hanging ice."
+      },
+      {
+        "question": "Can I cross in shallow water?",
+        "answer": "Stay out of the river. Shallow water can hide slippery limestone. If you want to visit the other bank, plan a separate journey by public road and check the return route first."
       }
     ]
   },
@@ -467,9 +428,9 @@
     "saved": "Preferences saved. Thank you."
   },
   "officialManagement": {
-    "title": "About Jägala Waterfall (Governance & Protection Status)",
-    "text": "Jägala Waterfall is one of Estonia's most significant geological and hydrological landmarks. The 107-hectare protected landscape unit (kaitstav loodusmaastik) is co-managed by the **Estonian Ministry of the Environment**, the **State Forest Management Centre (RMK — Riigi Metsakeskus)** and **Jõelähtme Parish**.\n\nAs Estonia's highest-discharge natural waterfall, Jägala Waterfall simultaneously functions as a priority destination for domestic and international nature tourism, a field classroom for Baltic-region geoscience, and a core habitat node along the Jägala River ecological corridor. The co-management framework integrates visitor access with long-term ecosystem protection obligations.",
-    "description": "Jägala Waterfall and its surroundings lie within a **protected natural landscape** under Estonian nature-conservation rules. Visitor access is free, and the land is managed with the aim of protecting the gorge, the river and the surrounding forest while keeping the site open to the public. For regulations and official information, see the Estonian Ministry of the Environment / RMK and Jõelähtme Parish."
+    "title": "Protection of the falls and river",
+    "text": "Estonia’s EELIS register dates protection to 1959. It records Jägala juga as an individually protected natural feature (KLO4000058).\n\nJägala jõe hoiuala (KLO2000001) includes the reach from the falls to the river mouth. It protects river habitat, including habitat for salmon, river lamprey and bullhead.\n\nIt identifies Jägala loodusala, the Natura 2000 site covered by the river conservation area. A conservation boundary does not mark a walking trail or a public access point.",
+    "description": "Estonia’s EELIS register dates protection to 1959. It records Jägala juga as an individually protected natural feature (KLO4000058)."
   },
   "recommendations": {
     "title": "Further reading & sources",
@@ -483,10 +444,6 @@
       {
         "name": "Lahemaa National Park (RMK Official)",
         "url": "https://www.rmk.ee"
-      },
-      {
-        "name": "Jägala Monastery Ruins — Estonian Heritage Register (muis.ee)",
-        "url": "https://muis.ee"
       },
       {
         "name": "Paldiski Peninsula & Baltic Klint — Visit Estonia",
@@ -615,156 +572,184 @@
     "verifiedNote": "Safety, facilities, accessibility and transport wording reviewed on 9 November 2026 using the linked sources and the 3 November 2026 email from Liis Kurm, Visit Harju / Harju Ettevõtlus- ja Arenduskeskus (Harju-, Rapla-, Läänemaa DMO). This is a document review, not an on-site inspection or endorsement. Confirm current local conditions before travel."
   },
   "parking": {
-    "title": "Parking at Jägala Waterfall — Free Car Park & Tips",
-    "intro": "Visit Harju lists free parking at Jägala Waterfall. Check the current approach, signs and walking route before travelling; do not assume a level route or a fixed number of spaces.",
+    "title": "Parking at Jägala Waterfall and the walk to the falls",
+    "intro": "Search for Jägala Waterfall in Jägala-Joa village. Visit Harju lists free parking. Follow the parking signs on arrival and check the information board before setting out.",
     "sections": [
       {
-        "heading": "Where to park",
-        "content": "Use the current map and local signs to reach the waterfall parking. Visit Harju lists free parking; ask Jõelähtme Parish about access, vehicle restrictions and any temporary changes."
+        "heading": "Leaving the car park",
+        "content": "For a north-bank meeting point, look up Jägala joa infokohvik at Põhjakalda tee 7. That address belongs to the café. Agree on the bank before leaving and send everyone the same pin. Start at the information board. Follow the open path and note your way back. At the head of the stairs, pause to decide whether to descend."
       },
       {
-        "heading": "Finding the entrance on foot",
-        "content": "Follow the signed walking route from the car park towards the river. The path is natural ground and may be muddy after rain or snow; in winter it can be icy. Allow a few minutes of walking rather than expecting to view the falls from the car."
+        "heading": "When spaces run out",
+        "content": "If you arrive in several cars, agree where to regroup before looking for spaces. Leave access for emergency vehicles even if someone stays in the car."
       },
       {
-        "heading": "Electric vehicle charging",
-        "content": "There is no chargers confirmed at the site itself. The nearest charging points are in towns and highway service areas along the E20 corridor — check a live charger map for current locations and availability before you set out."
-      },
-      {
-        "heading": "Overnight & campers",
-        "content": "Do not assume overnight parking or camping is allowed. Check posted rules, landowner conditions and any nature-protection restrictions with Jõelähtme Parish or Keskkonnaamet."
+        "heading": "Wheelchairs and strollers",
+        "content": "Check two things separately before unloading a wheelchair. Is there room beside the car to unfold it, and is the route from that space to the view free of steps?"
       }
     ],
     "faq": {
-      "title": "Parking — FAQ",
+      "title": "Visitor questions",
       "items": [
         {
           "question": "Is parking free at Jägala Waterfall?",
-          "answer": "Visit Harju lists free parking. Follow current signs and check local conditions on arrival."
+          "answer": "Visit Harju lists free parking. Check signs in the car park."
         },
         {
-          "question": "How big is the car park?",
-          "answer": "A current capacity has not been confirmed. Groups and large vehicles should ask Jõelähtme Parish about arrangements in advance."
+          "question": "What if the car park is full?",
+          "answer": "Keep the entrance and walking paths clear. If no other signed space is available, come back later."
+        },
+        {
+          "question": "Are there steps at the falls?",
+          "answer": "There is a viewing staircase. Before descending, check the treads and consider the climb back up. If the steps look slick, stay on firm ground above, well back from the drop."
+        },
+        {
+          "question": "Is there a step-free route for wheels?",
+          "answer": "A continuous step-free route is unconfirmed. Ask Jõelähtme Parish which bank to approach from and check the surface and gradient between the car park and the view before travelling."
         },
         {
           "question": "Can I park overnight?",
           "answer": "Check current landowner and nature-protection rules before planning an overnight stay; this guide does not establish permission or a blanket legal ban."
         },
         {
-          "question": "Is there EV charging nearby?",
+          "question": "Where can I charge an electric car?",
           "answer": "Check a live charging map for compatible chargers and operating status before travelling; on-site charging has not been confirmed."
-        },
-        {
-          "question": "Is the car park accessible for strollers or wheelchairs?",
-          "answer": "A step-free route suitable for a wheelchair or stroller has not been confirmed. Ask Jõelähtme Parish about the exact approach, surface, slopes, steps and current closures before travelling. EPIKoda provides general accessibility advice, not certification of this route."
         }
       ]
     },
     "relatedTitle": "Related guides",
     "related": [
-      "/from-tallinn",
-      "/by-bus",
-      "/facilities",
-      "/tickets-opening-hours"
+      "/hiking-trails",
+      "/accessibility",
+      "/winter",
+      "/by-bus"
     ],
     "sourcesTitle": "Sources & verification",
     "sources": [
       {
-        "name": "Visit Harju — Jägala Waterfall",
+        "name": "Visit Harju · Jägala juga",
         "url": "https://visitharju.ee/en/jagala-waterfall/"
       },
       {
-        "name": "Jõelähtme Parish — access and facilities",
-        "url": "https://www.joelahtme.ee/kontakt"
+        "name": "Visit Estonia · Jägala juga",
+        "url": "https://visitestonia.com/en/jagala-waterfall"
       },
       {
-        "name": "EPIKoda — general accessibility advice",
-        "url": "https://epikoda.ee/"
+        "name": "EELIS · KLO4000058",
+        "url": "https://infoleht.eelis.ee/ala/1179"
       },
       {
-        "name": "Keskkonnaamet — restrictions and nature protection",
-        "url": "https://keskkonnaamet.ee/keskkonnaamet-uudised-kontakt/uldkontaktid-meie-kontorid"
+        "name": "Keskkonnaamet · Jägala jõe hoiuala (PDF)",
+        "url": "https://www.keskkonnaamet.ee/sites/default/files/documents/2026-11/J%C3%A4gala%20j%C3%B5e%20hoiuala%20kaitsekorralduskava.pdf"
       },
       {
-        "name": "Responsible visits to nature",
-        "url": "https://www.loodusturism.com/juhisedlooduses"
+        "name": "Visit Harju · Jägala joa infokohvik",
+        "url": "https://visitharju.ee/jagala-joa-infokohvik/"
+      },
+      {
+        "name": "Jõelähtme vald · 2026",
+        "url": "https://joelahtme.ee/uudised/joelahtme-vallavalitsuse-infokiri-0606-01092026"
+      },
+      {
+        "name": "Visit Harju · Jägala joa infokohvik",
+        "url": "https://visitharju.ee/jagala-joa-infokohvik/"
+      },
+      {
+        "name": "Jõelähtme vald · 2026",
+        "url": "https://joelahtme.ee/uudised/joelahtme-vallavalitsuse-infokiri-0606-01092026"
       }
     ],
-    "verifiedNote": "Safety, facilities, accessibility and transport wording reviewed on 9 November 2026 using the linked sources and the 3 November 2026 email from Liis Kurm, Visit Harju / Harju Ettevõtlus- ja Arenduskeskus (Harju-, Rapla-, Läänemaa DMO). This is a document review, not an on-site inspection or endorsement. Confirm current local conditions before travel."
+    "verifiedNote": "Check signs and path conditions on arrival."
   },
   "winter": {
-    "title": "Jägala Waterfall in Winter — The Ice Curtain Guide",
-    "intro": "In winter Jägala Waterfall transforms into one of Northern Europe's most accessible natural ice spectacles: after 5–7 consecutive days of sub-zero temperatures a translucent ice curtain 20–40 cm thick forms at the brink. Here is how to plan a safe winter visit.",
+    "title": "Jägala Waterfall in winter – ice curtain and slippery steps",
+    "intro": "In winter, view the ice at Jägala Waterfall from a distance. Skip the descent if the steps are icy and leave daylight for the walk back.",
     "sections": [
       {
         "heading": "The ice curtain",
-        "content": "In a sustained cold spell the falling water freezes into a **white ice curtain** draped over the limestone, often with icicles and frozen spray around the gorge. It is one of the most photographed winter sights in Estonia. Because it depends on the weather, there is no fixed date each year — it forms only after the cold has lasted long enough."
+        "content": "Ice can build out from the lip while a second wall forms in front of the rock. The space between them can look like a tunnel. Photograph it from well away because ice can break off overhead."
       },
       {
-        "heading": "When it tends to happen",
-        "content": "Cold weather in Estonia usually arrives between late November and December and can persist into February or March. The ice curtain is most likely in the depth of winter, but a mild spell can melt it quickly. Treat any forecast as a guide, not a guarantee."
+        "heading": "Icy steps",
+        "content": "Look at the shaded stretch of stairs as well as the first tread. Ice further down can make the return climb harder. Plan on the ice still being there when you come back."
       },
       {
-        "heading": "Daylight & conditions",
-        "content": "Winter daylight around Tallinn is short — roughly **six hours near the solstice** — so plan to arrive with plenty of light. Snow and ice make every surface slippery; wear grippy footwear and take it slowly on the paths."
-      },
-      {
-        "heading": "Safety in winter",
-        "content": "Stay on the marked paths and viewing areas. **Never walk onto the frozen river or the ice curtain** — the ice can be thin or unstable, and falling ice and icicles can drop from above. The falls themselves are not fenced along the natural edge, so keep children and pets close."
+        "heading": "Back before dark",
+        "content": "Round-the-clock opening does not guarantee lighting or snow clearance. Leave daylight for the return and turn around if you cannot see the edges of the steps."
       }
     ],
     "faq": {
-      "title": "Winter Visit — FAQ",
+      "title": "Visitor questions",
       "items": [
         {
-          "question": "When can I see the ice curtain?",
-          "answer": "Usually **late December to late February**, after sustained sub-zero temperatures of 5–7 consecutive days. Its formation and persistence depend on the weather."
+          "question": "When can I see an ice curtain?",
+          "answer": "Prolonged cold can produce long icicles, but there is no fixed date. Look from a distance. Even if you see a gap behind the curtain, stay out from under hanging ice."
         },
         {
-          "question": "Is the ice curtain safe to approach?",
-          "answer": "View ice formations from safe, dry ground well back from the edge. Never step onto river ice or stand under hanging ice. Platforms and boardwalk availability must be checked locally."
+          "question": "What should I bring in winter?",
+          "answer": "Wear winter boots with a good tread and warm gloves. Keep your phone in a warm pocket to save battery for the return."
         },
         {
-          "question": "What is the best time of day to photograph it?",
-          "answer": "The short **golden hour** around sunrise or sunset, when side-light makes the ice glow blue. Scout your composition beforehand."
+          "question": "What if the steps are icy?",
+          "answer": "Turn back before the first icy tread. Avoid the slope beside the stairs and keep off river ice. Retrace the part of the path where you had secure footing."
         },
         {
-          "question": "Do I need special clothing or gear?",
-          "answer": "Insulated, wind-proof clothing and proper footwear are essential; keep camera batteries warm. No specialised ice equipment is required if you stay on the paths."
+          "question": "Can I use the stairs after dark?",
+          "answer": "Round-the-clock opening does not guarantee lighting or snow clearance. Leave daylight for the return and turn around if you cannot see the edges of the steps."
         },
         {
-          "question": "Can I visit at all in winter?",
-          "answer": "Yes — the protected landscape is **open 24/7 year-round**, including the winter months."
+          "question": "Where should children stand?",
+          "answer": "Choose a dry spot well back from the edge. Keep children within reach and stop walking before taking a photo so nobody has to step backwards."
+        },
+        {
+          "question": "Where should I park?",
+          "answer": "Search for Jägala Waterfall in Jägala-Joa village. Visit Harju lists free parking. Follow the parking signs on arrival and check the information board before setting out."
         }
       ]
     },
     "relatedTitle": "Related guides",
     "related": [
       "/safety",
-      "/best-time-to-visit",
-      "/water-levels",
-      "/photography"
+      "/hiking-trails",
+      "/parking",
+      "/water-levels"
     ],
     "sourcesTitle": "Sources & verification",
     "sources": [
       {
-        "name": "Visit Harju — Jägala Waterfall",
+        "name": "Visit Harju · Jägala juga",
         "url": "https://visitharju.ee/en/jagala-waterfall/"
       },
       {
-        "name": "Jõelähtme Parish — access and facilities",
-        "url": "https://www.joelahtme.ee/kontakt"
+        "name": "Visit Estonia · Jägala juga",
+        "url": "https://visitestonia.com/en/jagala-waterfall"
       },
       {
-        "name": "Keskkonnaamet — restrictions and nature protection",
-        "url": "https://keskkonnaamet.ee/keskkonnaamet-uudised-kontakt/uldkontaktid-meie-kontorid"
+        "name": "EELIS · KLO4000058",
+        "url": "https://infoleht.eelis.ee/ala/1179"
       },
       {
-        "name": "Responsible visits to nature",
-        "url": "https://www.loodusturism.com/juhisedlooduses"
+        "name": "Keskkonnaamet · Jägala jõe hoiuala (PDF)",
+        "url": "https://www.keskkonnaamet.ee/sites/default/files/documents/2026-11/J%C3%A4gala%20j%C3%B5e%20hoiuala%20kaitsekorralduskava.pdf"
+      },
+      {
+        "name": "Visit Harju · Jägala joa infokohvik",
+        "url": "https://visitharju.ee/jagala-joa-infokohvik/"
+      },
+      {
+        "name": "Jõelähtme vald · 2026",
+        "url": "https://joelahtme.ee/uudised/joelahtme-vallavalitsuse-infokiri-0606-01092026"
+      },
+      {
+        "name": "Visit Harju · Jägala joa infokohvik",
+        "url": "https://visitharju.ee/jagala-joa-infokohvik/"
+      },
+      {
+        "name": "Jõelähtme vald · 2026",
+        "url": "https://joelahtme.ee/uudised/joelahtme-vallavalitsuse-infokiri-0606-01092026"
       }
     ],
-    "verifiedNote": "Safety, facilities, accessibility and transport wording reviewed on 9 November 2026 using the linked sources and the 3 November 2026 email from Liis Kurm, Visit Harju / Harju Ettevõtlus- ja Arenduskeskus (Harju-, Rapla-, Läänemaa DMO). This is a document review, not an on-site inspection or endorsement. Confirm current local conditions before travel."
+    "verifiedNote": "Check signs and path conditions on arrival."
   },
   "photos": {
     "title": "Jägala Waterfall Photos — Four Seasons at the Falls",
@@ -1120,44 +1105,44 @@
     "verifiedNote": "Safety, facilities, accessibility and transport wording reviewed on 9 November 2026 using the linked sources and the 3 November 2026 email from Liis Kurm, Visit Harju / Harju Ettevõtlus- ja Arenduskeskus (Harju-, Rapla-, Läänemaa DMO). This is a document review, not an on-site inspection or endorsement. Confirm current local conditions before travel."
   },
   "safety": {
-    "title": "Jägala Waterfall Safety Guide",
-    "intro": "Wet rock, the waterfall edge, flowing water and winter ice make this a site requiring care. Do not assume railings or rescue supervision. For safety, do not swim, wade or let children play in the water at the waterfall. Stay on dry, stable ground away from the drop and river edge, supervise children closely and avoid river ice. This is safety advice, not a claim that an official blanket swimming ban has been verified; follow signs and consult Keskkonnaamet for current restrictions.",
+    "title": "Jägala Waterfall safety in summer and winter",
+    "intro": "Keep clear of the drop, wet limestone and hanging ice at Jägala Waterfall. In an emergency call 112.",
     "sections": [
       {
-        "heading": "Slippery rocks & edges",
-        "content": "The limestone and wet rocks are **extremely slippery**, especially after rain or when spray settles. Wear grippy footwear, keep to the marked paths and viewing areas, and do not climb over railings or stand at the unguarded river edge. The drop and plunge pool are hazardous."
+        "heading": "Water and limestone",
+        "content": "Look for a dry way back before approaching the view. If spray reaches across the path, turn around while you still have firm footing."
       },
       {
-        "heading": "Water & currents",
-        "content": "For safety, do not swim, wade or let children play in the water at the waterfall. Stay on dry, stable ground away from the drop and river edge, supervise children closely and avoid river ice. This is safety advice, not a claim that an official blanket swimming ban has been verified; follow signs and consult Keskkonnaamet for current restrictions."
+        "heading": "Winter ice",
+        "content": "Prolonged cold can produce long icicles, but there is no fixed date. Look from a distance. Even if you see a gap behind the curtain, stay out from under hanging ice."
       },
       {
-        "heading": "Winter ice & falling ice",
-        "content": "In cold spells the falls freeze into an ice curtain, but **never walk onto the frozen river or the ice**. Ice and icicles can fall from above without warning. Stay on the marked paths and keep your distance from the scarp."
-      },
-      {
-        "heading": "Summer sun, ticks & terrain",
-        "content": "In summer the open areas are exposed — bring water and sun protection. Ticks live in the grass and vegetation, so check yourself after walks in the brush. The paths are natural ground and can be uneven."
-      },
-      {
-        "heading": "Emergency",
-        "content": "Call **112** for an emergency in Estonia. Save the location before travelling and tell someone your plan; do not rely on continuous mobile coverage."
+        "heading": "Calling for help",
+        "content": "Tell the dispatcher you are at Jägala Waterfall in Jõelähtme Parish. Describe your position relative to the information board, car park or stairs and give the bank if you know it."
       }
     ],
     "faq": {
-      "title": "Safety FAQ",
+      "title": "Visitor questions",
       "items": [
         {
-          "question": "Can you swim at the waterfall?",
-          "answer": "For safety, do not swim, wade or let children play in the water at the waterfall. Stay on dry, stable ground away from the drop and river edge, supervise children closely and avoid river ice. This is safety advice, not a claim that an official blanket swimming ban has been verified; follow signs and consult Keskkonnaamet for current restrictions."
+          "question": "Can the path be wet on a sunny day?",
+          "answer": "Spray can wet the stone and steps even in sunshine. If you see a sheen or feel your shoe slip, stop on dry ground and use the zoom for a closer view."
         },
         {
-          "question": "Is it safe to visit in winter?",
-          "answer": "Yes with care: stay on marked paths, never go onto the ice, and watch for falling ice. Daylight is short."
+          "question": "What if the steps are icy?",
+          "answer": "Turn back before the first icy tread. Avoid the slope beside the stairs and keep off river ice. Retrace the part of the path where you had secure footing."
         },
         {
-          "question": "Are there railings or fences?",
-          "answer": "Continuous barriers and the current condition of viewing facilities have not been confirmed. Keep well back from the drop and supervise children even where a railing is present."
+          "question": "Can I cross in shallow water?",
+          "answer": "Stay out of the river. Shallow water can hide slippery limestone. If you want to visit the other bank, plan a separate journey by public road and check the return route first."
+        },
+        {
+          "question": "Where should children stand?",
+          "answer": "Choose a dry spot well back from the edge. Keep children within reach and stop walking before taking a photo so nobody has to step backwards."
+        },
+        {
+          "question": "Can I use the stairs after dark?",
+          "answer": "Round-the-clock opening does not guarantee lighting or snow clearance. Leave daylight for the return and turn around if you cannot see the edges of the steps."
         },
         {
           "question": "What is the emergency number?",
@@ -1168,30 +1153,46 @@
     "relatedTitle": "Related guides",
     "related": [
       "/winter",
-      "/facilities",
-      "/tickets-opening-hours",
-      "/best-time-to-visit"
+      "/summer",
+      "/hiking-trails",
+      "/swimming"
     ],
     "sourcesTitle": "Sources & verification",
     "sources": [
       {
-        "name": "Visit Harju — Jägala Waterfall",
+        "name": "Visit Harju · Jägala juga",
         "url": "https://visitharju.ee/en/jagala-waterfall/"
       },
       {
-        "name": "Jõelähtme Parish — access and facilities",
-        "url": "https://www.joelahtme.ee/kontakt"
+        "name": "Visit Estonia · Jägala juga",
+        "url": "https://visitestonia.com/en/jagala-waterfall"
       },
       {
-        "name": "Keskkonnaamet — restrictions and nature protection",
-        "url": "https://keskkonnaamet.ee/keskkonnaamet-uudised-kontakt/uldkontaktid-meie-kontorid"
+        "name": "EELIS · KLO4000058",
+        "url": "https://infoleht.eelis.ee/ala/1179"
       },
       {
-        "name": "Responsible visits to nature",
-        "url": "https://www.loodusturism.com/juhisedlooduses"
+        "name": "Keskkonnaamet · Jägala jõe hoiuala (PDF)",
+        "url": "https://www.keskkonnaamet.ee/sites/default/files/documents/2026-11/J%C3%A4gala%20j%C3%B5e%20hoiuala%20kaitsekorralduskava.pdf"
+      },
+      {
+        "name": "Visit Harju · Jägala joa infokohvik",
+        "url": "https://visitharju.ee/jagala-joa-infokohvik/"
+      },
+      {
+        "name": "Jõelähtme vald · 2026",
+        "url": "https://joelahtme.ee/uudised/joelahtme-vallavalitsuse-infokiri-0606-01092026"
+      },
+      {
+        "name": "Visit Harju · Jägala joa infokohvik",
+        "url": "https://visitharju.ee/jagala-joa-infokohvik/"
+      },
+      {
+        "name": "Jõelähtme vald · 2026",
+        "url": "https://joelahtme.ee/uudised/joelahtme-vallavalitsuse-infokiri-0606-01092026"
       }
     ],
-    "verifiedNote": "Safety, facilities, accessibility and transport wording reviewed on 9 November 2026 using the linked sources and the 3 November 2026 email from Liis Kurm, Visit Harju / Harju Ettevõtlus- ja Arenduskeskus (Harju-, Rapla-, Läänemaa DMO). This is a document review, not an on-site inspection or endorsement. Confirm current local conditions before travel."
+    "verifiedNote": "Check signs and path conditions on arrival."
   },
   "bestTimeToVisit": {
     "title": "Best Time to Visit Jägala Waterfall",
@@ -1403,40 +1404,44 @@
     "verifiedNote": "Safety, facilities, accessibility and transport wording reviewed on 9 November 2026 using the linked sources and the 3 November 2026 email from Liis Kurm, Visit Harju / Harju Ettevõtlus- ja Arenduskeskus (Harju-, Rapla-, Läänemaa DMO). This is a document review, not an on-site inspection or endorsement. Confirm current local conditions before travel."
   },
   "jagalaRiver": {
-    "title": "The Jägala River",
-    "intro": "The **Jägala River (Jägala jõgi)** is one of the larger rivers of Harju County, flowing from its upland sources to the Gulf of Finland. The waterfall is the dramatic moment where the river meets the Baltic Klint near Jägala-Joa — and the river’s story continues to the sea, about 4 km away at its mouth.",
+    "title": "Jägala River – from the falls to the Gulf of Finland",
+    "intro": "The river meets the Gulf of Finland about 4 km downstream. That figure follows the river. Check access to the mouth separately before adding it to your walk.",
     "sections": [
       {
-        "heading": "The river in brief",
-        "content": "The Jägala drains a sizeable part of northern Estonia and reaches the Baltic at **Ihasalu / the river mouth** east of Tallinn. It is a real, fish-bearing river rather than a mountain stream, which is why its flow varies so clearly with the seasons (see our Water levels guide)."
+        "heading": "River valley",
+        "content": "EELIS describes a canyon about 280 metres long left by the retreat of the waterfall. Look downstream to follow the line of the gorge beyond the falling water."
       },
       {
-        "heading": "The waterfall’s place on the river",
-        "content": "The falls sit on the **lower reach**, where the river crosses the limestone edge of the Baltic Klint. The hard cap-rock and softer rock beneath created the ~8 m drop and the wide curtain. Downstream, the river cuts a short gorge before opening out toward the coast."
+        "heading": "Fish habitat",
+        "content": "Salmon and trout live in the reach between the waterfall and the sea. Watch from the bank and leave riverside plants undisturbed."
       },
       {
-        "heading": "The mouth & suspension bridge",
-        "content": "At its mouth the Jägala is crossed by a well-known **suspension bridge**, a separate viewpoint about **4 km from the waterfall** according to official tourism material. It is a different location, not a walkable 4 km trail from the falls — treat it as its own stop if you want both. The river-mouth and bridge are described on Visit Estonia."
-      },
-      {
-        "heading": "Nature along the corridor",
-        "content": "The river corridor holds mixed forest, meadows and riparian habitat supporting typical Estonian wildlife, including birds and small mammals. Fishing and other uses are regulated, so check current rules before any activity. Observe nature from a distance and stay on marked paths."
+        "heading": "River protection",
+        "content": "The protected reaches include the Jägala from the waterfall to the sea and part of a second river, the lower Jõelähtme up to Lundi dam. Check which river the map label refers to."
       }
     ],
     "faq": {
-      "title": "Jägala River FAQ",
+      "title": "Visitor questions",
       "items": [
         {
-          "question": "Where does the Jägala River flow?",
-          "answer": "Through Harju County to the Gulf of Finland, reaching the sea near Ihasalu, east of Tallinn."
+          "question": "When was the waterfall protected?",
+          "answer": "Estonia’s EELIS register dates protection to 1959. It records Jägala juga as an individually protected natural feature (KLO4000058)."
         },
         {
-          "question": "How far is the mouth from the waterfall?",
-          "answer": "Official tourism material lists the suspension bridge at the mouth as about 4 km from the falls — a separate spot, not a signed 4 km trail."
+          "question": "What does the river conservation area protect?",
+          "answer": "Jägala jõe hoiuala (KLO2000001) includes the reach from the falls to the river mouth. It protects river habitat, including habitat for salmon, river lamprey and bullhead."
         },
         {
-          "question": "Why does the flow change so much?",
-          "answer": "It is a real river fed by snowmelt and rain, so volume peaks in spring and after storms and drops in late summer."
+          "question": "What does EE0010150 mean on a map?",
+          "answer": "It identifies Jägala loodusala, the Natura 2000 site covered by the river conservation area. A conservation boundary does not mark a walking trail or a public access point."
+        },
+        {
+          "question": "Is this a loop walk?",
+          "answer": "A continuous loop is unconfirmed. Note where you left the car park and plan to double back. If the path closes, return instead of looking for a shortcut along the bank."
+        },
+        {
+          "question": "Can I cross in shallow water?",
+          "answer": "Stay out of the river. Shallow water can hide slippery limestone. If you want to visit the other bank, plan a separate journey by public road and check the return route first."
         },
         {
           "question": "Can you fish or swim?",
@@ -1446,30 +1451,47 @@
     },
     "relatedTitle": "Related guides",
     "related": [
-      "/photos",
-      "/waterfalls-near-tallinn",
-      "/jagala-vs-keila"
+      "/hiking-trails",
+      "/geology",
+      "/water-levels",
+      "/safety"
     ],
     "sourcesTitle": "Sources & verification",
     "sources": [
       {
-        "name": "Visit Harju — Jägala Waterfall",
+        "name": "Visit Harju · Jägala juga",
         "url": "https://visitharju.ee/en/jagala-waterfall/"
       },
       {
-        "name": "Jõelähtme Parish — access and facilities",
-        "url": "https://www.joelahtme.ee/kontakt"
+        "name": "Visit Estonia · Jägala juga",
+        "url": "https://visitestonia.com/en/jagala-waterfall"
       },
       {
-        "name": "Keskkonnaamet — restrictions and nature protection",
-        "url": "https://keskkonnaamet.ee/keskkonnaamet-uudised-kontakt/uldkontaktid-meie-kontorid"
+        "name": "EELIS · KLO4000058",
+        "url": "https://infoleht.eelis.ee/ala/1179"
       },
       {
-        "name": "Responsible visits to nature",
-        "url": "https://www.loodusturism.com/juhisedlooduses"
+        "name": "Keskkonnaamet · Jägala jõe hoiuala (PDF)",
+        "url": "https://www.keskkonnaamet.ee/sites/default/files/documents/2026-11/J%C3%A4gala%20j%C3%B5e%20hoiuala%20kaitsekorralduskava.pdf"
+      },
+      {
+        "name": "Visit Harju · Jägala joa infokohvik",
+        "url": "https://visitharju.ee/jagala-joa-infokohvik/"
+      },
+      {
+        "name": "Jõelähtme vald · 2026",
+        "url": "https://joelahtme.ee/uudised/joelahtme-vallavalitsuse-infokiri-0606-01092026"
+      },
+      {
+        "name": "Visit Harju · Jägala joa infokohvik",
+        "url": "https://visitharju.ee/jagala-joa-infokohvik/"
+      },
+      {
+        "name": "Jõelähtme vald · 2026",
+        "url": "https://joelahtme.ee/uudised/joelahtme-vallavalitsuse-infokiri-0606-01092026"
       }
     ],
-    "verifiedNote": "Safety, facilities, accessibility and transport wording reviewed on 9 November 2026 using the linked sources and the 3 November 2026 email from Liis Kurm, Visit Harju / Harju Ettevõtlus- ja Arenduskeskus (Harju-, Rapla-, Läänemaa DMO). This is a document review, not an on-site inspection or endorsement. Confirm current local conditions before travel."
+    "verifiedNote": "Check signs and path conditions on arrival."
   },
   "halfDayTrip": {
     "title": "Jägala Waterfall Half-Day Trip from Tallinn",
@@ -1804,70 +1826,94 @@
     "verifiedNote": "Safety, facilities, accessibility and transport wording reviewed on 9 November 2026 using the linked sources and the 3 November 2026 email from Liis Kurm, Visit Harju / Harju Ettevõtlus- ja Arenduskeskus (Harju-, Rapla-, Läänemaa DMO). This is a document review, not an on-site inspection or endorsement. Confirm current local conditions before travel."
   },
   "summer": {
-    "title": "Visiting Jägala Waterfall in Summer",
-    "intro": "Summer (June to August) brings long daylight, green gorges and the warmest, most family-friendly conditions at Jägala Waterfall. It is the busiest season, so early arrivals beat the crowds and the midday heat.",
+    "title": "Jägala Waterfall in summer – spray, steps and river views",
+    "intro": "On a summer visit, watch where the wind carries the spray before taking the stairs. The sun can dry the path while the steps stay wet.",
     "sections": [
       {
-        "heading": "What to expect",
-        "content": "Summer brings green foliage and long daylight for photography. Plan around the actual ground conditions and keep children away from the water; summer does not make the falls safe for paddling."
+        "heading": "Before going down",
+        "content": "Pause before the staircase to let people coming up pass. Pick a spot where you can stand with both feet planted and take a picture without stepping aside for other walkers."
       },
       {
-        "heading": "Beating the crowds",
-        "content": "Weekends and sunny holidays draw the most visitors. Arriving before 10:00 or visiting on a weekday keeps the experience peaceful, and the free car park fills later in the day."
+        "heading": "By the river",
+        "content": "Salmon and trout live in the reach between the waterfall and the sea. Watch from the bank and leave riverside plants undisturbed."
       },
       {
-        "heading": "Staying safe",
-        "content": "For safety, do not swim, wade or let children play in the water at the waterfall. Stay on dry, stable ground away from the drop and river edge, supervise children closely and avoid river ice. This is safety advice, not a claim that an official blanket swimming ban has been verified; follow signs and consult Keskkonnaamet for current restrictions."
+        "heading": "With children",
+        "content": "Choose a stopping point together before descending. If getting the camera out means letting go of a child’s hand, save the photo for a spot away from the bank."
       }
     ],
     "faq": {
-      "title": "Summer visit — FAQ",
+      "title": "Visitor questions",
       "items": [
         {
-          "question": "Is summer the best time to visit?",
-          "answer": "For comfort and family trips, yes. For solitude or ice formations, winter or spring suit better."
+          "question": "Where should I park?",
+          "answer": "Search for Jägala Waterfall in Jägala-Joa village. Visit Harju lists free parking. Follow the parking signs on arrival and check the information board before setting out."
         },
         {
-          "question": "How busy does it get?",
-          "answer": "Peak summer weekends are the busiest of the year; arrive early or on a weekday for a calmer visit."
+          "question": "What if the car park is full?",
+          "answer": "Keep the entrance and walking paths clear. If no other signed space is available, come back later."
+        },
+        {
+          "question": "Can the path be wet on a sunny day?",
+          "answer": "Spray can wet the stone and steps even in sunshine. If you see a sheen or feel your shoe slip, stop on dry ground and use the zoom for a closer view."
         },
         {
           "question": "Can we swim in summer?",
           "answer": "For safety, do not swim, wade or let children play in the water at the waterfall. Stay on dry, stable ground away from the drop and river edge, supervise children closely and avoid river ice. This is safety advice, not a claim that an official blanket swimming ban has been verified; follow signs and consult Keskkonnaamet for current restrictions."
         },
         {
-          "question": "Are there bugs or mosquitoes?",
-          "answer": "In calm, warm weather insects appear near the river; a normal repellent is enough for a short visit."
+          "question": "Where should children stand?",
+          "answer": "Choose a dry spot well back from the edge. Keep children within reach and stop walking before taking a photo so nobody has to step backwards."
+        },
+        {
+          "question": "How long should I allow for the walk?",
+          "answer": "Allow for pauses and the climb back up. If you have a bus to catch, set a turnaround time before going down the stairs."
         }
       ]
     },
     "relatedTitle": "Related guides",
     "related": [
-      "/best-time-to-visit",
+      "/parking",
+      "/hiking-trails",
       "/with-kids",
-      "/picnicking",
-      "/swimming"
+      "/safety"
     ],
     "sourcesTitle": "Sources & verification",
     "sources": [
       {
-        "name": "Visit Harju — Jägala Waterfall",
+        "name": "Visit Harju · Jägala juga",
         "url": "https://visitharju.ee/en/jagala-waterfall/"
       },
       {
-        "name": "Jõelähtme Parish — access and facilities",
-        "url": "https://www.joelahtme.ee/kontakt"
+        "name": "Visit Estonia · Jägala juga",
+        "url": "https://visitestonia.com/en/jagala-waterfall"
       },
       {
-        "name": "Keskkonnaamet — restrictions and nature protection",
-        "url": "https://keskkonnaamet.ee/keskkonnaamet-uudised-kontakt/uldkontaktid-meie-kontorid"
+        "name": "EELIS · KLO4000058",
+        "url": "https://infoleht.eelis.ee/ala/1179"
       },
       {
-        "name": "Responsible visits to nature",
-        "url": "https://www.loodusturism.com/juhisedlooduses"
+        "name": "Keskkonnaamet · Jägala jõe hoiuala (PDF)",
+        "url": "https://www.keskkonnaamet.ee/sites/default/files/documents/2026-11/J%C3%A4gala%20j%C3%B5e%20hoiuala%20kaitsekorralduskava.pdf"
+      },
+      {
+        "name": "Visit Harju · Jägala joa infokohvik",
+        "url": "https://visitharju.ee/jagala-joa-infokohvik/"
+      },
+      {
+        "name": "Jõelähtme vald · 2026",
+        "url": "https://joelahtme.ee/uudised/joelahtme-vallavalitsuse-infokiri-0606-01092026"
+      },
+      {
+        "name": "Visit Harju · Jägala joa infokohvik",
+        "url": "https://visitharju.ee/jagala-joa-infokohvik/"
+      },
+      {
+        "name": "Jõelähtme vald · 2026",
+        "url": "https://joelahtme.ee/uudised/joelahtme-vallavalitsuse-infokiri-0606-01092026"
       }
     ],
-    "verifiedNote": "Safety, facilities, accessibility and transport wording reviewed on 9 November 2026 using the linked sources and the 3 November 2026 email from Liis Kurm, Visit Harju / Harju Ettevõtlus- ja Arenduskeskus (Harju-, Rapla-, Läänemaa DMO). This is a document review, not an on-site inspection or endorsement. Confirm current local conditions before travel."
+    "verifiedNote": "Check signs and path conditions on arrival."
   },
   "autumn": {
     "title": "Visiting Jägala Waterfall in Autumn",
@@ -2634,62 +2680,94 @@
     "verifiedNote": "Safety, facilities, accessibility and transport wording reviewed on 9 November 2026 using the linked sources and the 3 November 2026 email from Liis Kurm, Visit Harju / Harju Ettevõtlus- ja Arenduskeskus (Harju-, Rapla-, Läänemaa DMO). This is a document review, not an on-site inspection or endorsement. Confirm current local conditions before travel."
   },
   "hikingTrails": {
-    "title": "Hiking & Walking Trails at Jägala Waterfall",
-    "intro": "Plan your walk around the paths currently open at Jägala Waterfall. Confirm surfaces, slopes and any temporary restrictions before visiting, especially for children or visitors with mobility needs.",
+    "title": "Walking from the car park to the Jägala Waterfall stairs",
+    "intro": "Start at the information board. Follow the open path and note your way back. At the head of the stairs, pause to decide whether to descend.",
     "sections": [
       {
-        "heading": "The basic viewpoint walk",
-        "content": "Check the current approach with Jõelähtme Parish and follow local signs. Plan a turnaround point for your group rather than assuming a flat route to a maintained platform."
+        "heading": "Car park and information board",
+        "content": "Search for Jägala Waterfall in Jägala-Joa village. Visit Harju lists free parking. Follow the parking signs on arrival and check the information board before setting out."
       },
       {
-        "heading": "Longer forest tracks",
-        "content": "Beyond the viewpoint, natural tracks follow the river and forest. They are unmarked or lightly marked, uneven and muddy after weather — proper shoes and a map help. Keep to paths to protect the reserve."
+        "heading": "At the stairs",
+        "content": "There is a viewing staircase. Before descending, check the treads and consider the climb back up. If the steps look slick, stay on firm ground above, well back from the drop."
       },
       {
-        "heading": "Combining walks",
-        "content": "You can link the Jägala walk with nearby nature trails (such as those in Lahemaa) for a fuller day. See our combined-trip guides for routing."
+        "heading": "The way back",
+        "content": "Before following the bank downstream, check where the path ends. The often quoted 4 km to the sea describes the river reach and cannot be used to time a walk."
       }
     ],
     "faq": {
-      "title": "Trails — FAQ",
+      "title": "Visitor questions",
       "items": [
         {
-          "question": "How long is the walk from parking?",
-          "answer": "Walking time depends on the chosen approach and conditions. Check the route before travelling; no fixed walk time is verified here."
+          "question": "How long should I allow for the walk?",
+          "answer": "Allow for pauses and the climb back up. If you have a bus to catch, set a turnaround time before going down the stairs."
         },
         {
-          "question": "Are the trails marked?",
-          "answer": "Follow the signs present on the day. Current waymarking and maintenance across the wider tracks have not been verified."
+          "question": "Can the path be wet on a sunny day?",
+          "answer": "Spray can wet the stone and steps even in sunshine. If you see a sheen or feel your shoe slip, stop on dry ground and use the zoom for a closer view."
         },
         {
-          "question": "How hard are they?",
-          "answer": "Check surfaces, steps and gradients for the particular route. Wet or icy ground may make even a short approach unsuitable."
+          "question": "What if the steps are icy?",
+          "answer": "Turn back before the first icy tread. Avoid the slope beside the stairs and keep off river ice. Retrace the part of the path where you had secure footing."
         },
         {
-          "question": "Can I walk to other sights?",
-          "answer": "Yes — the river and forest connect to wider routes; plan ahead and check access."
+          "question": "Is there a step-free route for wheels?",
+          "answer": "A continuous step-free route is unconfirmed. Ask Jõelähtme Parish which bank to approach from and check the surface and gradient between the car park and the view before travelling."
+        },
+        {
+          "question": "Can I cross in shallow water?",
+          "answer": "Stay out of the river. Shallow water can hide slippery limestone. If you want to visit the other bank, plan a separate journey by public road and check the return route first."
+        },
+        {
+          "question": "Can I use the stairs after dark?",
+          "answer": "Round-the-clock opening does not guarantee lighting or snow clearance. Leave daylight for the return and turn around if you cannot see the edges of the steps."
         }
       ]
     },
     "relatedTitle": "Related guides",
     "related": [
-      "/with-viru-bog",
-      "/with-dogs",
-      "/jagala-river",
-      "/best-time-to-visit"
+      "/parking",
+      "/summer",
+      "/winter",
+      "/safety"
     ],
     "sourcesTitle": "Sources & verification",
     "sources": [
       {
-        "name": "Visit Harju — Jägala Waterfall",
+        "name": "Visit Harju · Jägala juga",
         "url": "https://visitharju.ee/en/jagala-waterfall/"
       },
       {
-        "name": "Jõelähtme Parish — access and facilities",
-        "url": "https://www.joelahtme.ee/kontakt"
+        "name": "Visit Estonia · Jägala juga",
+        "url": "https://visitestonia.com/en/jagala-waterfall"
+      },
+      {
+        "name": "EELIS · KLO4000058",
+        "url": "https://infoleht.eelis.ee/ala/1179"
+      },
+      {
+        "name": "Keskkonnaamet · Jägala jõe hoiuala (PDF)",
+        "url": "https://www.keskkonnaamet.ee/sites/default/files/documents/2026-11/J%C3%A4gala%20j%C3%B5e%20hoiuala%20kaitsekorralduskava.pdf"
+      },
+      {
+        "name": "Visit Harju · Jägala joa infokohvik",
+        "url": "https://visitharju.ee/jagala-joa-infokohvik/"
+      },
+      {
+        "name": "Jõelähtme vald · 2026",
+        "url": "https://joelahtme.ee/uudised/joelahtme-vallavalitsuse-infokiri-0606-01092026"
+      },
+      {
+        "name": "Visit Harju · Jägala joa infokohvik",
+        "url": "https://visitharju.ee/jagala-joa-infokohvik/"
+      },
+      {
+        "name": "Jõelähtme vald · 2026",
+        "url": "https://joelahtme.ee/uudised/joelahtme-vallavalitsuse-infokiri-0606-01092026"
       }
     ],
-    "verifiedNote": "Safety, facilities, accessibility and transport wording reviewed on 9 November 2026 using the linked sources and the 3 November 2026 email from Liis Kurm, Visit Harju / Harju Ettevõtlus- ja Arenduskeskus (Harju-, Rapla-, Läänemaa DMO). This is a document review, not an on-site inspection or endorsement. Confirm current local conditions before travel."
+    "verifiedNote": "Check signs and path conditions on arrival."
   },
   "cycling": {
     "title": "Cycling to Jägala Waterfall",

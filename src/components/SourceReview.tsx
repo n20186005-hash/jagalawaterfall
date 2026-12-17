@@ -24,6 +24,10 @@ const content = {
   },
 };
 const sources = [
+  ['Visit Harju · Jägala joa infokohvik', 'https://visitharju.ee/jagala-joa-infokohvik/'],
+  ['EELIS · Jägala juga', 'https://infoleht.eelis.ee/ala/1179'],
+  ['Keskkonnaamet · Jägala jõe hoiuala (PDF)', 'https://www.keskkonnaamet.ee/sites/default/files/documents/2026-11/J%C3%A4gala%20j%C3%B5e%20hoiuala%20kaitsekorralduskava.pdf'],
+  ['Visit Estonia · Jägala juga', 'https://visitestonia.com/en/jagala-waterfall'],
   ['Visit Harju — Jägala Waterfall', 'https://visitharju.ee/en/jagala-waterfall/'],
   ['Jõelähtme Vallavalitsus', 'https://www.joelahtme.ee/kontakt'],
   ['Jõelähtme — 04.11.2026', 'https://www.joelahtme.ee/uudised/joelahtme-vallavalitsuse-infokiri-0810-03112026'],

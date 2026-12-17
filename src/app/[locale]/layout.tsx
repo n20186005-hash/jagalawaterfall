@@ -111,7 +111,7 @@ function buildTouristAttractionJsonLd(messages: any) {
     ],
     address: {
       '@type': 'PostalAddress',
-      streetAddress: 'Kubja tee',
+      streetAddress: 'Joa puhkeala',
       addressLocality: CITY_NAME,
       addressRegion: STATE_PROVINCE,
       postalCode: POSTAL_CODE,
@@ -131,29 +131,6 @@ function buildTouristAttractionJsonLd(messages: any) {
     },
     hasMap: MAPS_SHARE_URL,
     sameAs: [MAPS_SHARE_URL, REGIONAL_TOURISM_URL, OFFICIAL_TOURISM_URL],
-  };
-}
-
-type FaqItem = { question: string; answer: string };
-
-/** Markdown emphasis is rendered in the UI; structured data must be plain text. */
-function toPlainText(value: string = ''): string {
-  return value.replace(/\*\*/g, '').trim();
-}
-
-function buildFaqJsonLd(messages: any) {
-  const items: FaqItem[] = messages?.faq?.items || [];
-  return {
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: items.map((item) => ({
-      '@type': 'Question',
-      name: toPlainText(item.question),
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: toPlainText(item.answer),
-      },
-    })),
   };
 }
 
@@ -177,7 +154,7 @@ export default async function LocaleLayout({
     locale === 'et' ? 'et-EE' : locale === 'zh' ? 'zh-CN' : 'en';
 
   const touristAttractionLd = buildTouristAttractionJsonLd(messages);
-  const faqLd = buildFaqJsonLd(messages);
+
 
   return (
     <html lang={htmlLang} suppressHydrationWarning>
@@ -186,12 +163,6 @@ export default async function LocaleLayout({
           type="application/ld+json"
           dangerouslySetInnerHTML={{
             __html: JSON.stringify(touristAttractionLd),
-          }}
-        />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(faqLd),
           }}
         />
         <script

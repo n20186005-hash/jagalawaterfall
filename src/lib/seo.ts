@@ -16,7 +16,7 @@ export const COUNTRY_NAME = 'Estonia';
 export const COUNTRY_CODE_2LETTER = 'EE';
 export const POSTAL_CODE = '74212';
 export const LATITUDE = 59.4498004;
-export const LONGITUDE = 25.1761703;
+export const LONGITUDE = 25.1787506;
 
 export const MAPS_SHARE_URL = 'https://maps.app.goo.gl/xJkCSWytaQ98iHhY6';
 export const MAPS_EMBED_SRC =

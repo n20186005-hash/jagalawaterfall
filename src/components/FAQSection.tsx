@@ -6,6 +6,27 @@ import RichInline from '@/components/RichInline';
 
 type FaqItem = { question: string; answer: string };
 
+/** Markdown emphasis is rendered in the UI; structured data must be plain text. */
+function toPlainText(value: string = ''): string {
+  return value.replace(/\*\*/g, '').trim();
+}
+
+function buildFaqJsonLd(messages: any) {
+  const items: FaqItem[] = messages?.faq?.items || [];
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: items.map((item) => ({
+      '@type': 'Question',
+      name: toPlainText(item.question),
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: toPlainText(item.answer),
+      },
+    })),
+  };
+}
+
 export default function FAQSection() {
   const t = useTranslations('faq');
   const messages = useMessages() as any;
@@ -14,6 +35,7 @@ export default function FAQSection() {
 
   return (
     <section id="faq" className="section-padding">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(buildFaqJsonLd(messages)) }} />
       <div className="max-w-4xl mx-auto">
         <h2
           className="font-display text-3xl sm:text-4xl font-semibold mb-6 text-center"

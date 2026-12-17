@@ -1,7 +1,8 @@
-import { useTranslations, useMessages } from 'next-intl';
+import { useTranslations, useMessages, useLocale } from 'next-intl';
 import RichInline from '@/components/RichInline';
 
 export default function Intro() {
+  const locale = useLocale();
   const t = useTranslations('intro');
   const tOff = useTranslations('officialManagement');
   const messages = useMessages() as any;
@@ -33,6 +34,13 @@ export default function Intro() {
           {t('description')}
         </p>
 
+        <ul className="flex flex-wrap gap-x-5 gap-y-3 mb-8">
+          {(['parking', 'hikingTrails', 'winter', 'summer', 'safety', 'jagalaRiver'] as const).map((key, i) => (
+            <li key={key}>
+              <a className="underline underline-offset-4" href={`/${locale}/${['parking', 'hiking-trails', 'winter', 'summer', 'safety', 'jagala-river'][i]}`}>{messages[key].title}</a>
+            </li>
+          ))}
+        </ul>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           <div
             className="rounded-xl p-6 sm:p-8"

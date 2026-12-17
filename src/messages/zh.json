@@ -1,12 +1,12 @@
 {
   "meta": {
-    "title": "贾加拉瀑布 Jägala Waterfall｜停车场、塔林出发交通与游览指南",
-    "description": "贾加拉瀑布（Jägala juga）游览指南：免费停车场、塔林出发约 30 分钟车程的路线与公交方式、最佳季节、冬季冰瀑景观与实用贴士。",
+    "title": "贾加拉瀑布 Jägala juga｜免费停车、观瀑楼梯与冬夏步行指南",
+    "description": "到 Jägala-Joa 村看贾加拉瀑布，先找免费停车场和信息牌。了解观瀑楼梯怎么走、夏天哪里容易打滑、冬天何时折返，以及带婴儿车出发前该确认什么。",
     "ogImageAlt": "贾加拉瀑布 Jägala Waterfall - Jägala-Joa，爱沙尼亚"
   },
   "ta": {
     "name": "Jägala Waterfall (Jägala juga)",
-    "description": "Jägala Waterfall（贾加拉瀑布，Jägala juga）综合游览指南，位于爱沙尼亚哈尔尤县 Jägala-Joa。"
+    "description": "贾加拉瀑布（Jägala juga，英文 Jägala Waterfall）位于 Jõelähtme 市镇的 Jägala-Joa 村，高约 8 米、宽逾 50 米，是爱沙尼亚最宽的天然瀑布。"
   },
   "common": {
     "ariaToggleTheme": "切换主题",
@@ -33,10 +33,10 @@
   "hero": {
     "titleFull": "贾加拉瀑布 Jägala Waterfall — 爱沙尼亚最宽的天然瀑布",
     "title": "贾加拉瀑布",
-    "subtitle": "免费停车 · 距塔林约 30 分钟 · 全天开放 · 冬季冰瀑",
+    "subtitle": "免费停车 · 观瀑楼梯 · 冬夏步行",
     "rating": "{value}/5",
     "reviewCount": "{count} 条 Google 评价",
-    "type": "天然瀑布 · 旅游景点",
+    "type": "受保护的自然地物 · Jägala 河",
     "openMaps": "查看位置"
   },
   "breadcrumb": {
@@ -46,127 +46,80 @@
   "intro": {
     "aboutTitle": "About Jägala Waterfall（关于贾加拉瀑布）",
     "title": "探索贾加拉瀑布",
-    "equivalenceStatement": "欢迎来到 **Jägala Waterfall**，公认为核心的 **Jagala Waterfall**（贾加拉瀑布）。位于 **爱沙尼亚** **哈尔尤县** **Jägala-Joa** 的中心地带，这一目的地是到访该地区旅行者的核心枢纽。",
-    "description": "Jägala 瀑布（爱沙尼亚语：Jägala juga）是**爱沙尼亚最宽的天然瀑布**，高约 8 米、宽逾 50 米，Jägala 河在此跌过波罗的海冰碛崖（Baltic Klint）。它位于 Jägala-Joa 村附近、塔林以东约 30 公里处，全年全天对游客开放。下面是为真实出行准备的、有来源支撑的实用信息；交通、季节、摄影与周边游览的深入指南都从这里链接出去。",
+    "equivalenceStatement": "贾加拉瀑布（Jägala juga，英文 Jägala Waterfall）位于 Jõelähtme 市镇的 Jägala-Joa 村，高约 8 米、宽逾 50 米，是爱沙尼亚最宽的天然瀑布。",
+    "description": "瀑布附近有免费停车场、信息牌和观瀑楼梯。如果约在游客信息咖啡馆碰面，请选北岸，搜索 Põhjakalda tee 7。",
     "visitGuide": {
       "title": "游览建议",
       "items": [
-        {
-          "icon": "🚗",
-          "text": "**自驾：** 经 E20（塔林—纳尔瓦）向东约 25–30 公里 / 30–40 分钟，景点处设有免费停车场。"
-        },
-        {
-          "icon": "🚌",
-          "text": "**巴士：** 在 Peatus.ee 输入出发地、Jägala 瀑布及出行日期，核对上下车站、换乘、最后步行段与返程；不要只凭同名村庄或线路方向选车。"
-        },
-        {
-          "icon": "🆓",
-          "text": "**门票与时间：** 免费，全年全天开放——没有售票处。"
-        },
-        {
-          "icon": "🌊",
-          "text": "**水量：** 春季融雪后最大；持续寒冷时可能形成厚冰瀑。"
-        },
-        {
-          "icon": "📸",
-          "text": "**最佳光线：** 柔和的清晨与黄昏；瀑布大致朝南。"
-        }
+        "晴天水雾也能打湿石面和台阶。看见路面反光或感觉鞋底打滑，就停在干燥处，用变焦取景。",
+        "在第一处结冰的台阶前折返。别从楼梯旁的斜坡绕下去，也别踏上河冰。沿来时走过、脚下稳当的路返回。",
+        "全天开放不保证有照明或除雪。给回程留足日光，如果已看不清台阶边缘，就不要继续下行。"
       ]
     },
     "alsoKnownAs": {
-      "title": "景区特色",
+      "title": "出发前先确认",
       "items": [
-        "爱沙尼亚最大的天然瀑布，落差约8米",
-        "独特的石灰岩河谷地貌，地质景观丰富",
-        "四季景色各异，春夏季瀑布奔腾，冬季形成冰挂奇观",
-        "周边森林生态系统完整，野生动植物资源丰富"
+        "尚未核实有完整环线。记住离开停车场的位置，按原路往返安排时间。遇到封路就折返，别沿河岸抄近路。",
+        "尚未确认有全程无台阶路线。出发前向 Jõelähtme 市镇询问应从哪一岸进入，并确认从停车场到观景处的坡度与路面。"
       ]
     },
-    "nearbyTitle": "贾加拉瀑布（Jagala Waterfall）周边地标与景点",
-    "nearbyText": "在游览 **Jägala Waterfall** 时，游客可轻松探索周边历史地标与景点，包括 **拉赫马国家公园（Lahemaa National Park）** 和 **贾加拉修道院遗址（Jägala Monastery Ruins）**。"
+    "nearbyTitle": "能一直走到海边吗？",
+    "nearbyText": "瀑布下游约 4 公里处，河水汇入芬兰湾。这段距离按河道计算。想看河口，需另查入口与回程，不能据此推算步行时间。"
   },
   "knowledge": {
-    "title": "贾加拉瀑布（Jägala Waterfall）深度档案：地质 · 生态 · 人文",
+    "title": "河流与石灰岩崖壁",
     "locationTitle": "贾加拉瀑布（Jagala Waterfall）的位置与前往方式（Jägala-Joa，哈尔尤县）",
-    "landmarksTitle": "贾加拉瀑布（Jagala Waterfall）周边地标与自然遗产（拉赫马国家公园 / 贾加拉修道院遗址）",
+    "landmarksTitle": "能一直走到海边吗？",
     "historyTitle": "贾加拉瀑布（Jägala Waterfall）历史背景 · 近代保护 · 口头传承文献",
     "sections": [
       {
-        "heading": "地质——波罗的海冰碛崖",
-        "content": "瀑布位于**波罗的海冰碛崖**边缘，这是一条沿芬兰湾南岸延伸的石灰岩悬崖。Jägala 河在此越过崖缘：**奥陶纪石灰岩**构成坚硬的顶层，其下较软的岩层被侵蚀掏空，留下约 8 米的落差。这也解释了瀑布为何宽而不高，以及为何河在崖下切出一段短峡谷。"
+        "id": "0",
+        "title": "峡谷",
+        "content": "据 EELIS 记载，瀑布向上游后退，留下长约 280 米的峡谷。从稳固处朝下游望，可以观察水幕下方延伸的两侧崖壁。"
       },
       {
-        "heading": "水文——随季节变化的河流",
-        "content": "Jägala 是一条真正的河流而非山涧，因此流量全年变化。**春季融雪时流量最大**，强降雨后也会上涨；夏末通常较低，严冬封冻时进一步减小。我们刻意不给出一个固定的流量数字，因为读数每天都在变——如果流量对你的行程重要，出行前请查阅爱沙尼亚环境局的天气与水文门户。"
-      },
-      {
-        "heading": "自然与河岸生境",
-        "content": "峡谷及其林木覆盖的河岸属于受保护的自然景观。这里栖息着典型的爱沙尼亚河流生境——鸟类、小型哺乳动物与河岸植被——周边是云杉与阔叶混交林。请远距离观察动物，并留在标识步道上，以免打扰生境。"
-      },
-      {
-        "heading": "季节与物候",
-        "content": "瀑布每个季节都不同：春季是强劲、浑浊的洪水；夏季白昼最长、天气最暖、水量较低；秋季峡谷被金黄与红色叶色装点；严冬里则可能形成冻结的冰瀑。爱沙尼亚的雪通常在 11 月底至 12 月间到来，并持续到 3 月，但具体时间逐年不同。"
-      },
-      {
-        "heading": "周边地标",
-        "content": "下游不远处曾矗立着 **Jägala 修道院**，这是 14 世纪熙笃会修道院，宗教改革与立窝尼亚战争后被解散。河口的 **Jägala 河吊桥**是另一个知名景点，距瀑布约 4 公里，在我们\"周边游览\"指南中单独介绍。Jõelähtme 一带还有值得与瀑布串联的遗产与自然景点。"
+        "id": "1",
+        "title": "下游",
+        "content": "从瀑布到入海口的河段有鲑鱼和鳟鱼栖息。请在岸上观察，避免踩踏沿河植被。"
       }
     ]
   },
   "historyLegends": {
-    "title": "历史背景与地方口头传承文献（Jägala Waterfall · Jägala juga）",
-    "subtitle": "※ 口头传承板块内容整理自爱沙尼亚民俗学会（Eesti Rahvasteaduse Selts）田野档案，仅作为民俗学资料呈现，不构成对事件真实性的学术主张。",
+    "title": "保护沿革与地图标注",
+    "subtitle": "",
     "history": {
-      "title": "一、历史背景（文献可考部分）",
+      "title": "1959 年与 2005 年",
       "paragraphs": [
-        "14世纪上半叶，条顿骑士团领地内的西多会修士在贾加拉河下游建立贾加拉修道院（Jägala klooster，遗址今距瀑布约3 km）。修道院的《谷物册》（Liber frumenti）残片显示，修士们利用贾加拉河的天然落差修筑了两处下击式水磨（undershot watermill），用于加工贡赋谷物——这是贾加拉河第一次以水力资源的身份进入历史记录。",
-        "16世纪北方战争与宗教改革之后，修道院解散，水磨随之废弃，贾加拉瀑布回归纯粹的自然景观身份。1781年，波罗的海德意志地方编年史家奥古斯特·威廉·胡特尔（August Wilhelm Hupel）在其《利沃尼亚地名词典》中以约两页篇幅描述了瀑布的落差、水文与周边植被，这是目前已知对瀑布最完整的早期现代描述。",
-        "19世纪是贾加拉瀑布进入公共视野的关键一百年。1823年通往纳尔瓦的驿道改线，从瀑布北侧约800米经过，使得该地成为塔林—纳尔瓦驿路上的中途「自然观景点」。1838年冯·贝尔（K. E. von Baer）正式为圣彼得堡科学院撰写专题札记；1870年代起，爱沙尼亚第一批本地明信片出版社开始发行「Jägala juga」主题明信片，发行量累计超过12万张。",
-        "1991年爱沙尼亚恢复独立后，贾加拉瀑布与周边107公顷林地被整体划定为「保护性自然景观」（kaitstav loodusmaastik），由国家森林管理中心（RMK）与约莱赫特梅乡（Jõelähtme vald）协同管理，这一管理框架持续至今。"
+        "瀑布于 1959 年受到保护。河流保护区于 2005 年设立，因此查阅登记资料时，瀑布和河段各有条目。"
       ]
     },
     "folklore": {
-      "title": "二、地方口头传承（民俗档案记录）",
+      "title": "如何读地图",
       "items": [
         {
-          "id": "vesihaldjas",
-          "title": "瀑布女主人（Veesihaldjas）传说",
-          "source": "来源：Eesti Rahvasteaduse Selts 田野编号 JH-1927/041，记录人：Juhan Sütiste，1927年采自 Jägala-Joa 村",
-          "text": "根据1927年采录的口述资料，当地村民称瀑布深潭处居住着一位「水之守护女主」（vesihaldjas），她以银白色水草为衣，负责调节春汛与秋涸的时序。传说中，若有人在春汛第一日清晨将一枚未染色的羊毛线投入水潭中央，当年的河流便不会泛滥到村中耕地。民俗学分类上，这属于「地方守护神献祭母题」，广泛分布于波罗的海芬兰-乌戈尔语族民族的口头传承网络中。"
+          "id": "0",
+          "title": "地图上的 EE0010150 是什么？",
+          "source": "Keskkonnaamet",
+          "text": "这是河流保护区所涵盖的 Natura 2000 保护地 Jägala loodusala 的编号。保护地边界不能用作步道线或公共入口指引。"
         },
         {
-          "id": "bridal-wish",
-          "title": "新婚夫妇的水帘许愿",
-          "source": "来源：ERMS 爱沙尼亚民俗数据库编号 42318，1961年采自约莱赫特梅乡老年访谈",
-          "text": "这一母题出现较晚，记录于1961年。受访者回忆其祖母辈的风俗：新婚夫妇若能并肩站在主观景台上，在阳光穿过水雾出现彩虹的那一瞬间同时默念同一个愿望，则该愿望「将在三年之内被河之记忆听到」。民俗学者通常将其归类为「景观阈值+时序偶发事件=许愿窗口」的典型近现代民俗创造，而非中世纪的古老传承。"
-        },
-        {
-          "id": "millers-gold",
-          "title": "修道院磨坊主的黄金",
-          "source": "来源：未刊乡志手稿《Jägala-Joa Küla Memoaarid》，约1935年，藏于塔林大学爱沙尼亚学系特藏",
-          "text": "该传说关联16世纪修道院解散事件：传说最后一任磨坊主在军队进驻前一夜，把修道院积攒的三小桶金币投入瀑布深潭。此后三百年间多次有人在枯水期下河「探金」，但档案中未见任何真实打捞记录。民俗学角度，该母题属于「寺院财宝+水体藏匿」的通用模板，在波罗的海地区至少有30余处类似传说的地理分布。"
+          "id": "1",
+          "title": "游客信息咖啡馆在哪一岸？",
+          "source": "Visit Harju",
+          "text": "若约在北岸集合，可搜索游客信息咖啡馆 Jägala joa infokohvik，地址是 Põhjakalda tee 7。这是咖啡馆的地址。出发前先约好河岸，把同一个定位发给同行者。"
         }
       ]
     },
-    "sections": [
-      {
-        "heading": "有据可查的历史",
-        "content": "Jägala 下游河谷被开发与通行已达数百年。一座**熙笃会修道院于 14 世纪**在条顿骑士团治下建立，并于 16 世纪立窝尼亚战争与宗教改革后被解散；其废墟位于下游数公里处，已登记入爱沙尼亚国家遗产名录。此后塔林—纳尔瓦大道从近旁经过，瀑布成为旅人熟知的停靠点。德语爱沙尼亚学家 **August Wilhelm Hupel** 在其《Topographisches Wörterbuch》（1781）中描述了 Jägala 瀑布，博物学家 **Karl Ernst von Baer** 也在 1838 年的备忘录中提及此地。自 19 世纪起，瀑布出现在早期明信片与照片中，声名远播至爱沙尼亚之外。"
-      },
-      {
-        "heading": "民间传说",
-        "content": "与北欧许多瀑布一样，Jägala 也积累了当地的水精灵传说。我们只发布能够核实的内容；个别传说的档案出处仍在核查中，一经确认将在此引用。如果你掌握可核实的来源，请通过页脚的联系链接告知我们。"
-      }
-    ]
+    "sections": []
   },
   "amenities": {
-    "title": "周边设施类型参考（中立分类，不推荐具体商户）",
+    "title": "瀑布附近设施",
     "subtitle": "※ 本板块仅提供设施类型（type of amenity）的分类说明和一般搜索关键词，非营利推荐，具体商户请以官方旅游门户或地图平台实时检索结果为准。",
     "items": [
       {
         "icon": "🅿️",
         "title": "免费停车",
-        "text": "Visit Harju 的景点页面列有免费停车；具体入口、车位与临时调整请向 Jõelähtme 乡政府确认，并遵守现场标识。"
+        "text": "在地图上搜 Jägala-Joa 村的 Jägala juga，抵达后按停车标志入场。Visit Harju 列有免费停车场。下车后先看信息牌，再选步行方向。"
       },
       {
         "icon": "🚻",
@@ -190,33 +143,33 @@
     "officialName": "正式名称",
     "officialNameValue": "贾加拉瀑布（Jägala Waterfall / Jägala juga）",
     "type": "景点类型",
-    "typeValue": "天然瀑布、自然景观、地质奇观、生态旅游地",
+    "typeValue": "受保护的自然地物 · Jägala 河",
     "country": "国家",
     "countryValue": "爱沙尼亚",
     "county": "县",
     "countyValue": "哈尔尤县",
     "googleRating": "谷歌评分",
     "phone": "电话",
-    "address": "地址",
-    "addressValue": "Kubja tee, Jägala-Joa, 74212 Harju maakond, Estonia"
+    "address": "景点位置",
+    "addressValue": "Joa puhkeala, Jägala-Joa, Jõelähtme vald, Harjumaa"
   },
   "hours": {
     "title": "开放时间",
-    "park": "景区开放",
-    "parkTime": "全年全天开放，无门禁限制",
+    "park": "贾加拉瀑布",
+    "parkTime": "全年全天开放，请遵守现场临时封闭提示。",
     "bestTime": "最佳观赏时段",
     "bestTimeSpring": "春季（约 4–5 月）融雪使流量达到**全年最大**，瀑布最为壮观，但水冰冷、浑浊且湍急。",
-    "bestTimeSummer": "夏季提供**最长的白昼**与最轻松、温暖的条件，水量较低、较清，四周葱绿。周末是游客最多的时候。",
+    "bestTimeSummer": "晴天水雾也能打湿石面和台阶。看见路面反光或感觉鞋底打滑，就停在干燥处，用变焦取景。",
     "bestTimeAutumn": "秋色装点峡谷，光线柔和适合摄影，夏季高峰后人流也减少。",
-    "bestTimeWinter": "持续寒冷时会形成**冻结的冰瀑**——罕见的景致——但白昼短、地面易结冰。请留在标识步道，切勿踏上冰面。",
-    "tip": "建议清晨或傍晚到访，光线柔和，适合摄影"
+    "bestTimeWinter": "持续低温时可能形成冰挂，没有固定日期。请从远处看，即使冰帘后出现空隙，也不要走到悬冰下方。",
+    "tip": "全天开放不保证有照明或除雪。给回程留足日光，如果已看不清台阶边缘，就不要继续下行。"
   },
   "tickets": {
     "title": "门票价格",
-    "park": "景区公共区域",
+    "park": "贾加拉瀑布",
     "parkPrice": "免费开放，无需门票",
-    "parking": "停车场",
-    "parkingPrice": "免费停车",
+    "parking": "停车",
+    "parkingPrice": "Visit Harju 列有免费停车场，具体以场内标志为准。",
     "guided": "导游讲解",
     "guidedPrice": "需提前预约，价格面议"
   },
@@ -234,7 +187,7 @@
     "drivingDesc": "从塔林沿E20高速东行，在Jägala出口下高速，按指示牌行驶即可。景区设有免费停车场。"
   },
   "route": {
-    "title": "游览路线",
+    "title": "从停车场步行往返瀑布",
     "overview": "先核对交通和现场开放路线，再从允许进入的干燥岸上观景。根据当日路况和同行者能力决定步行范围，不进入浅滩、水潭或瀑布下方；遇湿滑、结冰或封闭路段及时返回。",
     "steps": [
       "出发前核对天气、交通、返程和 Jõelähtme 乡政府的现场信息",
@@ -353,37 +306,45 @@
   },
   "mapSection": {
     "title": "贾加拉瀑布（Jagala Waterfall）的位置与前往方式（Jägala-Joa）",
-    "subtitle": "Kubja tee, Jägala-Joa, 74212 Harju maakond, Estonia",
+    "subtitle": "瀑布定位 · Jägala-Joa · 59.4498° N, 25.1788° E",
     "openMaps": "在 Google Maps 打开",
     "officialTourismText": "有关官方更新及区域旅游资讯，请访问",
     "officialTourismLink": "爱沙尼亚 / 哈尔尤县官方旅游门户"
   },
   "faq": {
-    "title": "常见问题（FAQ · 6）",
+    "title": "游览常见问题",
     "items": [
       {
         "question": "Jägala 瀑布有多高多宽？",
-        "answer": "高约 **8 米、宽逾 50 米**，是爱沙尼亚最宽的天然瀑布。宽度源于河流沿波罗的海冰碛崖的石灰岩边缘流过。"
+        "answer": "贾加拉瀑布（Jägala juga，英文 Jägala Waterfall）位于 Jõelähtme 市镇的 Jägala-Joa 村，高约 8 米、宽逾 50 米，是爱沙尼亚最宽的天然瀑布。"
       },
       {
         "question": "需要门票吗？",
-        "answer": "不需要。入场**免费，且全年全天开放**。没有售票处。含瀑布的商业导览由运营商另行收费。"
+        "answer": "看瀑布免费，参加导览另计费用。"
       },
       {
-        "question": "瀑布会结冰吗？",
-        "answer": "会——持续寒冷时，落水会冻成厚**冰瀑**，通常在隆冬。这是依赖天气的自然现象，并非固定日期，专程前往前请查看近期游客反馈或网络摄像头。"
+        "question": "导航到哪里停车？",
+        "answer": "在地图上搜 Jägala-Joa 村的 Jägala juga，抵达后按停车标志入场。Visit Harju 列有免费停车场。下车后先看信息牌，再选步行方向。"
       },
       {
-        "question": "轮椅或婴儿车能到达吗？",
-        "answer": "具体路线能否供轮椅或婴儿车通行，需要另行核实。请向 Jõelähtme 乡政府问清入口、坡度、台阶、路面及厕所条件；Eesti Puuetega Inimeste Koda 可提供一般无障碍咨询，但不等于对现场路线作出认证。"
+        "question": "看瀑布要走楼梯吗？",
+        "answer": "现场设有观瀑楼梯。下楼前先看台阶是否湿滑，也要考虑原路爬回的体力。如果脚下不稳，就留在上方平稳处，远离落差边缘。"
       },
       {
-        "question": "可以在瀑布游泳吗？",
-        "answer": "作为安全建议，请不要在瀑布及其附近水潭游泳或涉水，也不要让儿童在浅水中玩耍。水流、湿滑岩石和落差都有风险；这不是已核实的全面法律禁令，具体限制请查看现场标识或咨询 Keskkonnaamet。"
+        "question": "推婴儿车或轮椅能绕过楼梯吗？",
+        "answer": "尚未确认有全程无台阶路线。出发前向 Jõelähtme 市镇询问应从哪一岸进入，并确认从停车场到观景处的坡度与路面。"
       },
       {
-        "question": "可以带狗吗？",
-        "answer": "一般允许牵绳犬只，但地处受保护自然景观，请管好宠物、留在步道上并清理粪便。具体规定可能变动，请以现场标识为准。"
+        "question": "晴天也会打滑吗？",
+        "answer": "晴天水雾也能打湿石面和台阶。看见路面反光或感觉鞋底打滑，就停在干燥处，用变焦取景。"
+      },
+      {
+        "question": "什么时候能见到冰帘？",
+        "answer": "持续低温时可能形成冰挂，没有固定日期。请从远处看，即使冰帘后出现空隙，也不要走到悬冰下方。"
+      },
+      {
+        "question": "水浅时能涉水去对岸吗？",
+        "answer": "不要涉水。浅水下可能是湿滑的石灰岩。想去对岸，应先在地图上另查公共道路和返程路线。"
       }
     ]
   },
@@ -467,9 +428,9 @@
     "saved": "设置已保存！"
   },
   "officialManagement": {
-    "title": "关于贾加拉瀑布",
-    "text": "贾加拉瀑布是爱沙尼亚最重要的自然景观之一，由爱沙尼亚环境部和国家森林公园管理局共同保护和管理。\n\n作为爱沙尼亚最大的天然瀑布，贾加拉瀑布不仅是重要的旅游景点，也是地质研究和生态保护的重要区域。周边森林生态系统完整，是爱沙尼亚自然遗产的珍贵组成部分。",
-    "description": "Jägala 瀑布及其周边位于受保护自然景观之内，受爱沙尼亚自然保育法规约束。入场免费，土地在管理与保护峡谷、河流及周遭森林的同时对公众开放。有关法规与官方信息，请参见爱沙尼亚环境部 / RMK 与 Jõelähtme 乡政府。"
+    "title": "瀑布、河段与保护地",
+    "text": "爱沙尼亚环境登记系统 EELIS 记载，Jägala juga 自 1959 年起受保护，登记为单独受保护的自然地物（KLO4000058）。\n\nJägala jõe hoiuala（KLO2000001）涵盖瀑布至河口的河段，保护河流生境，包括鲑鱼、河七鳃鳗和杜父鱼的栖息地。\n\n这是河流保护区所涵盖的 Natura 2000 保护地 Jägala loodusala 的编号。保护地边界不能用作步道线或公共入口指引。",
+    "description": "爱沙尼亚环境登记系统 EELIS 记载，Jägala juga 自 1959 年起受保护，登记为单独受保护的自然地物（KLO4000058）。"
   },
   "recommendations": {
     "title": "延伸阅读与来源",
@@ -483,10 +444,6 @@
       {
         "name": "拉赫马国家公园",
         "url": "https://www.rmk.ee"
-      },
-      {
-        "name": "贾加拉修道院遗址",
-        "url": "https://muis.ee"
       },
       {
         "name": "帕尔迪斯基",
@@ -631,176 +588,200 @@
     "verifiedNote": "资料与修订建议由 Visit Harju 的 Liis Kurm（Harju Ettevõtlus- ja Arenduskeskus；Harju-, Rapla-, Läänemaa DMO）于 2026-11-03 来信提供。编辑资料核对日期：2026-11-09；并非现场勘察日期，也不代表对全站内容的认可。具体路线、设施可用性及交通仍需按出行日期确认。"
   },
   "parking": {
-    "title": "贾加拉瀑布停车指南 —— 免费停车场与实用贴士",
-    "intro": "Visit Harju 的景点页面列有免费停车。入口、容量与临时变化请向 Jõelähtme 乡政府确认；停车场至观景位置的路线不应默认平坦或无障碍。",
+    "title": "贾加拉瀑布停车场与步行入口",
+    "intro": "在地图上搜 Jägala-Joa 村的 Jägala juga，抵达后按停车标志入场。Visit Harju 列有免费停车场。下车后先看信息牌，再选步行方向。",
     "sections": [
       {
-        "heading": "停在哪里",
-        "content": "Visit Harju 的景点页面列有免费停车。按当前导航及现场标识寻找合法车位；如需大车、无障碍车位或最新入口信息，请事先向 Jõelähtme 乡政府确认。"
+        "heading": "从车位到步道",
+        "content": "若约在北岸集合，可搜索游客信息咖啡馆 Jägala joa infokohvik，地址是 Põhjakalda tee 7。这是咖啡馆的地址。出发前先约好河岸，把同一个定位发给同行者。 先看信息牌，沿开放的步道走，记住返程方向。到楼梯口再根据脚下情况决定是否下行。"
       },
       {
-        "heading": "步行找到入口",
-        "content": "从停车场沿标识步道朝河边走。路面为自然地面，雨后或雪后可能泥泞；冬季可能结冰。请预留几分钟步行，而非指望从车里直接看到瀑布。"
+        "heading": "车位已满",
+        "content": "分车抵达时，先约好安全的等候地点再各自找车位。即使有人留在车里，也要给救援车辆留出通道。"
       },
       {
-        "heading": "电动车充电",
-        "content": "景点处未确认有充电桩。最近的充电点在沿线城镇与 E20 走廊的服务区——出发前请查实时充电桩地图确认位置与可用性。"
-      },
-      {
-        "heading": "过夜与房车",
-        "content": "停车场用于日间游览。受保护区域内过夜、露营与生火受限——请遵守现场标识与爱沙尼亚\"每人权利\"规则，不确定时请咨询 Jõelähtme 乡政府。"
+        "heading": "轮椅与婴儿车",
+        "content": "带轮椅时要分别确认两件事。车位旁有没有展开轮椅的空间？从这个车位到观景处是否全程没有台阶？"
       }
     ],
     "faq": {
-      "title": "停车常见问题",
+      "title": "游览常见问题",
       "items": [
         {
           "question": "贾加拉瀑布停车免费吗？",
-          "answer": "Visit Harju 的景点页面列有免费停车；请以实际停车位置的现场标识和临时通知为准。"
+          "answer": "Visit Harju 列有免费停车场，具体以场内标志为准。"
         },
         {
-          "question": "停车场有多大？",
-          "answer": "本次资料核对未确认车位数量。若有团队或大型车辆，请提前向 Jõelähtme 乡政府了解容量和停靠条件。"
+          "question": "停车场满了怎么办？",
+          "answer": "请留出入口和步道。找不到其他允许停车的位置，就换个时间再来。"
+        },
+        {
+          "question": "看瀑布要走楼梯吗？",
+          "answer": "现场设有观瀑楼梯。下楼前先看台阶是否湿滑，也要考虑原路爬回的体力。如果脚下不稳，就留在上方平稳处，远离落差边缘。"
+        },
+        {
+          "question": "推婴儿车或轮椅能绕过楼梯吗？",
+          "answer": "尚未确认有全程无台阶路线。出发前向 Jõelähtme 市镇询问应从哪一岸进入，并确认从停车场到观景处的坡度与路面。"
         },
         {
           "question": "可以过夜停车吗？",
           "answer": "不要把日间停车许可理解为允许过夜或露营。请向 Jõelähtme 乡政府及 Keskkonnaamet 确认具体位置的规则，并遵守现场标识。"
         },
         {
-          "question": "附近有电动车充电吗？",
+          "question": "哪里可以给电动车充电？",
           "answer": "有 —— 直流快速充电桩（CCS / CHAdeMO）通常位于 **8–15 公里** 外的城郊大型超市停车场及较大的高速公路服务区。"
-        },
-        {
-          "question": "停车场适合婴儿车或轮椅吗？",
-          "answer": "停车不代表路线无障碍。出发前请确认停车位、步道路面、坡度、台阶和观景位置是否适合所用设备。"
         }
       ]
     },
     "relatedTitle": "相关指南",
     "related": [
-      "/from-tallinn",
-      "/by-bus",
-      "/facilities",
-      "/tickets-opening-hours"
+      "/hiking-trails",
+      "/accessibility",
+      "/winter",
+      "/by-bus"
     ],
     "sourcesTitle": "来源与核实",
     "sources": [
       {
-        "name": "Visit Harju",
-        "url": "https://visitharju.ee"
-      },
-      {
-        "name": "Visit Harju — Jägala Waterfall（停车、旱厕、信息牌目录）",
+        "name": "Visit Harju · Jägala juga",
         "url": "https://visitharju.ee/en/jagala-waterfall/"
       },
       {
-        "name": "Jõelähtme 乡政府 — 现场路径与设施咨询",
-        "url": "https://www.joelahtme.ee/kontakt"
+        "name": "Visit Estonia · Jägala juga",
+        "url": "https://visitestonia.com/en/jagala-waterfall"
       },
       {
-        "name": "Keskkonnaamet — 自然保护与限制咨询",
-        "url": "https://keskkonnaamet.ee/keskkonnaamet-uudised-kontakt/uldkontaktid-meie-kontorid"
+        "name": "EELIS · KLO4000058",
+        "url": "https://infoleht.eelis.ee/ala/1179"
       },
       {
-        "name": "Peatus.ee — 按日期查询完整行程",
-        "url": "https://peatus.ee/"
+        "name": "Keskkonnaamet · Jägala jõe hoiuala (PDF)",
+        "url": "https://www.keskkonnaamet.ee/sites/default/files/documents/2026-11/J%C3%A4gala%20j%C3%B5e%20hoiuala%20kaitsekorralduskava.pdf"
       },
       {
-        "name": "Eesti Puuetega Inimeste Koda — 一般无障碍咨询",
-        "url": "https://epikoda.ee/"
+        "name": "Visit Harju · Jägala joa infokohvik",
+        "url": "https://visitharju.ee/jagala-joa-infokohvik/"
       },
       {
-        "name": "Jõelähtme 乡政府 2026-11-04 信息（南岸咖啡自动售货机）",
-        "url": "https://www.joelahtme.ee/uudised/joelahtme-vallavalitsuse-infokiri-0810-03112026"
+        "name": "Jõelähtme vald · 2026",
+        "url": "https://joelahtme.ee/uudised/joelahtme-vallavalitsuse-infokiri-0606-01092026"
+      },
+      {
+        "name": "Visit Harju · Jägala joa infokohvik",
+        "url": "https://visitharju.ee/jagala-joa-infokohvik/"
+      },
+      {
+        "name": "Jõelähtme vald · 2026",
+        "url": "https://joelahtme.ee/uudised/joelahtme-vallavalitsuse-infokiri-0606-01092026"
+      },
+      {
+        "name": "Visit Harju · Jägala joa infokohvik",
+        "url": "https://visitharju.ee/jagala-joa-infokohvik/"
+      },
+      {
+        "name": "Jõelähtme vald · 2026",
+        "url": "https://joelahtme.ee/uudised/joelahtme-vallavalitsuse-infokiri-0606-01092026"
       }
     ],
-    "verifiedNote": "资料与修订建议由 Visit Harju 的 Liis Kurm（Harju Ettevõtlus- ja Arenduskeskus；Harju-, Rapla-, Läänemaa DMO）于 2026-11-03 来信提供。编辑资料核对日期：2026-11-09；并非现场勘察日期，也不代表对全站内容的认可。具体路线、设施可用性及交通仍需按出行日期确认。"
+    "verifiedNote": "到场后请核对标志和路况。"
   },
   "winter": {
-    "title": "贾加拉瀑布冬季指南 —— 冰瀑奇观",
-    "intro": "冬季，贾加拉瀑布化作北欧最易抵达的自然冰景之一：连续 5–7 天低于冰点后，瀑布前缘会形成厚 20–40 厘米的半透明冰挂帷幕。以下为如何规划安全的冬季到访。",
+    "title": "贾加拉瀑布冬季指南｜冰帘与结冰台阶",
+    "intro": "冬天到贾加拉瀑布，远观冰挂即可。楼梯结冰就放弃下行，趁天亮沿原路返回。",
     "sections": [
       {
-        "heading": "冰瀑",
-        "content": "持续寒冷时，落水会冻结成垂挂在石灰岩上的**白色冰瀑**，常伴有冰柱与冻住的飞沫覆盖峡谷。这是爱沙尼亚最上镜的冬季景象之一。因为它依赖天气，每年没有固定日期——只有寒冷持续足够久才会形成。"
+        "heading": "看冰帘",
+        "content": "低温下，崖沿垂下的冰与岩壁之间有时会形成隧道般的空隙。头顶冰块可能断落，请留在远处取景。"
       },
       {
-        "heading": "通常何时出现",
-        "content": "爱沙尼亚的寒冷通常在 11 月底至 12 月间到来，并可能持续到 2 月或 3 月。冰瀑最可能在隆冬出现，但一段暖期也能迅速将其融化。请将预报视作参考，而非保证。"
+        "heading": "结冰台阶",
+        "content": "别只看第一阶，也要观察背阴处。下段若有冰，返程再爬上来会更难。别指望太阳能在回程前把冰晒化。"
       },
       {
-        "heading": "白昼与路况",
-        "content": "塔林一带冬季白昼很短——冬至附近约**六小时**——因此请安排在天色尚亮时到达。雪与冰使所有路面打滑；穿防滑鞋，在步道上放慢脚步。"
-      },
-      {
-        "heading": "冬季安全",
-        "content": "留在标识步道与观景区。**切勿走上封冻的河面或冰瀑**——冰可能很薄或不稳，上方还可能有坠冰与冰柱。瀑布天然边缘没有围栏，请看管好儿童与宠物。"
+        "heading": "日落前返回",
+        "content": "全天开放不保证有照明或除雪。给回程留足日光，如果已看不清台阶边缘，就不要继续下行。"
       }
     ],
     "faq": {
-      "title": "冬季游览常见问题",
+      "title": "游览常见问题",
       "items": [
         {
-          "question": "我什么时候能看到冰挂？",
-          "answer": "通常 **12 月下旬至 2 月下旬**，在连续 5–7 天低于冰点之后。其形成与维持取决于天气。"
+          "question": "什么时候能见到冰帘？",
+          "answer": "持续低温时可能形成冰挂，没有固定日期。请从远处看，即使冰帘后出现空隙，也不要走到悬冰下方。"
         },
         {
-          "question": "冰挂靠近观看来安全吗？",
-          "answer": "从远离水边和坠冰范围的稳固干燥岸上远观。切勿踏上封冻河面或靠近冰瀑；如路面结冰或路线封闭，应折返，不假定现场必有木栈道或观景平台。"
+          "question": "冬季带什么？",
+          "answer": "穿鞋底防滑的冬靴，戴保暖手套。把手机放在贴身口袋保温，给返程导航留电。"
         },
         {
-          "question": "一天中什么时间拍摄最好？",
-          "answer": "日出或日落前后的短暂 **黄金时段**，此时侧光令冰体泛蓝。请提前规划构图。"
+          "question": "台阶结冰怎么办？",
+          "answer": "在第一处结冰的台阶前折返。别从楼梯旁的斜坡绕下去，也别踏上河冰。沿来时走过、脚下稳当的路返回。"
         },
         {
-          "question": "我需要特殊衣物或装备吗？",
-          "answer": "保暖、防风衣物与合适的鞋履必不可少；保持相机电池温暖。若留在步道上，无需专业冰上装备。"
+          "question": "天黑后还能走楼梯吗？",
+          "answer": "全天开放不保证有照明或除雪。给回程留足日光，如果已看不清台阶边缘，就不要继续下行。"
         },
         {
-          "question": "冬季可以参观吗？",
-          "answer": "可以 —— 保护性景观 **全年 24/7 开放**，冬季也不例外。"
+          "question": "带孩子在哪儿看？",
+          "answer": "在远离边缘的干燥处站定，让孩子待在伸手可及的位置。先停步再拍照，避免有人为了取景后退。"
+        },
+        {
+          "question": "导航到哪里停车？",
+          "answer": "在地图上搜 Jägala-Joa 村的 Jägala juga，抵达后按停车标志入场。Visit Harju 列有免费停车场。下车后先看信息牌，再选步行方向。"
         }
       ]
     },
     "relatedTitle": "相关指南",
     "related": [
       "/safety",
-      "/best-time-to-visit",
-      "/water-levels",
-      "/photography"
+      "/hiking-trails",
+      "/parking",
+      "/water-levels"
     ],
     "sourcesTitle": "来源与核实",
     "sources": [
       {
-        "name": "Visit Estonia",
-        "url": "https://visitestonia.com/zh"
-      },
-      {
-        "name": "Visit Harju — Jägala Waterfall（停车、旱厕、信息牌目录）",
+        "name": "Visit Harju · Jägala juga",
         "url": "https://visitharju.ee/en/jagala-waterfall/"
       },
       {
-        "name": "Jõelähtme 乡政府 — 现场路径与设施咨询",
-        "url": "https://www.joelahtme.ee/kontakt"
+        "name": "Visit Estonia · Jägala juga",
+        "url": "https://visitestonia.com/en/jagala-waterfall"
       },
       {
-        "name": "Keskkonnaamet — 自然保护与限制咨询",
-        "url": "https://keskkonnaamet.ee/keskkonnaamet-uudised-kontakt/uldkontaktid-meie-kontorid"
+        "name": "EELIS · KLO4000058",
+        "url": "https://infoleht.eelis.ee/ala/1179"
       },
       {
-        "name": "Peatus.ee — 按日期查询完整行程",
-        "url": "https://peatus.ee/"
+        "name": "Keskkonnaamet · Jägala jõe hoiuala (PDF)",
+        "url": "https://www.keskkonnaamet.ee/sites/default/files/documents/2026-11/J%C3%A4gala%20j%C3%B5e%20hoiuala%20kaitsekorralduskava.pdf"
       },
       {
-        "name": "Eesti Puuetega Inimeste Koda — 一般无障碍咨询",
-        "url": "https://epikoda.ee/"
+        "name": "Visit Harju · Jägala joa infokohvik",
+        "url": "https://visitharju.ee/jagala-joa-infokohvik/"
       },
       {
-        "name": "Jõelähtme 乡政府 2026-11-04 信息（南岸咖啡自动售货机）",
-        "url": "https://www.joelahtme.ee/uudised/joelahtme-vallavalitsuse-infokiri-0810-03112026"
+        "name": "Jõelähtme vald · 2026",
+        "url": "https://joelahtme.ee/uudised/joelahtme-vallavalitsuse-infokiri-0606-01092026"
+      },
+      {
+        "name": "Visit Harju · Jägala joa infokohvik",
+        "url": "https://visitharju.ee/jagala-joa-infokohvik/"
+      },
+      {
+        "name": "Jõelähtme vald · 2026",
+        "url": "https://joelahtme.ee/uudised/joelahtme-vallavalitsuse-infokiri-0606-01092026"
+      },
+      {
+        "name": "Visit Harju · Jägala joa infokohvik",
+        "url": "https://visitharju.ee/jagala-joa-infokohvik/"
+      },
+      {
+        "name": "Jõelähtme vald · 2026",
+        "url": "https://joelahtme.ee/uudised/joelahtme-vallavalitsuse-infokiri-0606-01092026"
       }
     ],
-    "verifiedNote": "资料与修订建议由 Visit Harju 的 Liis Kurm（Harju Ettevõtlus- ja Arenduskeskus；Harju-, Rapla-, Läänemaa DMO）于 2026-11-03 来信提供。编辑资料核对日期：2026-11-09；并非现场勘察日期，也不代表对全站内容的认可。具体路线、设施可用性及交通仍需按出行日期确认。"
+    "verifiedNote": "到场后请核对标志和路况。"
   },
   "photos": {
     "title": "Jägala 瀑布照片——四季实景",
@@ -1216,47 +1197,47 @@
     "verifiedNote": "资料与修订建议由 Visit Harju 的 Liis Kurm（Harju Ettevõtlus- ja Arenduskeskus；Harju-, Rapla-, Läänemaa DMO）于 2026-11-03 来信提供。编辑资料核对日期：2026-11-09；并非现场勘察日期，也不代表对全站内容的认可。具体路线、设施可用性及交通仍需按出行日期确认。"
   },
   "safety": {
-    "title": "Jägala 瀑布安全指南",
-    "intro": "湿滑岩石、水流、落差、冬季结冰与坠冰是游览瀑布时需要防范的风险。不要假定全程设有护栏、救生服务或铺装设施；只在当天开放且适合自身能力的路线活动。",
+    "title": "贾加拉瀑布冬夏安全指南",
+    "intro": "在贾加拉瀑布请远离陡坎、湿滑的石灰岩和悬冰。紧急情况拨打 112。",
     "sections": [
       {
-        "heading": "湿滑岩石与边缘",
-        "content": "石灰岩与湿石**极滑**，尤其雨后或飞沫沉积时。穿防滑鞋，留在标识步道与观景区，不要翻越栏杆或站在无防护的河岸边缘。落差与水潭都很危险。"
+        "heading": "水与岩面",
+        "content": "靠近观景处前先找好干燥的退路。如果水雾横扫步道，趁脚下还稳就折返。"
       },
       {
-        "heading": "水流",
-        "content": "**安全建议：不要在瀑布附近游泳、涉水或让儿童戏水。** 留在干燥岸上并远离水边与跌水，近距离照看儿童和宠物。这不是已核实的全面法律禁令；保护限制以 Keskkonnaamet 和现场公告为准。"
+        "heading": "冬季悬冰",
+        "content": "持续低温时可能形成冰挂，没有固定日期。请从远处看，即使冰帘后出现空隙，也不要走到悬冰下方。"
       },
       {
-        "heading": "冬季结冰与坠冰",
-        "content": "持续寒冷时瀑布冻成冰瀑，但**切勿走上封冻的河面或冰瀑**。冰与冰柱可能毫无预警地从上方坠落。留在标识步道，与崖壁保持距离。"
-      },
-      {
-        "heading": "夏日阳光、蜱虫与地形",
-        "content": "夏季开阔处暴晒——请带水与防晒。蜱虫栖息于草丛植被，林间步道后请检查身体。步道为自然地面，可能不平。"
-      },
-      {
-        "heading": "紧急情况",
-        "content": "紧急情况拨打爱沙尼亚统一紧急号码 **112**，说明自己的具体位置。提前保存地图并让同行者知道路线，不依赖峡谷内始终有稳定手机信号。"
+        "heading": "求助",
+        "content": "向接线员说明位于 Jõelähtme 市镇的 Jägala juga。说清你在信息牌、停车场或楼梯附近的什么位置，知道河岸方向时也一并说明。"
       }
     ],
     "faq": {
-      "title": "安全常见问题",
+      "title": "游览常见问题",
       "items": [
         {
-          "question": "可以在瀑布游泳吗？",
-          "answer": "安全上不建议在瀑布附近游泳或涉水，也不应让儿童玩浅水。此建议不等于宣布已核实的法律禁令，具体限制请查环境局及现场标识。"
+          "question": "晴天也会打滑吗？",
+          "answer": "晴天水雾也能打湿石面和台阶。看见路面反光或感觉鞋底打滑，就停在干燥处，用变焦取景。"
         },
         {
-          "question": "冬季去安全吗？",
-          "answer": "无法保证安全。若有结冰、坠冰、封闭或无法稳固行走的路段，请不要进入；始终远离河面冰层和冰瀑。"
+          "question": "台阶结冰怎么办？",
+          "answer": "在第一处结冰的台阶前折返。别从楼梯旁的斜坡绕下去，也别踏上河冰。沿来时走过、脚下稳当的路返回。"
         },
         {
-          "question": "有栏杆或围栏吗？",
-          "answer": "本次未逐一确认栏杆、平台或木栈道的现状；请向 Jõelähtme 乡政府核实，不把某处设有栏杆理解为全线安全。"
+          "question": "水浅时能涉水去对岸吗？",
+          "answer": "不要涉水。浅水下可能是湿滑的石灰岩。想去对岸，应先在地图上另查公共道路和返程路线。"
         },
         {
-          "question": "紧急号码是？",
+          "question": "带孩子在哪儿看？",
+          "answer": "在远离边缘的干燥处站定，让孩子待在伸手可及的位置。先停步再拍照，避免有人为了取景后退。"
+        },
+        {
+          "question": "天黑后还能走楼梯吗？",
+          "answer": "全天开放不保证有照明或除雪。给回程留足日光，如果已看不清台阶边缘，就不要继续下行。"
+        },
+        {
+          "question": "遇到紧急情况打什么电话？",
           "answer": "爱沙尼亚为 112，涵盖警察、救护与救援。"
         }
       ]
@@ -1264,46 +1245,54 @@
     "relatedTitle": "相关指南",
     "related": [
       "/winter",
-      "/facilities",
-      "/tickets-opening-hours",
-      "/best-time-to-visit"
+      "/summer",
+      "/hiking-trails",
+      "/swimming"
     ],
     "sourcesTitle": "来源与核实",
     "sources": [
       {
-        "name": "Visit Estonia — Jägala 瀑布",
-        "url": "https://visitestonia.com/zh"
-      },
-      {
-        "name": "爱沙尼亚救援局（112）",
-        "url": "https://www.112.ee"
-      },
-      {
-        "name": "Visit Harju — Jägala Waterfall（停车、旱厕、信息牌目录）",
+        "name": "Visit Harju · Jägala juga",
         "url": "https://visitharju.ee/en/jagala-waterfall/"
       },
       {
-        "name": "Jõelähtme 乡政府 — 现场路径与设施咨询",
-        "url": "https://www.joelahtme.ee/kontakt"
+        "name": "Visit Estonia · Jägala juga",
+        "url": "https://visitestonia.com/en/jagala-waterfall"
       },
       {
-        "name": "Keskkonnaamet — 自然保护与限制咨询",
-        "url": "https://keskkonnaamet.ee/keskkonnaamet-uudised-kontakt/uldkontaktid-meie-kontorid"
+        "name": "EELIS · KLO4000058",
+        "url": "https://infoleht.eelis.ee/ala/1179"
       },
       {
-        "name": "Peatus.ee — 按日期查询完整行程",
-        "url": "https://peatus.ee/"
+        "name": "Keskkonnaamet · Jägala jõe hoiuala (PDF)",
+        "url": "https://www.keskkonnaamet.ee/sites/default/files/documents/2026-11/J%C3%A4gala%20j%C3%B5e%20hoiuala%20kaitsekorralduskava.pdf"
       },
       {
-        "name": "Eesti Puuetega Inimeste Koda — 一般无障碍咨询",
-        "url": "https://epikoda.ee/"
+        "name": "Visit Harju · Jägala joa infokohvik",
+        "url": "https://visitharju.ee/jagala-joa-infokohvik/"
       },
       {
-        "name": "Jõelähtme 乡政府 2026-11-04 信息（南岸咖啡自动售货机）",
-        "url": "https://www.joelahtme.ee/uudised/joelahtme-vallavalitsuse-infokiri-0810-03112026"
+        "name": "Jõelähtme vald · 2026",
+        "url": "https://joelahtme.ee/uudised/joelahtme-vallavalitsuse-infokiri-0606-01092026"
+      },
+      {
+        "name": "Visit Harju · Jägala joa infokohvik",
+        "url": "https://visitharju.ee/jagala-joa-infokohvik/"
+      },
+      {
+        "name": "Jõelähtme vald · 2026",
+        "url": "https://joelahtme.ee/uudised/joelahtme-vallavalitsuse-infokiri-0606-01092026"
+      },
+      {
+        "name": "Visit Harju · Jägala joa infokohvik",
+        "url": "https://visitharju.ee/jagala-joa-infokohvik/"
+      },
+      {
+        "name": "Jõelähtme vald · 2026",
+        "url": "https://joelahtme.ee/uudised/joelahtme-vallavalitsuse-infokiri-0606-01092026"
       }
     ],
-    "verifiedNote": "资料与修订建议由 Visit Harju 的 Liis Kurm（Harju Ettevõtlus- ja Arenduskeskus；Harju-, Rapla-, Läänemaa DMO）于 2026-11-03 来信提供。编辑资料核对日期：2026-11-09；并非现场勘察日期，也不代表对全站内容的认可。具体路线、设施可用性及交通仍需按出行日期确认。"
+    "verifiedNote": "到场后请核对标志和路况。"
   },
   "bestTimeToVisit": {
     "title": "游览 Jägala 瀑布的最佳时间",
@@ -1539,40 +1528,44 @@
     "verifiedNote": "资料与修订建议由 Visit Harju 的 Liis Kurm（Harju Ettevõtlus- ja Arenduskeskus；Harju-, Rapla-, Läänemaa DMO）于 2026-11-03 来信提供。编辑资料核对日期：2026-11-09；并非现场勘察日期，也不代表对全站内容的认可。具体路线、设施可用性及交通仍需按出行日期确认。"
   },
   "jagalaRiver": {
-    "title": "Jägala 河",
-    "intro": "**Jägala 河（Jägala jõgi）**是哈留县较大的河流之一，从高地源头流向芬兰湾。瀑布是河流在 Jägala-Joa 附近遇上波罗的海冰碛崖的壮观一刻——而河流的故事在约 4 公里外的入海口延续。",
+    "title": "贾加拉河｜从瀑布到芬兰湾",
+    "intro": "瀑布下游约 4 公里处，河水汇入芬兰湾。这段距离按河道计算。想看河口，需另查入口与回程，不能据此推算步行时间。",
     "sections": [
       {
-        "heading": "河流概览",
-        "content": "Jägala 汇集爱沙尼亚北部相当一片区域，在东面塔林附近的 **Ihasalu / 河口**注入波罗的海。它是一条有鱼类的真正河流，而非山涧，这正是其流量随季节明显变化的原因（见我们的\"水位\"指南）。"
+        "heading": "河谷",
+        "content": "据 EELIS 记载，瀑布向上游后退，留下长约 280 米的峡谷。从稳固处朝下游望，可以观察水幕下方延伸的两侧崖壁。"
       },
       {
-        "heading": "瀑布在河上的位置",
-        "content": "瀑布位于**下游**，河流在此越过波罗的海冰碛崖的石灰岩边缘。坚硬的盖层岩与其下较软的岩层造就了约 8 米的落差与宽幅水幕。下游河流切出一段短峡谷，随后开阔流向海岸。"
+        "heading": "鱼类栖息地",
+        "content": "从瀑布到入海口的河段有鲑鱼和鳟鱼栖息。请在岸上观察，避免踩踏沿河植被。"
       },
       {
-        "heading": "河口与吊桥",
-        "content": "河口处横跨着知名的 **Jägala 河吊桥**，据官方旅游资料距瀑布约 **4 公里**，是一个独立的观景点。它与瀑布并非可步行的 4 公里小路——若两者都想去，请将其视为独立停靠点。河口与吊桥在 Visit Estonia 上有介绍。"
-      },
-      {
-        "heading": "走廊中的自然",
-        "content": "河流走廊拥有混交林、草甸与河岸生境，栖息着典型的爱沙尼亚野生动物，包括鸟类与小型哺乳动物。垂钓等活动受规管，请事先核实规则。远距离观察自然，留在标识步道上。"
+        "heading": "河段保护",
+        "content": "保护范围包括从瀑布到海边的贾加拉河段，还包括另一条河 Jõelähtme 从汇入口至 Lundi 坝的下游河段。读图时要分清两条河的名称。"
       }
     ],
     "faq": {
-      "title": "Jägala 河常见问题",
+      "title": "游览常见问题",
       "items": [
         {
-          "question": "Jägala 河流向哪里？",
-          "answer": "横穿哈留县注入芬兰湾，在塔林以东的 Ihasalu 附近入海。"
+          "question": "瀑布何时开始受保护？",
+          "answer": "爱沙尼亚环境登记系统 EELIS 记载，Jägala juga 自 1959 年起受保护，登记为单独受保护的自然地物（KLO4000058）。"
         },
         {
-          "question": "河口离瀑布多远？",
-          "answer": "官方旅游资料将河口吊桥列为距瀑布约 4 公里——是独立地点，并非标识的 4 公里步道。"
+          "question": "河流保护区保护什么？",
+          "answer": "Jägala jõe hoiuala（KLO2000001）涵盖瀑布至河口的河段，保护河流生境，包括鲑鱼、河七鳃鳗和杜父鱼的栖息地。"
         },
         {
-          "question": "为何流量变化这么大？",
-          "answer": "它是真正的河流，由融雪与降雨补给，因此春季与风暴后达峰值、夏末降低。"
+          "question": "地图上的 EE0010150 是什么？",
+          "answer": "这是河流保护区所涵盖的 Natura 2000 保护地 Jägala loodusala 的编号。保护地边界不能用作步道线或公共入口指引。"
+        },
+        {
+          "question": "步道能走成环线吗？",
+          "answer": "尚未核实有完整环线。记住离开停车场的位置，按原路往返安排时间。遇到封路就折返，别沿河岸抄近路。"
+        },
+        {
+          "question": "水浅时能涉水去对岸吗？",
+          "answer": "不要涉水。浅水下可能是湿滑的石灰岩。想去对岸，应先在地图上另查公共道路和返程路线。"
         },
         {
           "question": "可以垂钓或游泳吗？",
@@ -1582,50 +1575,55 @@
     },
     "relatedTitle": "相关指南",
     "related": [
-      "/photos",
-      "/waterfalls-near-tallinn",
-      "/jagala-vs-keila"
+      "/hiking-trails",
+      "/geology",
+      "/water-levels",
+      "/safety"
     ],
     "sourcesTitle": "来源与核实",
     "sources": [
       {
-        "name": "Visit Estonia — Jägala 河与吊桥",
-        "url": "https://visitestonia.com/en/river-jagala-and-suspension-bridge"
-      },
-      {
-        "name": "Visit Estonia — Jägala 瀑布",
-        "url": "https://visitestonia.com/zh"
-      },
-      {
-        "name": "爱沙尼亚救援局（112）",
-        "url": "https://www.112.ee"
-      },
-      {
-        "name": "Visit Harju — Jägala Waterfall（停车、旱厕、信息牌目录）",
+        "name": "Visit Harju · Jägala juga",
         "url": "https://visitharju.ee/en/jagala-waterfall/"
       },
       {
-        "name": "Jõelähtme 乡政府 — 现场路径与设施咨询",
-        "url": "https://www.joelahtme.ee/kontakt"
+        "name": "Visit Estonia · Jägala juga",
+        "url": "https://visitestonia.com/en/jagala-waterfall"
       },
       {
-        "name": "Keskkonnaamet — 自然保护与限制咨询",
-        "url": "https://keskkonnaamet.ee/keskkonnaamet-uudised-kontakt/uldkontaktid-meie-kontorid"
+        "name": "EELIS · KLO4000058",
+        "url": "https://infoleht.eelis.ee/ala/1179"
       },
       {
-        "name": "Peatus.ee — 按日期查询完整行程",
-        "url": "https://peatus.ee/"
+        "name": "Keskkonnaamet · Jägala jõe hoiuala (PDF)",
+        "url": "https://www.keskkonnaamet.ee/sites/default/files/documents/2026-11/J%C3%A4gala%20j%C3%B5e%20hoiuala%20kaitsekorralduskava.pdf"
       },
       {
-        "name": "Eesti Puuetega Inimeste Koda — 一般无障碍咨询",
-        "url": "https://epikoda.ee/"
+        "name": "Visit Harju · Jägala joa infokohvik",
+        "url": "https://visitharju.ee/jagala-joa-infokohvik/"
       },
       {
-        "name": "Jõelähtme 乡政府 2026-11-04 信息（南岸咖啡自动售货机）",
-        "url": "https://www.joelahtme.ee/uudised/joelahtme-vallavalitsuse-infokiri-0810-03112026"
+        "name": "Jõelähtme vald · 2026",
+        "url": "https://joelahtme.ee/uudised/joelahtme-vallavalitsuse-infokiri-0606-01092026"
+      },
+      {
+        "name": "Visit Harju · Jägala joa infokohvik",
+        "url": "https://visitharju.ee/jagala-joa-infokohvik/"
+      },
+      {
+        "name": "Jõelähtme vald · 2026",
+        "url": "https://joelahtme.ee/uudised/joelahtme-vallavalitsuse-infokiri-0606-01092026"
+      },
+      {
+        "name": "Visit Harju · Jägala joa infokohvik",
+        "url": "https://visitharju.ee/jagala-joa-infokohvik/"
+      },
+      {
+        "name": "Jõelähtme vald · 2026",
+        "url": "https://joelahtme.ee/uudised/joelahtme-vallavalitsuse-infokiri-0606-01092026"
       }
     ],
-    "verifiedNote": "资料与修订建议由 Visit Harju 的 Liis Kurm（Harju Ettevõtlus- ja Arenduskeskus；Harju-, Rapla-, Läänemaa DMO）于 2026-11-03 来信提供。编辑资料核对日期：2026-11-09；并非现场勘察日期，也不代表对全站内容的认可。具体路线、设施可用性及交通仍需按出行日期确认。"
+    "verifiedNote": "到场后请核对标志和路况。"
   },
   "halfDayTrip": {
     "title": "从塔林出发的 Jägala 瀑布半日游",
@@ -2044,90 +2042,102 @@
     "verifiedNote": "资料与修订建议由 Visit Harju 的 Liis Kurm（Harju Ettevõtlus- ja Arenduskeskus；Harju-, Rapla-, Läänemaa DMO）于 2026-11-03 来信提供。编辑资料核对日期：2026-11-09；并非现场勘察日期，也不代表对全站内容的认可。具体路线、设施可用性及交通仍需按出行日期确认。"
   },
   "summer": {
-    "title": "夏季游览贾加拉瀑布",
-    "intro": "夏季（6 月至 8 月）白昼漫长、峡谷葱绿，是贾加拉瀑布最温暖、最适合家庭出行的季节。这也是人最多的时节，早到可避开人流与正午暑热。",
+    "title": "贾加拉瀑布夏季指南｜水雾、台阶和河岸",
+    "intro": "夏天走到楼梯口，先看风把水雾吹向哪边。即使日晒已把步道晒干，台阶也可能仍然湿滑。",
     "sections": [
       {
-        "heading": "能看到什么",
-        "content": "夏季可从干燥岸上欣赏森林与瀑布。观景路线是否可用取决于天气和现场条件，不假定一定设有舒适的平台或木栈道。"
+        "heading": "下楼之前",
+        "content": "先在楼梯前让上行的人通过。选一个能双脚站稳、无需侧身给行人让路的位置再拍照。"
       },
       {
-        "heading": "避开人潮",
-        "content": "周末与晴朗节假日游客最多。上午 10 点前到达或选工作日，体验更安静；免费的停车场在白天晚些时候会停满。"
+        "heading": "河边",
+        "content": "从瀑布到入海口的河段有鲑鱼和鳟鱼栖息。请在岸上观察，避免踩踏沿河植被。"
       },
       {
-        "heading": "注意安全",
-        "content": "即便夏季，河水依旧冰冷、水势湍急——不建议在瀑布处游泳。请让儿童与狗狗远离跌水旁无护栏的边缘。"
+        "heading": "带孩子游览",
+        "content": "下楼前先和孩子约好停步的位置。如果拿相机需要松开孩子的手，等走到远离水边的地方再拍。"
       }
     ],
     "faq": {
-      "title": "夏季游览常见问题",
+      "title": "游览常见问题",
       "items": [
         {
-          "question": "夏季是最佳游览季吗？",
-          "answer": "就舒适度与亲子出行而言是。若追求清静或冰瀑奇观，冬季或春季更合适。"
+          "question": "导航到哪里停车？",
+          "answer": "在地图上搜 Jägala-Joa 村的 Jägala juga，抵达后按停车标志入场。Visit Harju 列有免费停车场。下车后先看信息牌，再选步行方向。"
         },
         {
-          "question": "人会很多吗？",
-          "answer": "夏季高峰周末是全年最拥挤的；早到或选工作日更清静。"
+          "question": "停车场满了怎么办？",
+          "answer": "请留出入口和步道。找不到其他允许停车的位置，就换个时间再来。"
+        },
+        {
+          "question": "晴天也会打滑吗？",
+          "answer": "晴天水雾也能打湿石面和台阶。看见路面反光或感觉鞋底打滑，就停在干燥处，用变焦取景。"
         },
         {
           "question": "夏天能游泳吗？",
           "answer": "不建议在瀑布处直接游泳，因为水势强且水温低；更安全的替代方案见我们的游泳指南。"
         },
         {
-          "question": "有很多蚊子或昆虫吗？",
-          "answer": "在温暖无风的天气，河边会出现昆虫；普通驱虫剂足以应付短暂停留。"
+          "question": "带孩子在哪儿看？",
+          "answer": "在远离边缘的干燥处站定，让孩子待在伸手可及的位置。先停步再拍照，避免有人为了取景后退。"
+        },
+        {
+          "question": "步行要留多久？",
+          "answer": "除了去程，还要留出歇脚和爬回楼梯的时间。需要赶公交的话，下楼前就定好折返时间。"
         }
       ]
     },
     "relatedTitle": "相关指南",
     "related": [
-      "/best-time-to-visit",
+      "/parking",
+      "/hiking-trails",
       "/with-kids",
-      "/picnicking",
-      "/swimming"
+      "/safety"
     ],
     "sourcesTitle": "来源与核实",
     "sources": [
       {
-        "name": "Visit Estonia",
-        "url": "https://visitestonia.com/zh"
-      },
-      {
-        "name": "Visit Harju",
-        "url": "https://visitharju.ee"
-      },
-      {
-        "name": "Peatus — 爱沙尼亚出行规划器",
-        "url": "https://peatus.ee/?locale=zh"
-      },
-      {
-        "name": "Visit Harju — Jägala Waterfall（停车、旱厕、信息牌目录）",
+        "name": "Visit Harju · Jägala juga",
         "url": "https://visitharju.ee/en/jagala-waterfall/"
       },
       {
-        "name": "Jõelähtme 乡政府 — 现场路径与设施咨询",
-        "url": "https://www.joelahtme.ee/kontakt"
+        "name": "Visit Estonia · Jägala juga",
+        "url": "https://visitestonia.com/en/jagala-waterfall"
       },
       {
-        "name": "Keskkonnaamet — 自然保护与限制咨询",
-        "url": "https://keskkonnaamet.ee/keskkonnaamet-uudised-kontakt/uldkontaktid-meie-kontorid"
+        "name": "EELIS · KLO4000058",
+        "url": "https://infoleht.eelis.ee/ala/1179"
       },
       {
-        "name": "Peatus.ee — 按日期查询完整行程",
-        "url": "https://peatus.ee/"
+        "name": "Keskkonnaamet · Jägala jõe hoiuala (PDF)",
+        "url": "https://www.keskkonnaamet.ee/sites/default/files/documents/2026-11/J%C3%A4gala%20j%C3%B5e%20hoiuala%20kaitsekorralduskava.pdf"
       },
       {
-        "name": "Eesti Puuetega Inimeste Koda — 一般无障碍咨询",
-        "url": "https://epikoda.ee/"
+        "name": "Visit Harju · Jägala joa infokohvik",
+        "url": "https://visitharju.ee/jagala-joa-infokohvik/"
       },
       {
-        "name": "Jõelähtme 乡政府 2026-11-04 信息（南岸咖啡自动售货机）",
-        "url": "https://www.joelahtme.ee/uudised/joelahtme-vallavalitsuse-infokiri-0810-03112026"
+        "name": "Jõelähtme vald · 2026",
+        "url": "https://joelahtme.ee/uudised/joelahtme-vallavalitsuse-infokiri-0606-01092026"
+      },
+      {
+        "name": "Visit Harju · Jägala joa infokohvik",
+        "url": "https://visitharju.ee/jagala-joa-infokohvik/"
+      },
+      {
+        "name": "Jõelähtme vald · 2026",
+        "url": "https://joelahtme.ee/uudised/joelahtme-vallavalitsuse-infokiri-0606-01092026"
+      },
+      {
+        "name": "Visit Harju · Jägala joa infokohvik",
+        "url": "https://visitharju.ee/jagala-joa-infokohvik/"
+      },
+      {
+        "name": "Jõelähtme vald · 2026",
+        "url": "https://joelahtme.ee/uudised/joelahtme-vallavalitsuse-infokiri-0606-01092026"
       }
     ],
-    "verifiedNote": "资料与修订建议由 Visit Harju 的 Liis Kurm（Harju Ettevõtlus- ja Arenduskeskus；Harju-, Rapla-, Läänemaa DMO）于 2026-11-03 来信提供。编辑资料核对日期：2026-11-09；并非现场勘察日期，也不代表对全站内容的认可。具体路线、设施可用性及交通仍需按出行日期确认。"
+    "verifiedNote": "到场后请核对标志和路况。"
   },
   "autumn": {
     "title": "秋季游览贾加拉瀑布",
@@ -3102,90 +3112,102 @@
     "verifiedNote": "资料与修订建议由 Visit Harju 的 Liis Kurm（Harju Ettevõtlus- ja Arenduskeskus；Harju-, Rapla-, Läänemaa DMO）于 2026-11-03 来信提供。编辑资料核对日期：2026-11-09；并非现场勘察日期，也不代表对全站内容的认可。具体路线、设施可用性及交通仍需按出行日期确认。"
   },
   "hikingTrails": {
-    "title": "贾加拉瀑布的徒步与步道",
-    "intro": "游览前先核实具体入口和当天可通行路线。自然河岸的路况随天气变化，不把到瀑布的路径默认视为平坦、有铺装或适合所有游客。",
+    "title": "贾加拉瀑布步道｜从停车场走到观瀑楼梯",
+    "intro": "先看信息牌，沿开放的步道走，记住返程方向。到楼梯口再根据脚下情况决定是否下行。",
     "sections": [
       {
-        "heading": "基础观景步行",
-        "content": "向 Jõelähtme 乡政府确认入口至观景位置的现状，包括平台、台阶、路面和封闭情况。选择自己能够稳固行走的干燥路线，远离崖缘与水边。"
+        "heading": "停车场和信息牌",
+        "content": "在地图上搜 Jägala-Joa 村的 Jägala juga，抵达后按停车标志入场。Visit Harju 列有免费停车场。下车后先看信息牌，再选步行方向。"
       },
       {
-        "heading": "更长的林间小径",
-        "content": "观景点之外，自然小径沿河与森林延伸。它们无标识或仅有简略标记，雨后不平且泥泞——合适的鞋与地图很有帮助。请留在路上以保护保护区。"
+        "heading": "楼梯口",
+        "content": "现场设有观瀑楼梯。下楼前先看台阶是否湿滑，也要考虑原路爬回的体力。如果脚下不稳，就留在上方平稳处，远离落差边缘。"
       },
       {
-        "heading": "串联徒步",
-        "content": "你可将贾加拉步行与附近的自然步道（如拉赫马内）相连，凑成更完整的一天。路线见我们的联游指南。"
+        "heading": "返程",
+        "content": "如果还想沿岸往下游走，先查步道在哪里结束。资料常提到的 4 公里是瀑布到入海口的河段长度，不能拿来估算徒步时间。"
       }
     ],
     "faq": {
-      "title": "步道常见问题",
+      "title": "游览常见问题",
       "items": [
         {
-          "question": "从停车场步行多远？",
-          "answer": "距离和耗时取决于实际停车入口及可通行路线，请行前核实，而非依赖固定的几分钟描述。"
+          "question": "步行要留多久？",
+          "answer": "除了去程，还要留出歇脚和爬回楼梯的时间。需要赶公交的话，下楼前就定好折返时间。"
         },
         {
-          "question": "步道有标识吗？",
-          "answer": "具体标识与路线开放情况请向乡政府确认；不要进入封闭或无法辨识的支路。"
+          "question": "晴天也会打滑吗？",
+          "answer": "晴天水雾也能打湿石面和台阶。看见路面反光或感觉鞋底打滑，就停在干燥处，用变焦取景。"
         },
         {
-          "question": "难度如何？",
-          "answer": "取决于路线、天气和个人能力。湿滑、冰雪、坡度或台阶都可能增加难度，应先核实后决定。"
+          "question": "台阶结冰怎么办？",
+          "answer": "在第一处结冰的台阶前折返。别从楼梯旁的斜坡绕下去，也别踏上河冰。沿来时走过、脚下稳当的路返回。"
         },
         {
-          "question": "能走到其它景点吗？",
-          "answer": "可以——河流与森林连通更广阔的路线；请提前规划并确认进入方式。"
+          "question": "推婴儿车或轮椅能绕过楼梯吗？",
+          "answer": "尚未确认有全程无台阶路线。出发前向 Jõelähtme 市镇询问应从哪一岸进入，并确认从停车场到观景处的坡度与路面。"
+        },
+        {
+          "question": "水浅时能涉水去对岸吗？",
+          "answer": "不要涉水。浅水下可能是湿滑的石灰岩。想去对岸，应先在地图上另查公共道路和返程路线。"
+        },
+        {
+          "question": "天黑后还能走楼梯吗？",
+          "answer": "全天开放不保证有照明或除雪。给回程留足日光，如果已看不清台阶边缘，就不要继续下行。"
         }
       ]
     },
     "relatedTitle": "相关指南",
     "related": [
-      "/with-viru-bog",
-      "/with-dogs",
-      "/jagala-river",
-      "/best-time-to-visit"
+      "/parking",
+      "/summer",
+      "/winter",
+      "/safety"
     ],
     "sourcesTitle": "来源与核实",
     "sources": [
       {
-        "name": "Visit Estonia",
-        "url": "https://visitestonia.com/zh"
-      },
-      {
-        "name": "Visit Harju",
-        "url": "https://visitharju.ee"
-      },
-      {
-        "name": "Peatus — 爱沙尼亚出行规划器",
-        "url": "https://peatus.ee/?locale=zh"
-      },
-      {
-        "name": "Visit Harju — Jägala Waterfall（停车、旱厕、信息牌目录）",
+        "name": "Visit Harju · Jägala juga",
         "url": "https://visitharju.ee/en/jagala-waterfall/"
       },
       {
-        "name": "Jõelähtme 乡政府 — 现场路径与设施咨询",
-        "url": "https://www.joelahtme.ee/kontakt"
+        "name": "Visit Estonia · Jägala juga",
+        "url": "https://visitestonia.com/en/jagala-waterfall"
       },
       {
-        "name": "Keskkonnaamet — 自然保护与限制咨询",
-        "url": "https://keskkonnaamet.ee/keskkonnaamet-uudised-kontakt/uldkontaktid-meie-kontorid"
+        "name": "EELIS · KLO4000058",
+        "url": "https://infoleht.eelis.ee/ala/1179"
       },
       {
-        "name": "Peatus.ee — 按日期查询完整行程",
-        "url": "https://peatus.ee/"
+        "name": "Keskkonnaamet · Jägala jõe hoiuala (PDF)",
+        "url": "https://www.keskkonnaamet.ee/sites/default/files/documents/2026-11/J%C3%A4gala%20j%C3%B5e%20hoiuala%20kaitsekorralduskava.pdf"
       },
       {
-        "name": "Eesti Puuetega Inimeste Koda — 一般无障碍咨询",
-        "url": "https://epikoda.ee/"
+        "name": "Visit Harju · Jägala joa infokohvik",
+        "url": "https://visitharju.ee/jagala-joa-infokohvik/"
       },
       {
-        "name": "Jõelähtme 乡政府 2026-11-04 信息（南岸咖啡自动售货机）",
-        "url": "https://www.joelahtme.ee/uudised/joelahtme-vallavalitsuse-infokiri-0810-03112026"
+        "name": "Jõelähtme vald · 2026",
+        "url": "https://joelahtme.ee/uudised/joelahtme-vallavalitsuse-infokiri-0606-01092026"
+      },
+      {
+        "name": "Visit Harju · Jägala joa infokohvik",
+        "url": "https://visitharju.ee/jagala-joa-infokohvik/"
+      },
+      {
+        "name": "Jõelähtme vald · 2026",
+        "url": "https://joelahtme.ee/uudised/joelahtme-vallavalitsuse-infokiri-0606-01092026"
+      },
+      {
+        "name": "Visit Harju · Jägala joa infokohvik",
+        "url": "https://visitharju.ee/jagala-joa-infokohvik/"
+      },
+      {
+        "name": "Jõelähtme vald · 2026",
+        "url": "https://joelahtme.ee/uudised/joelahtme-vallavalitsuse-infokiri-0606-01092026"
       }
     ],
-    "verifiedNote": "资料与修订建议由 Visit Harju 的 Liis Kurm（Harju Ettevõtlus- ja Arenduskeskus；Harju-, Rapla-, Läänemaa DMO）于 2026-11-03 来信提供。编辑资料核对日期：2026-11-09；并非现场勘察日期，也不代表对全站内容的认可。具体路线、设施可用性及交通仍需按出行日期确认。"
+    "verifiedNote": "到场后请核对标志和路况。"
   },
   "cycling": {
     "title": "骑行前往贾加拉瀑布",

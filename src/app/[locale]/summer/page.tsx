@@ -18,7 +18,8 @@ export async function generateMetadata({
   const pageTitle = messages?.summer?.title || 'Visiting Jägala Waterfall in Summer';
   return {
     metadataBase: new URL(SITE_URL),
-    title: `${pageTitle} | ${ATTRACTION_FULL_NAME}`,
+    title: pageTitle,
+    description: messages.summer.intro,
     alternates: buildAlternates(locale, PATH_SUMMER),
   };
 }

@@ -18,7 +18,8 @@ export async function generateMetadata({
   const pageTitle = messages?.safety?.title || 'Jägala Waterfall Safety Guide';
   return {
     metadataBase: new URL(SITE_URL),
-    title: `${pageTitle} | ${ATTRACTION_FULL_NAME}`,
+    title: pageTitle,
+    description: messages.safety.intro,
     alternates: buildAlternates(locale, PATH_SAFETY),
   };
 }

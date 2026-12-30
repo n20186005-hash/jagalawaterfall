@@ -49,6 +49,7 @@ export const routing = defineRouting({
     '/restaurants-nearby': '/restaurants-nearby',
     '/where-to-stay': '/where-to-stay',
     '/best-viewpoints': '/best-viewpoints',
+    '/harju-route-map': '/harju-route-map',
   },
 });
 

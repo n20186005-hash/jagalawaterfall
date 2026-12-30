@@ -1,8 +1,9 @@
 'use client';
 
-import { useTranslations, useMessages } from 'next-intl';
+import { useLocale, useTranslations, useMessages } from 'next-intl';
 
 export default function RouteSection() {
+  const locale = useLocale();
   const t = useTranslations('route');
   const messages = useMessages() as any;
 
@@ -20,7 +21,10 @@ export default function RouteSection() {
         <div className="w-12 h-0.5 mb-8" style={{ background: 'var(--accent)' }} />
 
         <p className="text-lg leading-relaxed mb-10" style={{ color: 'var(--text-secondary)' }}>
-          {t('overview')}
+          {t('overview')}{' '}
+          <a className="underline underline-offset-4" href={`/${locale}/harju-route-map`}>
+            {locale === 'et' ? 'Viie retke kaart' : locale === 'zh' ? '五条路线地图' : 'Map of five day trips'}
+          </a>
         </p>
 
         <div className="relative">

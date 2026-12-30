@@ -159,6 +159,13 @@ export default async function LocaleLayout({
   return (
     <html lang={htmlLang} suppressHydrationWarning>
       <head>
+        <meta name="google-adsense-account" content="ca-pub-9279583389810634" />
+        {/* Keep the verification snippet as raw template HTML so React cannot hoist its script. */}
+        <template
+          dangerouslySetInnerHTML={{
+            __html: '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9279583389810634" crossorigin="anonymous"></script>',
+          }}
+        />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
